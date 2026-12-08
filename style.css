@@ -80,3 +80,42 @@ button{cursor:pointer}
 .mallcard{color:inherit;text-decoration:none;align-items:center}
 .mallcard .btn.go{display:inline-flex;margin-top:8px}
 .mallnote{font-size:13px;color:var(--mute);background:var(--tint);border-radius:12px;padding:10px 12px}
+
+/* ── 2026-12 정리: 퀵메뉴 + 게시판형 목록 ── */
+.top .wrap{min-height:54px}
+.pill{min-height:38px;padding:0 14px;font-size:14px}
+.notice{background:none;border:0;font-size:12px}
+.notice .wrap{padding-block:8px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.notice b{margin-right:4px}
+
+.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding-top:14px}
+.qk{border:0;background:none;display:flex;flex-direction:column;align-items:center;gap:4px;padding:8px 0;border-radius:14px;min-height:64px}
+.qk i{font-style:normal;font-size:22px;width:46px;height:46px;border-radius:15px;display:grid;place-items:center;background:var(--card);border:1px solid var(--line)}
+.qk span{font-size:12.5px;font-weight:600;color:var(--mute);white-space:nowrap}
+.qk[aria-pressed=true] i{background:var(--red);border-color:var(--red);filter:saturate(1.1)}
+.qk[aria-pressed=true] span{color:var(--ink);font-weight:800}
+
+.ctrl{top:54px;padding-top:10px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.tab{min-height:34px;padding:0 13px;font-size:14px;font-weight:600;border-color:transparent;background:none;color:var(--mute)}
+.tab[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.row{margin-top:6px}
+.row input,.row select{min-height:40px;border-radius:10px}
+
+.list{gap:0;margin-top:12px;padding:0;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.list>.card{border:0;border-radius:0;border-bottom:1px solid var(--line);padding:14px;gap:12px;background:none}
+.list>.card:last-child{border-bottom:0}
+.list>.mallnote,.list>.empty{border-bottom:1px solid var(--line);border-radius:0;margin:0}
+.list>.empty{border:0}
+.thumb{width:84px;height:84px;border-radius:12px}
+.thumb img{border-radius:12px}
+.title{font-size:15.5px;margin:3px 0 4px}
+.cdesc{font-size:13.5px;margin:0 0 4px}
+.price strong{font-size:20px}
+.acts{margin-top:8px;gap:6px}
+.btn{min-height:34px;padding:0 12px;font-size:13px;border-radius:9px}
+.btn.go{margin-left:auto}
+.acts .btn:not(.go){color:var(--mute)}
+.thumb.cpt{--tw:84px}
+.mallcard .btn.go{margin-top:6px}
+.foot{border:0;margin-top:8px}
+@media(max-width:420px){.thumb,.thumb.cpt{width:72px;height:72px;--tw:72px}.list>.card{grid-template-columns:72px minmax(0,1fr)}}
