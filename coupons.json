@@ -401,5 +401,40 @@
 "link": "https://www.shinsegaegroupnewsroom.com/emart-hosts-final-goraeit-festa-of-2026/",
 "go": "https://emart.ssg.com/",
 "img": "https://images.shinsegaegroupnewsroom.com/wp-content/uploads/2026/12/NR_Press_List-9.png"
+},
+{
+"brand": "이마트24",
+"cat": "편의점",
+"title": "연말 주류 할인전 꼬모 와인 최대 31%",
+"desc": "꼬모 와인 11종 19~31% 할인, 싱글몰트 위스키 3종 KB QR 결제 시 추가 20%, 맥주 11종 행사",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "이마트24 매장",
+"link": "https://www.news1.kr/industry/distribution/6379181",
+"go": "https://www.emart24.co.kr/"
+},
+{
+"brand": "토스페이 · 맥도날드",
+"cat": "페이",
+"title": "맥도날드 1% 무제한 할인",
+"desc": "맥도날드 앱 주문 시 토스페이(계좌·머니) 결제하면 횟수 제한 없이 1% 할인",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "맥도날드 앱",
+"link": "https://toss.im/tossfeed/article/tosspay-promotion",
+"go": "https://www.mcdonalds.co.kr/",
+"img": "https://static.toss.im/illusts/img-tosspay-tossfeed.jpg"
+},
+{
+"brand": "토스페이 · 아고다",
+"cat": "페이",
+"title": "아고다 숙소 11% 할인",
+"desc": "아고다에서 토스페이로 1달러 이상 결제 시 11% 할인 (최대 100달러)",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "아고다 (agoda.com/tosspay)",
+"link": "https://toss.im/tossfeed/article/tosspay-promotion",
+"go": "https://www.agoda.com/",
+"img": "https://static.toss.im/illusts/img-tosspay-tossfeed.jpg"
 }
 ]

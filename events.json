@@ -31,5 +31,60 @@
 "where": "NH올원뱅크 앱",
 "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512081",
 "go": "https://www.nhallonebank.com/"
+},
+{
+"brand": "경기도",
+"cat": "응모",
+"title": "패널 가입하면 GS25 3,000원 1,000명 추첨",
+"desc": "경기도 온라인 여론조사 신규 패널 가입자 대상 추첨 (만 14세 이상 경기·서울·인천 거주, 기존 패널 제외)",
+"start": "2026-12-01",
+"until": "2026-12-20",
+"where": "경기도 온라인 여론조사 사이트",
+"link": "https://survey.gg.go.kr/app/cscenter/view.do?bbsSn=12&bbscttSn=82116",
+"go": "https://survey.gg.go.kr/"
+},
+{
+"brand": "한국영유아보육·교육진흥원",
+"cat": "응모",
+"title": "설문 참여 GS25 1만원 170명 추첨",
+"desc": "대국민 데이터 제공 만족도 조사 참여자 중 추첨, 누구나 참여 가능",
+"start": "2026-11-30",
+"until": "2026-12-09",
+"where": "공식 공지 내 설문 링크",
+"link": "https://jeju.childcare.go.kr/ccef/community/notice/NoticeSl.jsp?BBSGB=47&BID=2201876&VGB=Y&flag=Sl",
+"go": "https://www.childcare.go.kr/"
+},
+{
+"brand": "행정안전부 착한가격업소",
+"cat": "응모",
+"title": "설문하고 편의점 5,000원 100명 추첨",
+"desc": "착한가격업소 만족도 설문 참여자 중 추첨 (개인정보 수집 동의자만), 우수 의견 3명 아이스크림 1만원권",
+"start": "2026-11-19",
+"until": "2026-12-16",
+"where": "착한가격업소 사이트",
+"link": "https://www.goodprice.go.kr/cmnt/boardInfo.do?bbsId=BBSCTT_00101&bbscttSn=68",
+"go": "https://www.goodprice.go.kr/"
+},
+{
+"brand": "보건복지부",
+"cat": "응모",
+"title": "영상 보고 카톡 상품권 5만원 추첨",
+"desc": "인스타 @staywithus_kr 팔로우 후 생명문화 영상 4편 시청·댓글 → 5만원 5명, GS25 5,000원 20명",
+"start": "2026-11-25",
+"until": "2026-12-10",
+"where": "인스타그램 @staywithus_kr",
+"link": "https://mw.go.kr/gallery.es?act=view&bid=0015&list_no=380697&mid=a10314000000&tag=",
+"go": "https://www.mohw.go.kr/"
+},
+{
+"brand": "한국중앙자원봉사센터",
+"cat": "응모",
+"title": "전광판 인증샷 모바일상품권 1만원",
+"desc": "KTX·강남역·명동 등 전광판 자원봉사 영상 촬영 후 해시태그 인스타 게시, 10명 추첨",
+"start": "2026-12-02",
+"until": "2026-12-11",
+"where": "인스타그램 @kvc1365",
+"link": "https://www.v1365.or.kr/news/events/read/201",
+"go": "https://www.1365.go.kr/"
 }
 ]
