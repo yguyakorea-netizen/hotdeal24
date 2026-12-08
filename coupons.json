@@ -323,5 +323,83 @@
 "where": "홈플러스 익스프레스 매장",
 "link": "https://www.segye.com/newsView/20261205502326",
 "go": "https://www.homeplus.co.kr/"
+},
+{
+"brand": "BC카드 · GS25·CU·세븐일레븐·이마트24",
+"cat": "편의점",
+"title": "편의점 1,000원 할인",
+"desc": "BC카드(회원사 개인 신용·체크) 페이북 마이태그 후 1만원 이상 결제 시",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "GS25·CU·세븐일레븐·이마트24 매장",
+"link": "https://www.greened.kr/news/articleView.html?idxno=356361",
+"go": "https://www.bccard.com/"
+},
+{
+"brand": "BC카드 · 뚜레쥬르·파리바게뜨",
+"cat": "베이커리",
+"title": "빵집 2,000원 할인",
+"desc": "BC카드 페이북 마이태그 후 2만원 이상 결제 시",
+"start": "2026-12-10",
+"until": "2026-12-31",
+"where": "뚜레쥬르·파리바게뜨 매장",
+"link": "https://www.greened.kr/news/articleView.html?idxno=356361",
+"go": "https://www.bccard.com/"
+},
+{
+"brand": "BC카드 · 아웃백·빕스·놉스",
+"cat": "기타",
+"title": "패밀리레스토랑 최대 1만원 할인",
+"desc": "BC카드 페이북 마이태그 후 10만원 이상 결제 시 아웃백·빕스 5천원, 놉스 1만원",
+"start": "2026-12-10",
+"until": "2026-12-31",
+"where": "아웃백·빕스·놉스 매장",
+"link": "https://www.greened.kr/news/articleView.html?idxno=356361",
+"go": "https://www.bccard.com/"
+},
+{
+"brand": "BC카드 · 네이버플러스 스토어",
+"cat": "페이",
+"title": "삼성페이 결제 최대 4,000원 할인",
+"desc": "BC카드 마이태그 후 삼성페이 결제, 3만원↑ 1천원·5만원↑ 2천원·10만원↑ 4천원",
+"start": "2026-12-07",
+"until": "2026-12-31",
+"where": "네이버플러스 스토어",
+"link": "https://www.greened.kr/news/articleView.html?idxno=356361",
+"go": "https://shopping.naver.com/"
+},
+{
+"brand": "롯데마트",
+"cat": "마트",
+"title": "크리스마스 케이크 예약 20% 할인",
+"desc": "사전 예약 고객 대상",
+"start": "2026-12-07",
+"until": "2026-12-16",
+"where": "롯데마트",
+"link": "https://biz.heraldcorp.com/article/10956033",
+"go": "https://www.lottemart.com/"
+},
+{
+"brand": "푸라닭",
+"cat": "치킨",
+"title": "한정판 패키지 QR로 1만원 쿠폰",
+"desc": "핫 윈터 에디션 패키지 QR 스캔→전용 앱에서 쿠폰, 홍고추마요 메뉴 주문 시 사용, 선착순·조기 소진 가능",
+"start": "2026-12-08",
+"until": "2026-12-31",
+"where": "푸라닭 앱·전국 매장(포장·배달)",
+"link": "https://www.rcast.co.kr/news/articleView.html?idxno=32269",
+"go": "https://www.puradakchicken.com/"
+},
+{
+"brand": "이마트",
+"cat": "마트",
+"title": "생삼치 전 품목 40% 할인",
+"desc": "신세계포인트 적립 시, 경남 사천시 협업 행사",
+"start": "2026-12-03",
+"until": "2026-12-09",
+"where": "이마트 매장",
+"link": "https://www.shinsegaegroupnewsroom.com/emart-hosts-final-goraeit-festa-of-2026/",
+"go": "https://emart.ssg.com/",
+"img": "https://images.shinsegaegroupnewsroom.com/wp-content/uploads/2026/12/NR_Press_List-9.png"
 }
 ]
