@@ -25,6 +25,26 @@ def save(d):
     with open(P, 'w', encoding='utf-8') as f:
         f.write('{\n' + ',\n'.join(json.dumps(k, ensure_ascii=False) + ':' + json.dumps(v, ensure_ascii=False) for k, v in sorted(d.items())) + '\n}\n')
 
+def record(d, items):
+    """items: [{"url","title","mall","price", 선택: "img","aff","cat"}] → 기록한 개수"""
+    n = 0
+    for it in items:
+        u, p = norm(it.get('url')), it.get('price')
+        if not u or not isinstance(p, (int, float)) or p <= 0:
+            continue
+        e = d.setdefault(u, {'t': it.get('title', ''), 'm': it.get('mall', ''), 'l': None, 'h': []})
+        e['t'] = (it.get('title') or e['t'])[:120]; e['m'] = it.get('mall') or e['m']
+        for k in ('img', 'aff', 'cat'):
+            if it.get(k):
+                e[k] = it[k]
+        if e['h'] and e['h'][-1][0] == today:
+            e['h'][-1][1] = min(e['h'][-1][1], int(p))
+        else:
+            e['h'].append([today, int(p)])
+        e['h'] = e['h'][-60:]
+        n += 1
+    return n
+
 def check(d, url, price):
     e = d.get(norm(url))
     old = [p for day, p in (e or {}).get('h', []) if day < today]
@@ -44,19 +64,7 @@ if __name__ == '__main__':
     cmd = sys.argv[1] if len(sys.argv) > 1 else ''
     d = load()
     if cmd == 'add':
-        n = 0
-        for it in json.load(sys.stdin):
-            u, p = norm(it.get('url')), it.get('price')
-            if not u or not isinstance(p, (int, float)) or p <= 0:
-                continue
-            e = d.setdefault(u, {'t': it.get('title', ''), 'm': it.get('mall', ''), 'l': None, 'h': []})
-            e['t'] = (it.get('title') or e['t'])[:120]; e['m'] = it.get('mall') or e['m']
-            if e['h'] and e['h'][-1][0] == today:
-                e['h'][-1][1] = min(e['h'][-1][1], int(p))
-            else:
-                e['h'].append([today, int(p)])
-            e['h'] = e['h'][-60:]
-            n += 1
+        n = record(d, json.load(sys.stdin))
         save(d); print(f'{n}개 가격 기록')
     elif cmd == 'link':
         e = d.get(norm(sys.argv[2]))
