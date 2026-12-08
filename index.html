@@ -30,7 +30,7 @@
   <a class="logo" href="./">핫딜다모아<span>24</span></a>
   <a class="pill" id="chat" href="#" hidden>알림방 입장</a>
 </div></header>
-<div class="notice"><div class="wrap"><b>제휴 고지</b> 이 사이트의 구매 링크는 쿠팡 파트너스·애드픽 등 제휴 링크로, 구매 시 운영자가 수수료를 받을 수 있어요.</div></div>
+<div class="notice"><div class="wrap"><b>제휴 고지</b> 이 사이트의 구매 링크는 쿠팡 파트너스·토스쇼핑 쉐어링크·애드픽 등 제휴 링크로, 구매 시 운영자가 수수료를 받을 수 있어요.</div></div>
 <div class="install" id="install" hidden><div class="wrap">
   <img src="icons/icon-192.png" alt="" width="40" height="40">
   <p id="installMsg"><b>핫딜24 앱</b>으로 설치하면 홈 화면에서 바로 열 수 있어요</p>
@@ -95,6 +95,8 @@ const ddayTag=s=>{const n=dleft(s);if(n===null||n<0)return '';return `<span clas
 let malls=[];
 const isCP=u=>/^https:\/\/link\.coupang\.com\//i.test(u||'');
 const CPNOTE='이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.';
+const isTS=u=>/^https:\/\/toss\.shopping\//i.test(u||'');
+const TSNOTE='이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.';
 function renderMalls(){
   const L=malls.filter(m=>/^https:\/\//i.test(m.link||'')&&(!q||(m.name+m.desc).toLowerCase().includes(q)));
   $('list').innerHTML=L.length?`<div class="mallnote">아래 링크로 들어가 구매하면 운영자가 일정 수수료를 받을 수 있어요. 구매 가격은 똑같습니다.${L.some(m=>isCP(m.link))?'<br>'+CPNOTE:''}</div>`+L.map(m=>{const n=String(m.name).length,fs=n<=3?.27:n<=5?.19:.15;return `
@@ -148,8 +150,8 @@ function render(){
     <div>
       <div class="meta"><span class="mall">${esc(d.mall)}</span>${/토스/.test(d.mall)?'<span class="tossb">최저가 보상</span>':''}<span>${esc(d.cat)}</span><span>${ago(d.created_at)}</span>${d.ended?'':ddayTag(d.until)}</div>
       <div class="title">${esc(d.title)}</div>
-      ${isCP(d.link)?'<div class="cpn">'+CPNOTE+'</div>':''}
-      <div class="price"><strong>${won(d.price)}</strong>${p?`<s>${won(d.orig)}</s>`:''}</div>
+      ${isCP(d.link)?'<div class="cpn">'+CPNOTE+'</div>':''}${isTS(d.link)?'<div class="cpn">'+TSNOTE+'</div>':''}
+      <div class="price"><strong>${d.price>0?won(d.price):'가격은 링크에서 확인'}</strong>${p?`<s>${won(d.orig)}</s>`:''}</div>
       <div class="acts">
         ${typeof d.id==='number'?`<button class="btn" data-up="${d.id}" aria-pressed="${!!voted[d.id]}" ${voted[d.id]||d.ended?'disabled':''}>👍 추천 ${Number(d.up)}</button>`:''}
         <button class="btn" data-save="${esc(String(d.id))}" aria-pressed="${!!saved[d.id]}">${saved[d.id]?'♥ 찜함':'♡ 찜'}</button>
