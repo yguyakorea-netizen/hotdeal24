@@ -59,7 +59,7 @@
 <script>
 {
 const C=window.HD_CONFIG||{};
-const CATS=['전체','찜','쿠폰','토스','마감','1만원','직구','이벤트','제휴몰','살림','생활','육아','뷰티','패션','반려','디지털','가전','식품','건강','여행','캠핑·스포츠'];
+const CATS=['전체','인기','찜','쿠폰','토스','마감','1만원','직구','이벤트','제휴몰','살림','생활','육아','뷰티','패션','반려','디지털','가전','식품','건강','여행','캠핑·스포츠'];
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const won=n=>Number(n).toLocaleString('ko-KR')+'원';
@@ -70,12 +70,12 @@ const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v)
 
 if(C.OPENCHAT_URL){$('chat').href=C.OPENCHAT_URL;$('chat').hidden=false;$('chat').target='_blank';$('chat').rel='noopener'}
 
-const ALIAS={toss:'토스','토스최저가':'토스',deadline:'마감','오늘마감':'마감',under10k:'1만원','1만원이하':'1만원',global:'직구','해외직구':'직구',event:'이벤트',events:'이벤트','앱테크':'이벤트',mall:'제휴몰',malls:'제휴몰','제휴몰바로가기':'제휴몰',coupon:'쿠폰',coupons:'쿠폰','할인쿠폰':'쿠폰','할인/쿠폰':'쿠폰','할인':'쿠폰',saved:'찜'};
+const ALIAS={top:'인기',best:'인기','인기top':'인기',toss:'토스','토스최저가':'토스',deadline:'마감','오늘마감':'마감',under10k:'1만원','1만원이하':'1만원',global:'직구','해외직구':'직구',event:'이벤트',events:'이벤트','앱테크':'이벤트',mall:'제휴몰',malls:'제휴몰','제휴몰바로가기':'제휴몰',coupon:'쿠폰',coupons:'쿠폰','할인쿠폰':'쿠폰','할인/쿠폰':'쿠폰','할인':'쿠폰',saved:'찜'};
 const catFromHash=()=>{let h='';try{h=decodeURIComponent(location.hash.slice(1)).trim()}catch(e){h=location.hash.slice(1)}h=ALIAS[h]||ALIAS[h.toLowerCase()]||h;return CATS.includes(h)?h:'전체'};
 let deals=[],voted=store.get('hd24_votes',{}),saved=store.get('hd24_saved',{}),cat=catFromHash(),sort='new',q='';
 
 const nSaved=()=>deals.filter(d=>saved[d.id]).length;
-const QUICK=[['전체','🔥','전체 핫딜'],['마감','⏰','마감임박'],['1만원','💸','1만원 이하'],['직구','🌏','해외직구'],['토스','🔵','토스 최저가'],['쿠폰','🎟','할인·쿠폰'],['이벤트','🎁','이벤트'],['제휴몰','🛍','제휴몰'],['찜','♥','찜']];
+const QUICK=[['전체','🔥','전체 핫딜'],['인기','🏆','인기 TOP'],['마감','⏰','마감임박'],['1만원','💸','1만원 이하'],['직구','🌏','해외직구'],['토스','🔵','토스 최저가'],['쿠폰','🎟','할인·쿠폰'],['이벤트','🎁','이벤트'],['제휴몰','🛍','제휴몰'],['찜','♥','찜']];
 function tabs(){$('quick').innerHTML=QUICK.map(([c,ic,l])=>`<button class="qk" aria-pressed="${c===cat}" data-c="${c}"><i aria-hidden="true">${ic}</i><span>${c==='찜'?l+' '+nSaved():l}</span></button>`).join('');
   const Q=QUICK.map(x=>x[0]);$('tabs').innerHTML=CATS.filter(c=>!Q.includes(c)).map(c=>`<button class="tab" aria-pressed="${c===cat}" data-c="${c}">${c}</button>`).join('')}
 const today=()=>{const d=new Date();return new Date(d.getFullYear(),d.getMonth(),d.getDate())};
@@ -99,7 +99,7 @@ function renderMalls(){
 let coupons=[],events=[];
 const OVERSEAS=/알리|aliexpress|아마존|amazon|테무|temu|큐텐|qoo10|직구|iherb|아이허브/i;
 const soon=x=>{const n=dleft(x.until);return n!==null&&n>=0&&n<=3};
-const inCat=d=>cat==='전체'||(cat==='찜'?saved[d.id]:cat==='1만원'?Number(d.price)>0&&Number(d.price)<=10000&&!d.ended:cat==='토스'?/토스/.test(d.mall):cat==='직구'?OVERSEAS.test(d.mall+' '+d.title)||d.cat==='해외직구':cat==='마감'?soon(d):d.cat===cat);
+const inCat=d=>cat==='전체'||(cat==='인기'?!d.ended:cat==='찜'?saved[d.id]:cat==='1만원'?Number(d.price)>0&&Number(d.price)<=10000&&!d.ended:cat==='토스'?/토스/.test(d.mall):cat==='직구'?OVERSEAS.test(d.mall+' '+d.title)||d.cat==='해외직구':cat==='마감'?soon(d):d.cat===cat);
 const BRANDS=[[/배민|배달의민족/,'배달의민족','#2ac1bc','#fff','https://play-lh.googleusercontent.com/HEBJci4dRRkkqx3edgDe5bWKpErSnL2jU_WgzsvgNxqheR6Rw9yN01iAoqubwMbg-xOyGbMlkjBU5rAoS8QBPQ=s256'],[/쿠팡이츠/,'쿠팡이츠','#00a5e5','#fff','https://play-lh.googleusercontent.com/CBkhhaayZnh_KbjEcNjUwicICY8BPhzkpM_FTEinbFTPuE8L4ptnYBNCKjbTw6f34KSgvKyhI99BclOkhy0R=s256'],[/요기요/,'요기요','#fa0050','#fff','https://play-lh.googleusercontent.com/Wfho90kJrV3tFfOQK0SBoEllT9gIUM0V9YyuRqRgQtfYWPRuRGG6fSNqJ0oYv-D7ukzydj_nw3-fBjmIu_z4BQ=s256'],[/땡겨요/,'땡겨요','#ff5f00','#fff','https://play-lh.googleusercontent.com/IZqyzfpuzP8HjPdGDSQm0Yjm_1JxeOLlH5RRKRS7D04qAkgzQaQaNML--Ewxk_WGqht1HdiEfFFVSAFHENvT=s256'],[/GS25/i,'GS25','#0a8fd8','#fff','https://play-lh.googleusercontent.com/K_O-u1tTmpwD-EXSBv7z52XGBNu4ANCSIpJz_YnTraPdI05KUP5TBRn7OStu-CzpHcediDyVZN4VAHzGrbvk=s256'],[/^CU|CU\b/,'CU','#652f8d','#fff','https://play-lh.googleusercontent.com/BrsA4goInqyz4gCt94UWc2eaJdCGamjAnBpPVSSFXcPPaTf1xWgfYB2-5e_-1YYV4MtfJdqa--DKwz1raQkN=s256'],[/세븐일레븐/,'세븐일레븐','#00704a','#fff'],[/이마트24/,'이마트24','#ffb81c','#222'],[/스타벅스/,'스타벅스','#00704a','#fff','https://play-lh.googleusercontent.com/vD7K2him82DhJFyfPjw9WbPIXTqLoS8_LoC4GPpfBKKsc2apjowqvcCw2l9zNRrI_YbortUyLhfKW14ePgL0pA=s256'],[/메가커피|메가MGC/,'메가커피','#ffd400','#3a2a1a'],[/컴포즈/,'컴포즈커피','#ffd600','#222'],[/빽다방/,'빽다방','#ffe100','#1d2d6b'],[/투썸/,'투썸플레이스','#222','#fff'],[/이디야/,'이디야커피','#1b2e5a','#fff'],[/버거킹/,'버거킹','#d62300','#ffe9c7'],[/맥도날드/,'맥도날드','#da291c','#ffc72c'],[/KFC/,'KFC','#a3080c','#fff'],[/롯데리아/,'롯데리아','#e60012','#fff'],[/파리바게뜨/,'파리바게뜨','#1c3f94','#fff'],[/뚜레쥬르/,'뚜레쥬르','#00704a','#fff'],[/CGV/,'CGV','#e71a0f','#fff'],[/메가박스/,'메가박스','#351f66','#fff'],[/롯데시네마/,'롯데시네마','#ed1c24','#fff'],[/네이버페이/,'네이버페이','#03c75a','#fff'],[/카카오페이/,'카카오페이','#ffeb00','#191919'],[/토스/,'토스','#0064ff','#fff'],[/컬리/,'컬리','#5f0080','#fff'],[/쿠팡/,'쿠팡','#e52528','#fff'],[/홈플러스/,'홈플러스','#e2001a','#fff'],[/롯데마트/,'롯데마트','#ed1c24','#fff'],[/이마트/,'이마트','#ffb81c','#222'],[/티빙/,'티빙','#ff153c','#fff'],[/넷플릭스/,'넷플릭스','#141414','#e50914']];
 const cpBrand=c=>{const parts=String(c.brand||'').split(/\s*·\s*/);const main=parts[0]||'';const hit=BRANDS.find(b=>b[0].test(main))||BRANDS.find(b=>b[0].test(c.brand+' '+(c.where||'')));const sub=parts.slice(1).join(' · ');return hit?{name:hit[1],bg:hit[2],fg:hit[3],icon:hit[4]||'',sub}:{name:main||'할인',bg:'var(--red)',fg:'#fff',sub}};
 const cpBadge=c=>{const m=String(c.title||'').match(/\d\+\d|반값|무료|최대\s?\d+%|\d+%|[\d,]+원/);return m?m[0].replace(/\s/g,''):''};
@@ -129,7 +129,7 @@ function render(){
   if(cat==='제휴몰')return renderMalls();
   let L=deals.filter(d=>inCat(d)&&(!q||(d.title+d.mall).toLowerCase().includes(q)));
   L.forEach(d=>{if(d.until&&dleft(d.until)<0)d.ended=true});
-  L.sort(sort==='end'?(a,b)=>(dleft(a.until)??999)-(dleft(b.until)??999):sort==='hot'?(a,b)=>b.up-a.up:sort==='off'?(a,b)=>pct(b)-pct(a):(a,b)=>new Date(b.created_at)-new Date(a.created_at));
+  L.sort(cat==='인기'?(a,b)=>(Number(b.up)||0)-(Number(a.up)||0)||new Date(b.created_at)-new Date(a.created_at):sort==='end'?(a,b)=>(dleft(a.until)??999)-(dleft(b.until)??999):sort==='hot'?(a,b)=>b.up-a.up:sort==='off'?(a,b)=>pct(b)-pct(a):(a,b)=>new Date(b.created_at)-new Date(a.created_at));
   L.sort((a,b)=>(a.ended?1:0)-(b.ended?1:0));
   $('list').innerHTML=L.length?L.map(d=>{const p=pct(d);return `
   <article class="card${d.ended?' end':''}">
@@ -155,7 +155,7 @@ $('list').addEventListener('click',e=>{
   store.set('hd24_saved',saved);tabs();render();
 });
 
-const onTab=e=>{const b=e.target.closest('[data-c]');if(!b)return;cat=b.dataset.c;history.replaceState(null,'',cat==='전체'?location.pathname:'#'+(cat==='쿠폰'?'coupon':cat==='제휴몰'?'mall':({'토스':'toss','마감':'deadline','1만원':'under10k','직구':'global','이벤트':'event'})[cat]||cat));tabs();render()};
+const onTab=e=>{const b=e.target.closest('[data-c]');if(!b)return;cat=b.dataset.c;history.replaceState(null,'',cat==='전체'?location.pathname:'#'+(cat==='쿠폰'?'coupon':cat==='제휴몰'?'mall':({'인기':'top','토스':'toss','마감':'deadline','1만원':'under10k','직구':'global','이벤트':'event'})[cat]||cat));tabs();render()};
 $('tabs').addEventListener('click',onTab);$('quick').addEventListener('click',e=>{onTab(e);window.scrollTo({top:0})});
 window.addEventListener('hashchange',()=>{cat=catFromHash();tabs();render()});
 $('q').addEventListener('input',e=>{q=e.target.value.trim().toLowerCase();render()});
