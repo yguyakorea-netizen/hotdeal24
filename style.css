@@ -123,3 +123,11 @@ button{cursor:pointer}
 .qk i{width:44px;height:44px;font-size:21px}
 .qk span{font-size:12px}
 .tossb{background:#e8f1ff;color:#0064ff;font-weight:800;border-radius:6px;padding:0 6px}
+
+/* 🎄 크리스마스 시즌 헤더 (12월). 시즌 끝나면 이 블록만 지우면 원래 빨간 헤더로 돌아감 */
+.top{background:radial-gradient(circle at 20% -40%,#1e6b45,#134a30 70%);position:sticky}
+.top::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.55;background-image:radial-gradient(#fff 1.2px,transparent 1.6px),radial-gradient(#fff 1px,transparent 1.4px);background-size:46px 46px,29px 29px;background-position:7px 9px,19px 23px}
+.top .wrap{position:relative;z-index:1}
+.logo span{background:#e5251c;color:#fff}
+.pill{color:#134a30}
+.logo::before{content:"🎄";margin-right:6px;font-size:.85em}
