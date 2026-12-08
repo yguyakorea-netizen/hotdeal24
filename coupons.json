@@ -744,5 +744,27 @@
 "where": "세븐일레븐 매장",
 "link": "https://supple.kr/news/cmx40f9cxdziikwp8k31bq07c",
 "go": "https://www.7-eleven.co.kr/"
+},
+{
+"brand": "빽다방",
+"cat": "카페",
+"title": "미니언즈 신메뉴+굿즈 1,000원 할인",
+"desc": "초코바나나 신메뉴와 미니언즈 굿즈 함께 구매 시 1,000원 할인 (2027 탁상달력 제외, 굿즈는 12/10 출시)",
+"start": "2026-12-03",
+"until": "2027-01-31",
+"where": "빽다방 매장",
+"link": "https://www.gpkorea.com/news/articleView.html?idxno=149263",
+"go": "https://paikdabang.com/"
+},
+{
+"brand": "세븐일레븐",
+"cat": "편의점",
+"title": "연말 샴페인 12종 최대 25% 할인",
+"desc": "제휴카드·간편결제로 사면 요일별 20~25% 현장 할인, 한정 수량",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "세븐일레븐 매장",
+"link": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1446412",
+"go": "https://www.7-eleven.co.kr/"
 }
 ]

@@ -230,5 +230,16 @@
 "link": "https://aboutpet.co.kr/eventNew/detail?eventNo=1495",
 "go": "https://aboutpet.co.kr/",
 "img": "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/event/1495/c27ad6d6-e67c-42dc-972e-9f0d890b69ce.jpg"
+},
+{
+"brand": "더페이스샵",
+"cat": "출석",
+"title": "출석 30일에 포인트 1,500P",
+"desc": "로그인 후 매일 출석 버튼, 연속 10일 500P·20일 1,000P·30일 1,500P (월 최대 1,500P, 다음달 1일 지급)",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "더페이스샵 공식몰 이벤트 > 출석체크",
+"link": "https://www.thefaceshop.com/mall/event/attendance_event/attendance.jsp",
+"go": "https://www.thefaceshop.com/"
 }
 ]
