@@ -64,7 +64,7 @@ function render(){
   L.sort((a,b)=>(a.ended?1:0)-(b.ended?1:0));
   $('list').innerHTML=L.length?L.map(d=>{const p=pct(d);return `
   <article class="card${d.ended?' end':''}">
-    <div class="thumb">${p?`<span class="off">${p}%</span>`:''}${esc(String(d.cat).slice(0,2))}</div>
+    <div class="thumb">${esc(String(d.cat).slice(0,2))}${/^https:\/\//i.test(d.img||'')?`<img src="${esc(d.img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:''}${p?`<span class="off">${p}%</span>`:''}</div>
     <div>
       <div class="meta"><span class="mall">${esc(d.mall)}</span><span>${esc(d.cat)}</span><span>${ago(d.created_at)}</span></div>
       <div class="title">${esc(d.title)}</div>
@@ -99,7 +99,7 @@ function merge(json,db){
   const seen=new Map();
   for(const d of db||[])seen.set(linkKey(d.link),d);
   for(const d of json){const k=linkKey(d.link),ex=seen.get(k);
-    if(ex){ex.ended=ex.ended||d.ended;continue}
+    if(ex){ex.ended=ex.ended||d.ended;if(!ex.img&&d.img)ex.img=d.img;continue}
     seen.set(k,d)}
   return [...seen.values()];
 }
