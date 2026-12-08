@@ -678,5 +678,38 @@
 "where": "배스킨라빈스 앱·매장",
 "link": "https://www.segye.com/newsView/20261128502009",
 "go": "https://www.baskinrobbins.co.kr/"
+},
+{
+"brand": "쿠팡",
+"cat": "마트",
+"title": "겨울 패션 최대 2만원 쿠폰",
+"desc": "패딩·방한화 등 5만여 개, 여성 최대 2만원·남성 1.5만원·키즈 1만원 쿠폰, 매일 오전 7시 브랜드데이",
+"start": "2026-12-08",
+"until": "2026-12-13",
+"where": "쿠팡 앱·웹",
+"link": "https://www.todayeconomic.com/news/article.html?no=33194",
+"go": "https://www.coupang.com/"
+},
+{
+"brand": "쿠팡",
+"cat": "마트",
+"title": "펫페어 6만4천여 개 특가",
+"desc": "반려동물 용품 95개 브랜드 특가전",
+"start": "2026-12-05",
+"until": "2026-12-14",
+"where": "쿠팡 앱·웹",
+"link": "https://www.segye.com/newsView/20261205502326",
+"go": "https://www.coupang.com/"
+},
+{
+"brand": "홈플러스 익스프레스",
+"cat": "마트",
+"title": "노르웨이 생연어 반값 16,900원",
+"desc": "멤버십 회원 400g 기준, 피자·치킨·슬라이스치즈 1+1도 함께 진행 (오늘까지)",
+"start": "2026-12-04",
+"until": "2026-12-09",
+"where": "홈플러스 익스프레스 매장",
+"link": "https://www.segye.com/newsView/20261205502326",
+"go": "https://www.homeplus.co.kr/"
 }
 ]
