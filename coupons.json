@@ -645,5 +645,38 @@
 "where": "GS25 연남한양점",
 "link": "https://www.newspim.com/news/view/20261207000050",
 "go": "https://gs25.gsretail.com/"
+},
+{
+"brand": "파리바게뜨",
+"cat": "베이커리",
+"title": "크리스마스 케이크 최대 30% 할인",
+"desc": "파바앱 사전예약 시 최대 30% 할인, 12/21~25 지정 매장 수령",
+"start": "2026-11-28",
+"until": "2026-12-19",
+"where": "파리바게뜨 앱·매장",
+"link": "https://www.segye.com/newsView/20261128502009",
+"go": "https://www.paris.co.kr/"
+},
+{
+"brand": "뚜레쥬르",
+"cat": "베이커리",
+"title": "시즌 케이크 35종 최대 30% 할인",
+"desc": "뚜레쥬르 앱 사전예약, 12/18~25 매장 수령",
+"start": "2026-11-28",
+"until": "2026-12-22",
+"where": "뚜레쥬르 앱·매장",
+"link": "https://www.segye.com/newsView/20261128502009",
+"go": "https://www.tlj.co.kr/"
+},
+{
+"brand": "배스킨라빈스",
+"cat": "기타",
+"title": "아이스크림 케이크 최대 30% 혜택",
+"desc": "크리스마스 아이스크림 케이크 12종 사전예약 고객 대상",
+"start": "2026-11-28",
+"until": "2026-12-15",
+"where": "배스킨라빈스 앱·매장",
+"link": "https://www.segye.com/newsView/20261128502009",
+"go": "https://www.baskinrobbins.co.kr/"
 }
 ]
