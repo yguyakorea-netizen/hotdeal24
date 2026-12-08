@@ -141,5 +141,27 @@
 "where": "전국 프랭크버거 매장",
 "link": "https://www.thepublic.kr/news/articleView.html?idxno=330317",
 "go": "https://www.frankburger.co.kr/"
+},
+{
+"brand": "신한은행",
+"cat": "응모",
+"title": "매일 응모로 치킨·피자 기프티콘 랜덤",
+"desc": "신한 SOL 앱 · 만 14세 이상 · 하루 1회 응모(BBQ·도미노·배라·투썸·GS25 등) + 마이신한포인트 최대 2,026P 랜덤",
+"start": "2026-11-24",
+"until": "2026-12-13",
+"where": "신한 슈퍼SOL 앱",
+"link": "https://www.newstnt.com/news/articleView.html?idxno=730280",
+"go": "https://www.shinhan.com/"
+},
+{
+"brand": "쿠팡 · KB국민카드",
+"cat": "응모",
+"title": "와우카드 결제하면 매주 쿠팡캐시 추첨",
+"desc": "쿠팡 와우카드(Visa) 결제 시 응모권 자동 적립 · 온누리 가맹점 5배·일반 3배 · 쿠팡 앱에서 응모 신청 필요",
+"start": "2026-12-14",
+"until": "2027-01-24",
+"where": "쿠팡 앱",
+"link": "https://www.newsian.co.kr/news/articleView.html?idxno=102749",
+"go": "https://www.coupang.com/"
 }
 ]

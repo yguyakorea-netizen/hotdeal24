@@ -612,5 +612,27 @@
 "where": "배달특급 앱",
 "link": "https://www.nuriilbo.com/news/article.html?no=956235",
 "go": "https://www.tgd.kr/"
+},
+{
+"brand": "도미노피자",
+"cat": "피자",
+"title": "모든 피자 포장 40% 할인",
+"desc": "온라인 회원 · 홈페이지/앱 포장 주문 · M/L 1회 2판까지 · 세트·마이키친 제외, 중복할인 불가",
+"start": "2026-12-01",
+"until": "2026-12-29",
+"where": "도미노피자 앱·홈페이지",
+"link": "https://web.dominos.co.kr/event/viewHtml?seq=2184&gubun=E0200",
+"go": "https://web.dominos.co.kr/"
+},
+{
+"brand": "도미노피자 · KT",
+"cat": "피자",
+"title": "KT 고객 방문포장 반값",
+"desc": "KT 멤버십 앱 쿠폰 받아 도미노 앱 포장 주문 · 2만5천~4만5천원 주문 · 최대 22,500원 할인",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "도미노피자 앱 (KT 멤버십 쿠폰)",
+"link": "https://www.newsworker.co.kr/news/articleView.html?idxno=517157",
+"go": "https://web.dominos.co.kr/"
 }
 ]
