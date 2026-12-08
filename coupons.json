@@ -292,17 +292,6 @@
 "go": "https://apps.apple.com/kr/app/id1530874203"
 },
 {
-"brand": "뚜레쥬르 · 11번가",
-"cat": "베이커리",
-"title": "크리스마스 케이크 23% 할인",
-"desc": "홀리데이 스트로베리·블랙 퀸 e쿠폰 23%, 신상 케이크·금액권 20%. 오늘 하루, 저녁 7시 LIVE11 방송 특가",
-"start": "2026-12-08",
-"until": "2026-12-08",
-"where": "11번가",
-"link": "https://www.specialtimes.co.kr/news/articleView.html?idxno=494878",
-"go": "https://www.11st.co.kr/"
-},
-{
 "brand": "파스쿠찌",
 "cat": "카페",
 "title": "크리스마스 케이크 예약 25% 혜택",
@@ -634,5 +623,27 @@
 "where": "도미노피자 앱 (KT 멤버십 쿠폰)",
 "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=517157",
 "go": "https://web.dominos.co.kr/"
+},
+{
+"brand": "배민 · 컴포즈커피",
+"cat": "카페",
+"title": "디즈니 굿즈 세트 1,500원 할인",
+"desc": "배민 주문 시 아메리카노+디즈니 랜덤 굿즈(키링·스퀴시) 2종 세트 1,500원 할인, 기간 중 1일 1회",
+"start": "2026-12-01",
+"until": "2026-12-13",
+"where": "배달의민족 앱(배달·포장)",
+"link": "https://www.specialtimes.co.kr/news/articleView.html?idxno=492538",
+"go": "https://composecoffee.com/"
+},
+{
+"brand": "GS25",
+"cat": "편의점",
+"title": "FC서울 굿즈 70여종 20% 할인",
+"desc": "FC서울 우승 기념, GS페이 결제 시 공식 굿즈 20% 현장 할인 (FC서울 특화매장 연남한양점 한정)",
+"start": "2026-12-07",
+"until": "2026-12-20",
+"where": "GS25 연남한양점",
+"link": "https://www.newspim.com/news/view/20261207000050",
+"go": "https://gs25.gsretail.com/"
 }
 ]

@@ -163,5 +163,49 @@
 "where": "쿠팡 앱",
 "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102749",
 "go": "https://www.coupang.com/"
+},
+{
+"brand": "한국교통안전공단",
+"cat": "응모",
+"title": "컴포즈 아메리카노 200명 추첨",
+"desc": "공식 SNS 팔로우 후 3분 만족도 설문 참여·팔로우 인증, 1인 1회, 12/30 발표",
+"start": "2026-12-02",
+"until": "2026-12-20",
+"where": "한국교통안전공단 인스타그램",
+"link": "https://www.instagram.com/p/DgbN4vihy8p/",
+"go": "https://www.kotsa.or.kr/"
+},
+{
+"brand": "JDC",
+"cat": "응모",
+"title": "퀴즈 맞히면 편의점 5,000원 10명 추첨",
+"desc": "JDC 인스타그램 팔로우·좋아요 후 퀴즈 정답 댓글, 12/22 발표",
+"start": "2026-12-01",
+"until": "2026-12-17",
+"where": "JDC 인스타그램",
+"link": "https://www.instagram.com/p/DgY3Lfnvq_k/",
+"go": "https://www.jdcenter.com/"
+},
+{
+"brand": "국립나주병원",
+"cat": "응모",
+"title": "설문하고 배달상품권 5만원 등 55명 추첨",
+"desc": "국민생각함 '대국민 인식도 조사' 참여, 치킨·커피 기프티콘 포함 55명, 12/24 발표",
+"start": "2026-11-30",
+"until": "2026-12-11",
+"where": "국민생각함(epeople.go.kr)",
+"link": "https://tech-log.co.kr/gov-survey-gifticon-events/",
+"go": "https://www.epeople.go.kr/"
+},
+{
+"brand": "외교부",
+"cat": "응모",
+"title": "설문하고 모바일상품권 1만원 50명 추첨",
+"desc": "국민생각함 '공공데이터 수요조사' 참여 후 추첨",
+"start": "2026-12-08",
+"until": "2026-12-31",
+"where": "국민생각함(epeople.go.kr)",
+"link": "https://tech-log.co.kr/gov-survey-gifticon-events/",
+"go": "https://www.epeople.go.kr/"
 }
 ]
