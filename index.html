@@ -50,6 +50,7 @@
     <input id="q" type="search" placeholder="상품명, 쇼핑몰 검색" aria-label="검색">
     <select id="sort" aria-label="정렬">
       <option value="new">최신순</option>
+      <option value="low">가격 낮은순</option>
       <option value="hot">추천순</option>
       <option value="off">할인율순</option>
       <option value="end">마감임박순</option>
@@ -146,7 +147,7 @@ function render(){
   if(cat==='제휴몰')return renderMalls();
   let L=deals.filter(d=>inCat(d)&&(!q||(d.title+d.mall).toLowerCase().includes(q)));
   L.forEach(d=>{if(d.until&&dleft(d.until)<0)d.ended=true});
-  L.sort(cat==='인기'?(a,b)=>(Number(b.up)||0)-(Number(a.up)||0)||new Date(b.created_at)-new Date(a.created_at):sort==='end'?(a,b)=>(dleft(a.until)??999)-(dleft(b.until)??999):sort==='hot'?(a,b)=>b.up-a.up:sort==='off'?(a,b)=>pct(b)-pct(a):(a,b)=>new Date(b.created_at)-new Date(a.created_at));
+  L.sort(cat==='인기'?(a,b)=>(Number(b.up)||0)-(Number(a.up)||0)||new Date(b.created_at)-new Date(a.created_at):sort==='end'?(a,b)=>(dleft(a.until)??999)-(dleft(b.until)??999):sort==='low'?(a,b)=>((Number(a.price)||1e12)-(Number(b.price)||1e12)):sort==='hot'?(a,b)=>b.up-a.up:sort==='off'?(a,b)=>pct(b)-pct(a):(a,b)=>new Date(b.created_at)-new Date(a.created_at));
   L.sort((a,b)=>(a.ended?1:0)-(b.ended?1:0));
   $('list').innerHTML=L.length?L.map(d=>{const p=pct(d);return `
   <article class="card${d.ended?' end':''}">
