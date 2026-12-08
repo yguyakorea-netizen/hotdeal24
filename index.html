@@ -85,7 +85,7 @@ const cpBrand=c=>{const parts=String(c.brand||'').split(/\s*·\s*/);const main=p
 const cpBadge=c=>{const m=String(c.title||'').match(/\d\+\d|반값|무료|최대\s?\d+%|\d+%|[\d,]+원/);return m?m[0].replace(/\s/g,''):''};
 const cpThumb=c=>{const b=cpBrand(c),bd=cpBadge(c),n=b.name.length;const fs=n<=2?34:n<=3?27:n<=4?21:n<=5?17:n<=6?14:12;
   const src=/^https:\/\//i.test(c.img||'')?c.img:b.icon;const img=src?`<img src="${esc(src)}" alt="${esc(b.name)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:'';
-  return `<div class="thumb cpt" style="--bb:${b.bg};--bf:${b.fg}"><b style="font-size:calc(var(--tw) * ${fs/100})">${esc(b.name)}</b>${b.sub?`<small>${esc(b.sub)}</small>`:''}${img}${bd?`<span class="off">${esc(bd)}</span>`:''}</div>`};
+  return `<div class="thumb cpt" style="--bb:${b.bg};--bf:${b.fg}"><span class="cptx"><b style="font-size:calc(var(--tw) * ${fs/100})">${esc(b.name)}</b>${b.sub?`<small>${esc(b.sub)}</small>`:''}</span>${img}${bd?`<span class="off">${esc(bd)}</span>`:''}</div>`};
 function renderCoupons(){
   const L=coupons.filter(c=>{const n=dleft(c.until);return n===null||n>=0}).filter(c=>!q||(c.brand+c.title+c.desc).toLowerCase().includes(q))
     .sort((a,b)=>{const sa=dleft(a.start)>0,sb=dleft(b.start)>0;if(sa!==sb)return sa?1:-1;return (dleft(a.until)??999)-(dleft(b.until)??999)});

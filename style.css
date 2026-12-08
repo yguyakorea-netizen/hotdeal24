@@ -76,3 +76,4 @@ button{cursor:pointer}
 .thumb.cpt img{z-index:1}
 .thumb.cpt .off{z-index:2}
 @media(max-width:420px){.thumb.cpt{--tw:76px}}
+.thumb.cpt .cptx{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:4px;padding:8px;box-sizing:border-box;overflow:hidden;border-radius:12px}
