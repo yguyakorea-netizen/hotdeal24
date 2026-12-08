@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>핫딜다모아24 · 오늘의 최저가 핫딜</title>
+<meta name="description" content="살림·생활·육아·뷰티·패션·반려·디지털·식품 핫딜과 최저가 정보를 매일 모아 보여드려요.">
+<meta property="og:title" content="핫딜다모아24 · 오늘의 최저가 핫딜">
+<meta property="og:description" content="매일 업데이트되는 생활 핫딜 모음">
+<meta name="theme-color" content="#e5251c">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="./">핫딜다모아<span>24</span></a>
+  <a class="pill" id="chat" href="#" hidden>알림방 입장</a>
+</div></header>
+<div class="notice"><div class="wrap"><b>제휴 고지</b> · 이 사이트의 구매 링크는 쿠팡 파트너스·애드픽 등 제휴 링크일 수 있으며, 이를 통해 운영자가 일정 수수료를 받을 수 있습니다.</div></div>
+
+<section class="wrap ctrl">
+  <div class="tabs" id="tabs" role="toolbar" aria-label="카테고리"></div>
+  <div class="row">
+    <input id="q" type="search" placeholder="상품명, 쇼핑몰 검색" aria-label="검색">
+    <select id="sort" aria-label="정렬">
+      <option value="new">최신순</option>
+      <option value="hot">추천순</option>
+      <option value="off">할인율순</option>
+    </select>
+  </div>
+</section>
+
+<main class="wrap"><div class="list" id="list"><div class="empty">핫딜을 불러오는 중이에요…</div></div></main>
+
+<footer class="wrap foot">
+  가격·재고·배송비는 판매처 사정으로 바뀔 수 있으니 구매 전 꼭 확인해주세요.<br>
+  © 핫딜다모아24
+</footer>
+
+<script src="config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script>
+{
+const C=window.HD_CONFIG||{};
+const CATS=['전체','찜','살림','생활','육아','뷰티','패션','반려','디지털','식품'];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const won=n=>Number(n).toLocaleString('ko-KR')+'원';
+const ago=t=>{const m=Math.floor((Date.now()-new Date(t))/6e4);return m<1?'방금':m<60?m+'분 전':m<1440?Math.floor(m/60)+'시간 전':Math.floor(m/1440)+'일 전'};
+const pct=d=>d.orig&&d.orig>d.price?Math.round((1-d.price/d.orig)*100):0;
+const safe=u=>/^https?:\/\//i.test(u)?u:'#';
+const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+
+if(C.OPENCHAT_URL){$('chat').href=C.OPENCHAT_URL;$('chat').hidden=false;$('chat').target='_blank';$('chat').rel='noopener'}
+
+let deals=[],voted=store.get('hd24_votes',{}),saved=store.get('hd24_saved',{}),cat=decodeURIComponent(location.hash.slice(1))||'전체',sort='new',q='';
+if(!CATS.includes(cat))cat='전체';
+
+const nSaved=()=>deals.filter(d=>saved[d.id]).length;
+function tabs(){$('tabs').innerHTML=CATS.map(c=>`<button class="tab" aria-pressed="${c===cat}" data-c="${c}">${c==='찜'?'♥ 찜 '+nSaved():c}</button>`).join('')}
+function render(){
+  let L=deals.filter(d=>(cat==='전체'||(cat==='찜'?saved[d.id]:d.cat===cat))&&(!q||(d.title+d.mall).toLowerCase().includes(q)));
+  L.sort(sort==='hot'?(a,b)=>b.up-a.up:sort==='off'?(a,b)=>pct(b)-pct(a):(a,b)=>new Date(b.created_at)-new Date(a.created_at));
+  L.sort((a,b)=>(a.ended?1:0)-(b.ended?1:0));
+  $('list').innerHTML=L.length?L.map(d=>{const p=pct(d);return `
+  <article class="card${d.ended?' end':''}">
+    <div class="thumb">${p?`<span class="off">${p}%</span>`:''}${esc(String(d.cat).slice(0,2))}</div>
+    <div>
+      <div class="meta"><span class="mall">${esc(d.mall)}</span><span>${esc(d.cat)}</span><span>${ago(d.created_at)}</span></div>
+      <div class="title">${esc(d.title)}</div>
+      <div class="price"><strong>${won(d.price)}</strong>${p?`<s>${won(d.orig)}</s>`:''}</div>
+      <div class="acts">
+        <button class="btn" data-up="${Number(d.id)}" aria-pressed="${!!voted[d.id]}" ${voted[d.id]||d.ended?'disabled':''}>👍 추천 ${Number(d.up)}</button>
+        <button class="btn" data-save="${Number(d.id)}" aria-pressed="${!!saved[d.id]}">${saved[d.id]?'♥ 찜함':'♡ 찜'}</button>
+        ${d.ended?'<span class="btn dim">종료된 딜</span>':`<a class="btn go" href="${esc(safe(d.link))}" target="_blank" rel="noopener sponsored">구매하러 가기 →</a>`}
+      </div>
+    </div>
+  </article>`}).join(''):cat==='찜'?'<div class="empty">아직 찜한 딜이 없어요.<br>마음에 드는 딜의 ♡ 찜 버튼을 눌러 저장해보세요.</div>':'<div class="empty">조건에 맞는 딜이 없어요.<br>다른 카테고리를 확인해보세요.</div>';
+}
+
+$('list').addEventListener('click',e=>{
+  const b=e.target.closest('[data-save]');if(!b)return;
+  const id=b.dataset.save;saved[id]?delete saved[id]:saved[id]=1;
+  store.set('hd24_saved',saved);tabs();render();
+});
+
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;cat=b.dataset.c;history.replaceState(null,'',cat==='전체'?location.pathname:'#'+cat);tabs();render()});
+$('q').addEventListener('input',e=>{q=e.target.value.trim().toLowerCase();render()});
+$('sort').addEventListener('change',e=>{sort=e.target.value;render()});
+tabs();
+
+if(!window.supabase||!C.SUPABASE_URL||C.SUPABASE_URL.includes('여기에')){
+  $('list').innerHTML='<div class="empty">config.js에 Supabase 주소와 키를 넣어주세요.</div>';
+}else{
+  const sb=window.supabase.createClient(C.SUPABASE_URL,C.SUPABASE_ANON_KEY);
+  $('list').addEventListener('click',async e=>{
+    const b=e.target.closest('[data-up]');if(!b||b.disabled)return;
+    const id=Number(b.dataset.up);b.disabled=true;
+    const {data,error}=await sb.rpc('vote',{deal_id:id});
+    if(error){b.disabled=false;return}
+    voted[id]=1;store.set('hd24_votes',voted);
+    const d=deals.find(x=>x.id===id);if(d&&typeof data==='number')d.up=data;render();
+  });
+  sb.from('deals').select('*').order('created_at',{ascending:false}).limit(300).then(({data,error})=>{
+    if(error){$('list').innerHTML='<div class="empty">핫딜을 불러오지 못했어요. 잠시 후 새로고침 해주세요.</div>';return}
+    deals=data||[];tabs();render();
+  });
+}
+}
+</script>
+</body>
+</html>

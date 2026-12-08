@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>관리자 · 핫딜다모아24</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="./">핫딜다모아<span>24</span></a>
+  <button class="pill" id="logout" hidden>로그아웃</button>
+</div></header>
+
+<main class="wrap">
+  <form class="panel" id="login" hidden>
+    <h2>관리자 로그인</h2>
+    <label class="f">이메일<input id="lEmail" type="email" autocomplete="username"></label>
+    <label class="f">비밀번호<input id="lPw" type="password" autocomplete="current-password"></label>
+    <p class="err" id="lErr"></p>
+    <button class="ok" type="submit">로그인</button>
+  </form>
+
+  <section id="admin" hidden>
+    <form class="panel" id="form">
+      <h2>새 핫딜 등록</h2>
+      <label class="f">상품명<input id="fTitle" maxlength="120" placeholder="예: 주방세제 1L x 4개"></label>
+      <div class="two">
+        <label class="f">쇼핑몰<input id="fMall" maxlength="30" placeholder="예: 쿠팡"></label>
+        <label class="f">카테고리<select id="fCat"></select></label>
+      </div>
+      <div class="two">
+        <label class="f">할인가 (원)<input id="fPrice" inputmode="numeric" placeholder="9900"></label>
+        <label class="f">정가 (원)<input id="fOrig" inputmode="numeric" placeholder="선택"></label>
+      </div>
+      <label class="f">제휴 링크<input id="fLink" type="url" placeholder="https://link.coupang.com/..."></label>
+      <p class="hint">쿠팡 파트너스·애드픽에서 만든 본인 제휴 링크를 넣어주세요.</p>
+      <p class="err" id="fErr"></p>
+      <button class="ok" type="submit">등록하기</button>
+    </form>
+    <form class="panel" id="bulk">
+      <h2>일괄 등록</h2>
+      <p class="hint">Claude가 준 등록용 덩어리를 그대로 붙여넣으세요. 한 줄에 딜 하나, 형식: 상품명 | 쇼핑몰 | 카테고리 | 할인가 | 정가(없으면 -) | 링크</p>
+      <textarea id="bText" rows="7" style="width:100%;border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:12px;font-size:15px;color:inherit;font-family:inherit" placeholder="에코후레쉬 주방세제 4L+4L | 교보문고 | 살림 | 17200 | - | https://saleinfo.co.kr/SpiFTD"></textarea>
+      <p class="err" id="bErr"></p>
+      <button class="ok" type="submit">한 번에 등록하기</button>
+    </form>
+    <h2 style="font-size:18px;margin:24px 0 8px">등록된 딜</h2>
+    <div class="list" id="list"></div>
+  </section>
+</main>
+
+<script src="config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script>
+{
+const C=window.HD_CONFIG||{};
+const CATS=['살림','생활','육아','뷰티','패션','반려','디지털','식품'];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const won=n=>Number(n).toLocaleString('ko-KR')+'원';
+const num=v=>Number(String(v).replace(/[^\d]/g,''));
+$('fCat').innerHTML=CATS.map(c=>`<option>${c}</option>`).join('');
+
+const sb=window.supabase.createClient(C.SUPABASE_URL,C.SUPABASE_ANON_KEY);
+let deals=[];
+
+async function show(){
+  const {data:{session}}=await sb.auth.getSession();
+  $('login').hidden=!!session;$('admin').hidden=!session;$('logout').hidden=!session;
+  if(session)load();
+}
+async function load(){
+  const {data,error}=await sb.from('deals').select('*').order('created_at',{ascending:false}).limit(300);
+  if(error){$('list').innerHTML='<div class="empty">불러오기 실패: '+esc(error.message)+'</div>';return}
+  deals=data;render();
+}
+function render(){
+  $('list').innerHTML=deals.length?deals.map(d=>`
+  <article class="card${d.ended?' end':''}">
+    <div class="thumb">${esc(String(d.cat).slice(0,2))}</div>
+    <div>
+      <div class="meta"><span class="mall">${esc(d.mall)}</span><span>${esc(d.cat)}</span><span>추천 ${Number(d.up)}</span></div>
+      <div class="title">${esc(d.title)}</div>
+      <div class="price"><strong>${won(d.price)}</strong></div>
+      <div class="acts">
+        <button class="btn" data-end="${Number(d.id)}">${d.ended?'다시 열기':'종료 처리'}</button>
+        <button class="btn warn" data-del="${Number(d.id)}">삭제</button>
+      </div>
+    </div>
+  </article>`).join(''):'<div class="empty">아직 등록한 딜이 없어요.</div>';
+}
+
+$('login').addEventListener('submit',async e=>{
+  e.preventDefault();$('lErr').textContent='';
+  const {error}=await sb.auth.signInWithPassword({email:$('lEmail').value.trim(),password:$('lPw').value});
+  if(error){$('lErr').textContent='로그인 실패: 이메일·비밀번호를 확인해주세요.';return}
+  show();
+});
+$('logout').addEventListener('click',async()=>{await sb.auth.signOut();show()});
+
+$('form').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const d={title:$('fTitle').value.trim(),mall:$('fMall').value.trim(),cat:$('fCat').value,price:num($('fPrice').value),orig:num($('fOrig').value)||null,link:$('fLink').value.trim()};
+  const err=m=>$('fErr').textContent=m;
+  if(!d.title)return err('상품명을 입력해주세요.');
+  if(!d.mall)return err('쇼핑몰을 입력해주세요.');
+  if(!d.price)return err('할인가를 숫자로 입력해주세요.');
+  if(!/^https?:\/\//i.test(d.link))return err('링크는 https:// 로 시작해야 해요.');
+  const {error}=await sb.from('deals').insert(d);
+  if(error)return err('등록 실패: '+error.message+' (관리자 이메일 설정을 확인해주세요)');
+  err('');e.target.reset();load();
+});
+
+$('bulk').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const msg=m=>$('bErr').textContent=m;
+  const lines=$('bText').value.split('\n').map(l=>l.trim()).filter(l=>l&&l.includes('|'));
+  if(!lines.length)return msg('붙여넣은 내용이 없어요.');
+  const rows=[],bad=[];
+  lines.forEach((l,i)=>{
+    const p=l.split('|').map(s=>s.trim());
+    const r={title:p[0],mall:p[1],cat:p[2],price:num(p[3]),orig:num(p[4])||null,link:p[5]};
+    if(p.length<6||!r.title||!r.mall||!CATS.includes(r.cat)||!r.price||!/^https?:\/\//i.test(r.link||''))bad.push(i+1);
+    else rows.push(r);
+  });
+  if(bad.length)return msg(bad.join(', ')+'번째 줄 형식을 확인해주세요. (카테고리: '+CATS.join('·')+')');
+  const {error}=await sb.from('deals').insert(rows);
+  if(error)return msg('등록 실패: '+error.message);
+  msg('');$('bText').value='';
+  $('bErr').textContent=rows.length+'개 등록 완료!';load();
+});
+
+let pendingDel=null;
+$('list').addEventListener('click',async e=>{
+  const t=e.target.closest('[data-end],[data-del]');if(!t)return;
+  if(t.dataset.end){const id=Number(t.dataset.end),d=deals.find(x=>x.id===id);
+    await sb.from('deals').update({ended:!d.ended}).eq('id',id);load();return}
+  const id=Number(t.dataset.del);
+  if(pendingDel!==id){pendingDel=id;t.textContent='한 번 더 누르면 삭제';return}
+  pendingDel=null;await sb.from('deals').delete().eq('id',id);load();
+});
+
+show();
+}
+</script>
+</body>
+</html>
