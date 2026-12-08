@@ -1,0 +1,37 @@
+[
+{
+"name": "알리익스프레스",
+"desc": "해외직구 최저가 · 무료배송 상품 많음",
+"link": "https://saleinfo.co.kr/Twwaqw",
+"bg": "#e62e04",
+"icon": "https://play-lh.googleusercontent.com/-26EaFSeFE-GPfgjA98H_ukuK2AEN0ZlMNB9lECGJDxUSG7G20emcnXaHrM5fL2d7mCi3O825iShQvn2J0ZY=s256"
+},
+{
+"name": "G마켓",
+"desc": "오늘의 특가 · 슈퍼딜 · 생필품 대용량",
+"link": "https://saleinfo.co.kr/SrnAA4",
+"bg": "#00b941",
+"icon": "https://play-lh.googleusercontent.com/i5kzQ11TDpzF4XaVep1G2_Ev6is1j06L6spF1SKYgcAT0l2jcxZRkzOL9jQXeBBlq2pnQLPfmm8blZRqHrmkkQ=s256"
+},
+{
+"name": "11번가",
+"desc": "타임딜 · 쇼킹딜 · 아마존 직구",
+"link": "https://saleinfo.co.kr/MblL9L",
+"bg": "#ff0038",
+"icon": "https://play-lh.googleusercontent.com/aEHnF2BiJxPv_M2wdZ14NVNQMOKZpb_nwluorAKgaP86fZD9fo5I8N3my0UOynHqhJIohRSKx_kRXDspQrDj6A=s256"
+},
+{
+"name": "SSG.COM",
+"desc": "이마트 · 신세계 상품을 한 번에, 쓱배송",
+"link": "https://saleinfo.co.kr/rLDdvj",
+"bg": "#ff5a2e",
+"icon": "https://play-lh.googleusercontent.com/CPwGWWRrCQEmf_3j-FhZwFlz6tkXFVuTLV6MUUO6JCJIpqpZVp7f7y_tlpWKW-T3ym8BYw09P0unft3gFvCgetM=s256"
+},
+{
+"name": "CJ온스타일",
+"desc": "홈쇼핑 · 라이브 특가 · 뷰티 · 패션",
+"link": "https://saleinfo.co.kr/29IPJx",
+"bg": "#6f2cf5",
+"icon": "https://play-lh.googleusercontent.com/YZdj_hgZ0_I4BqQi1V2gDJD9WqY7j7Pi_FziELAcdMf7qDo8YMwOVsjXMV88mMLfd5YJ4wy2-CCg4TK_ee6rzw=s256"
+}
+]
