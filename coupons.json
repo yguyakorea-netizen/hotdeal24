@@ -711,5 +711,38 @@
 "where": "홈플러스 익스프레스 매장",
 "link": "https://www.segye.com/newsView/20261205502326",
 "go": "https://www.homeplus.co.kr/"
+},
+{
+"brand": "카페스토리웨이",
+"cat": "카페",
+"title": "기차역 아메리카노 2,000원",
+"desc": "전국 철도역 카페스토리웨이 아메리카노 3,800원→2,000원 (코레일유통물류 통합 100일 감사행사)",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "전국 철도역 카페스토리웨이 매장",
+"link": "https://www.asiae.co.kr/article/2026120109414464657",
+"go": "https://www.korailretail.com/"
+},
+{
+"brand": "BC카드 · 크림(KREAM)",
+"cat": "페이",
+"title": "크림 3% 할인 (최대 1만원)",
+"desc": "페이북 마이태그에서 혜택 태그 후 BC카드로 크림 10만원 이상 결제 시 3% 할인, 최대 1만원",
+"start": "2026-12-10",
+"until": "2026-12-31",
+"where": "크림(KREAM) 앱·웹",
+"link": "https://www.ngetnews.com/news/articleView.html?idxno=556590",
+"go": "https://kream.co.kr/"
+},
+{
+"brand": "세븐일레븐",
+"cat": "편의점",
+"title": "겨울 맥주 대축제 4캔 1만원",
+"desc": "하얼빈프레시 4캔 1만원·번들 맥주 1만원 이하, 기네스는 카카오페이머니 결제 시 10% 추가 할인",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "세븐일레븐 매장",
+"link": "https://supple.kr/news/cmx40f9cxdziikwp8k31bq07c",
+"go": "https://www.7-eleven.co.kr/"
 }
 ]
