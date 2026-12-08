@@ -132,3 +132,34 @@ button{cursor:pointer}
 .pill{color:#134a30}
 .logo::before{content:"🎄";margin-right:6px;font-size:.85em}
 .cpn{font-size:11.5px;color:var(--mute);line-height:1.4;margin:0 0 4px}
+
+/* ── PC 버전 (넓은 화면): 넓은 화면 + 카드형 격자 목록 ── */
+@media(min-width:960px){
+.wrap{max-width:1240px;padding:0 32px}
+.notice .wrap{text-align:center}
+.quick{grid-template-columns:repeat(10,1fr);gap:8px;padding-top:18px}
+.qk{transition:background .15s}
+.qk:hover{background:var(--card)}
+.qk i{width:52px;height:52px;font-size:24px;border-radius:17px}
+.qk span{font-size:13px}
+.ctrl{display:flex;align-items:center;gap:16px;border-bottom:0;padding-block:12px}
+.ctrl .tabs{flex:1;flex-wrap:wrap;padding:0}
+.ctrl .row{margin:0;flex:none;width:420px}
+.tab:hover{color:var(--ink)}
+.list{background:none;border:0;border-radius:0;overflow:visible;margin-top:8px;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px}
+.list>.card{display:flex;flex-direction:column;gap:0;padding:0;border:1px solid var(--line);border-radius:16px;background:var(--card);overflow:hidden;transition:transform .15s,box-shadow .15s}
+.list>.card:last-child{border-bottom:1px solid var(--line)}
+.list>.card:hover{transform:translateY(-3px);box-shadow:0 10px 28px rgba(0,0,0,.08)}
+.list>.card>.thumb{width:100%;height:auto;aspect-ratio:1/1;border-radius:0;font-size:34px;--tw:220px}
+.list>.card>.thumb img{border-radius:0}
+.list>.card>.thumb .cptx{border-radius:0}
+.list>.card .off{top:10px;left:10px;font-size:14px;padding:3px 8px}
+.list>.card>div:last-child{padding:12px 14px 14px;display:flex;flex-direction:column;flex:1}
+.list>.card .title{font-size:15px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.8em}
+.list>.card .acts{margin-top:auto;padding-top:10px}
+.list>.mallcard>div:last-child{align-items:flex-start}
+.list>.mallnote,.list>.empty{grid-column:1/-1;border-radius:12px}
+.list>.mallnote{border:0}
+.foot{text-align:center;margin-top:24px}
+}
+@media(min-width:960px) and (max-width:1100px){.list{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}}
