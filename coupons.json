@@ -810,5 +810,41 @@
 "where": "영덕 강구항·동광어시장",
 "link": "https://www.signalnews.co.kr/2558456",
 "go": "https://www.yd.go.kr/"
+},
+{
+"brand": "롯데리아",
+"cat": "버거",
+"title": "12월 이달의 쿠폰 2인팩 12,800원",
+"desc": "롯데잇츠 쿠폰 다운로드 · 핫크리스피치킨버거 5,500원·아이스티 1,500원 등 10종, 배달·일부 매장 제외",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "롯데리아 매장·롯데잇츠 앱",
+"link": "https://www.lotteeatz.com/event/main/selectEvent/18566",
+"go": "https://www.lotteeatz.com/",
+"img": "https://img.lotteeatz.com/upload/event/CONTENT_IMG/2026/12/01/20261201093459323_6.jpg"
+},
+{
+"brand": "롯데리아",
+"cat": "버거",
+"title": "오후 2~6시 아메리카노 1,600원",
+"desc": "리아스낵타임 · 데리버거 3,100원·치즈스틱 2,200원 등 단품 6종 최대 38% 할인, 배달 제외",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "롯데리아 매장",
+"link": "https://www.lotteeatz.com/event/main/selectEvent/18567",
+"go": "https://www.lotteeatz.com/",
+"img": "https://img.lotteeatz.com/upload/event/CONTENT_IMG/2026/12/01/2026120110060465_0.jpg"
+},
+{
+"brand": "크리스피크림",
+"cat": "베이커리",
+"title": "홀리데이 더즌 5,000원 할인",
+"desc": "홀리데이 프렌즈 더즌 26,000원→21,000원 · 쿠폰 다운로드, 공항·역사 등 일부 매장 제외",
+"start": "2026-11-06",
+"until": "2026-12-20",
+"where": "크리스피크림 매장·롯데잇츠 앱",
+"link": "https://www.lotteeatz.com/event/main/selectEvent/18442",
+"go": "https://www.lotteeatz.com/",
+"img": "https://img.lotteeatz.com/upload/event/CONTENT_IMG/2026/11/05/20261105175024578_6.jpg"
 }
 ]
