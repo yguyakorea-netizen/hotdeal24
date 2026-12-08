@@ -147,5 +147,104 @@
 "until": "2026-12-27",
 "where": "쿠팡이츠 앱",
 "go": "https://www.coupangeats.com/"
+},
+{
+"brand": "컬리",
+"cat": "마트",
+"title": "홀리데이마켓 최대 74% 할인",
+"desc": "2,500여 개 상품 할인 + 5만원 이상 15% 파티 쿠폰(최대 1.5만원)",
+"start": "2026-12-01",
+"until": "2026-12-25",
+"where": "컬리 앱·웹",
+"link": "https://dealsite.co.kr/articles/173833",
+"go": "https://www.kurly.com/"
+},
+{
+"brand": "11번가",
+"cat": "기타",
+"title": "E쿠폰 최대 45% 할인",
+"desc": "메가커피·파스쿠찌·배스킨라빈스·뚜레쥬르·피자헛 모바일 쿠폰 특가",
+"start": "2026-12-05",
+"until": "2026-12-09",
+"where": "11번가 앱·웹",
+"link": "https://www.segye.com/newsView/20261205502348",
+"go": "https://www.11st.co.kr/"
+},
+{
+"brand": "쿠팡",
+"cat": "마트",
+"title": "크리스마스 푸드마켓 특가",
+"desc": "코카콜라·켈로그·정관장 등 홈파티 먹거리 한정 수량·일일 특가",
+"start": "2026-12-05",
+"until": "2026-12-27",
+"where": "쿠팡 앱·웹",
+"link": "https://www.segye.com/newsView/20261205502348",
+"go": "https://www.coupang.com/"
+},
+{
+"brand": "롯데마트",
+"cat": "마트",
+"title": "스탬프 모으면 최대 2만원 혜택",
+"desc": "3만원 이상 구매 시 엘포인트 앱 스캔, 스탬프 9개 모으면 포인트+쿠폰",
+"start": "2026-12-03",
+"until": "2027-01-27",
+"where": "롯데마트 매장",
+"link": "https://www.wikitree.co.kr/articles/1179993",
+"go": "https://www.lottemart.com/"
+},
+{
+"brand": "홈플러스 익스프레스",
+"cat": "마트",
+"title": "딸기 500g 9,900원",
+"desc": "행사카드 결제 시 / 멤버십은 한우 등심·생연어 반값",
+"start": "2026-12-05",
+"until": "2026-12-09",
+"where": "홈플러스 익스프레스 매장",
+"link": "https://www.segye.com/newsView/20261205502326",
+"go": "https://front.homeplus.co.kr/"
+},
+{
+"brand": "롯데마트 토이저러스",
+"cat": "기타",
+"title": "장난감 최대 50% 할인",
+"desc": "완구 2,000여 종 할인, 레고 200여 종 최대 40%",
+"start": "2026-12-05",
+"until": "2026-12-25",
+"where": "롯데마트 토이저러스 매장",
+"link": "https://www.segye.com/newsView/20261205502326",
+"go": "https://www.lottemart.com/"
+},
+{
+"brand": "GS25",
+"cat": "편의점",
+"title": "순우유케이크 18,800원 예약",
+"desc": "우리동네GS 앱 예약, 12/23~25 지정 매장 픽업",
+"start": "2026-12-05",
+"until": "2026-12-15",
+"where": "우리동네GS 앱",
+"link": "https://www.segye.com/newsView/20261205502326",
+"go": "https://gs25.gsretail.com/"
+},
+{
+"brand": "아모레몰",
+"cat": "기타",
+"title": "설화수·헤라 최대 65% 할인",
+"desc": "아모레 온 페스타, 설화수·헤라·프리메라·아이오페 등",
+"start": "2026-12-05",
+"until": "2026-12-13",
+"where": "아모레몰",
+"link": "https://www.segye.com/newsView/20261205502348",
+"go": "https://www.amoremall.com/"
+},
+{
+"brand": "롯데온",
+"cat": "기타",
+"title": "뷰티어워즈 13~15% 쿠폰",
+"desc": "인기 뷰티 상품 쿠폰 + 신상품 선착순 체험 특가",
+"start": "2026-12-05",
+"until": "2026-12-09",
+"where": "롯데온 앱·웹",
+"link": "https://www.segye.com/newsView/20261205502348",
+"go": "https://www.lotteon.com/"
 }
 ]
