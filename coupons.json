@@ -579,5 +579,38 @@
 "where": "칠성몰(롯데칠성 공식몰)",
 "link": "https://www.slist.kr/news/articleView.html?idxno=786462",
 "go": "https://www.chilsungmall.com/"
+},
+{
+"brand": "배달특급 · 7번가피자",
+"cat": "피자",
+"title": "피자 5,000원 할인",
+"desc": "19,900원 이상 주문 시 할인 · 쿠폰 수량 한정(앱 확인)",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "배달특급 앱",
+"link": "https://www.nuriilbo.com/news/article.html?no=956235",
+"go": "https://www.tgd.kr/"
+},
+{
+"brand": "배달특급 · 청년피자",
+"cat": "피자",
+"title": "피자 4,000원 할인",
+"desc": "12월 한 달 제휴 할인 · 최소주문금액·수량은 앱 확인",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "배달특급 앱",
+"link": "https://www.nuriilbo.com/news/article.html?no=956235",
+"go": "https://www.tgd.kr/"
+},
+{
+"brand": "배달특급 · CU·두찜·떡참·꾸브라꼬 등",
+"cat": "배달",
+"title": "3,000원 할인 (꾸브라꼬 최대 5,000원)",
+"desc": "CU·두찜·떡볶이참잘하는집·치킨플러스 등 각 3,000원, 꾸브라꼬숯불치킨 금액별 3~5천원",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "배달특급 앱",
+"link": "https://www.nuriilbo.com/news/article.html?no=956235",
+"go": "https://www.tgd.kr/"
 }
 ]
