@@ -436,5 +436,38 @@
 "link": "https://toss.im/tossfeed/article/tosspay-promotion",
 "go": "https://www.agoda.com/",
 "img": "https://static.toss.im/illusts/img-tosspay-tossfeed.jpg"
+},
+{
+"brand": "투썸플레이스",
+"cat": "카페",
+"title": "홀리데이 케이크 예약 최대 9,000원 할인",
+"desc": "투썸하트 앱 회원 10~15% 쿠폰+제휴 혜택, 매장별 수량 한정",
+"start": "2026-11-19",
+"until": "2026-12-20",
+"where": "투썸하트 앱",
+"link": "https://www.specialtimes.co.kr/news/articleView.html?idxno=492288",
+"go": "https://www.twosome.co.kr/"
+},
+{
+"brand": "이마트",
+"cat": "마트",
+"title": "호주청정우 특수부위 40% 할인",
+"desc": "신세계포인트 적립 시, 금주의 먹거리 행사(감귤 6,000원 할인 등 함께)",
+"start": "2026-12-03",
+"until": "2026-12-09",
+"where": "이마트 매장",
+"link": "https://www.wikitree.co.kr/articles/1181066",
+"go": "https://emart.ssg.com/"
+},
+{
+"brand": "CU",
+"cat": "편의점",
+"title": "아이스크림 200여종 1+1·2+1",
+"desc": "1+1 약 40종·2+1 약 130종, 콘·모나카 8종 5개 이상 사면 반값 이상",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "CU 매장",
+"link": "https://supple.kr/news/cmxdxai3h9eeydgw0s2wnf0n3",
+"go": "https://pocketcu.co.kr/"
 }
 ]

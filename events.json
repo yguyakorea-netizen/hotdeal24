@@ -86,5 +86,27 @@
 "where": "인스타그램 @kvc1365",
 "link": "https://www.v1365.or.kr/news/events/read/201",
 "go": "https://www.1365.go.kr/"
+},
+{
+"brand": "서울 서초구",
+"cat": "응모",
+"title": "새해 소원 남기고 상품권 2만원 27명 추첨",
+"desc": "구 소식지 설문 참여, 만 14세 이상, 1월 초 발표",
+"start": "2026-12-01",
+"until": "2026-12-20",
+"where": "서초구 소식지 설문 페이지",
+"link": "https://www.careyounews.org/news/articleView.html?idxno=12847",
+"go": "https://www.seocho.go.kr/"
+},
+{
+"brand": "성남시",
+"cat": "응모",
+"title": "홈피 오류 제보하면 커피 1만원 50명 추첨",
+"desc": "성남시 홈페이지 오류·개선 의견 제출, 유효 의견만 추첨",
+"start": "2026-12-02",
+"until": "2026-12-15",
+"where": "성남시청 홈페이지(seongnam.go.kr/apply)",
+"link": "https://www.careyounews.org/news/articleView.html?idxno=12847",
+"go": "https://www.seongnam.go.kr/"
 }
 ]
