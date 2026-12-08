@@ -68,8 +68,9 @@ const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v)
 
 if(C.OPENCHAT_URL){$('chat').href=C.OPENCHAT_URL;$('chat').hidden=false;$('chat').target='_blank';$('chat').rel='noopener'}
 
-let deals=[],voted=store.get('hd24_votes',{}),saved=store.get('hd24_saved',{}),cat=decodeURIComponent(location.hash.slice(1))||'전체',sort='new',q='';
-if(!CATS.includes(cat))cat='전체';
+const ALIAS={coupon:'쿠폰',coupons:'쿠폰','할인쿠폰':'쿠폰','할인/쿠폰':'쿠폰','할인':'쿠폰',saved:'찜'};
+const catFromHash=()=>{let h='';try{h=decodeURIComponent(location.hash.slice(1)).trim()}catch(e){h=location.hash.slice(1)}h=ALIAS[h]||ALIAS[h.toLowerCase()]||h;return CATS.includes(h)?h:'전체'};
+let deals=[],voted=store.get('hd24_votes',{}),saved=store.get('hd24_saved',{}),cat=catFromHash(),sort='new',q='';
 
 const nSaved=()=>deals.filter(d=>saved[d.id]).length;
 function tabs(){$('tabs').innerHTML=CATS.map(c=>`<button class="tab" aria-pressed="${c===cat}" data-c="${c}">${c==='찜'?'♥ 찜 '+nSaved():c==='쿠폰'?'🎟 할인/쿠폰':c}</button>`).join('')}
@@ -122,7 +123,8 @@ $('list').addEventListener('click',e=>{
   store.set('hd24_saved',saved);tabs();render();
 });
 
-$('tabs').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;cat=b.dataset.c;history.replaceState(null,'',cat==='전체'?location.pathname:'#'+cat);tabs();render()});
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;cat=b.dataset.c;history.replaceState(null,'',cat==='전체'?location.pathname:'#'+(cat==='쿠폰'?'coupon':cat));tabs();render()});
+window.addEventListener('hashchange',()=>{cat=catFromHash();tabs();render()});
 $('q').addEventListener('input',e=>{q=e.target.value.trim().toLowerCase();render()});
 $('sort').addEventListener('change',e=>{sort=e.target.value;render()});
 tabs();
