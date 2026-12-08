@@ -766,5 +766,38 @@
 "where": "세븐일레븐 매장",
 "link": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1446412",
 "go": "https://www.7-eleven.co.kr/"
+},
+{
+"brand": "요기요",
+"cat": "구독",
+"title": "요기패스 Plus 첫 달 무료",
+"desc": "최근 30일 구독 이력 없는 고객 · 무료배달+포장 5% 할인+5% 추가적립 · 토스 구독 전환 시 3개월 무료",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "요기요 앱",
+"link": "https://byline.network/2026/12/01_yogiyo/",
+"go": "https://www.yogiyo.co.kr/"
+},
+{
+"brand": "요기요 · 맘스터치·컴포즈·이디야·뚜레쥬르",
+"cat": "배달",
+"title": "포인트 최대 50% 적립",
+"desc": "요기패스 Plus 회원 · 일부 메뉴 한정 · 자담치킨·굽네·엽떡·멕시카나는 최대 30%",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "요기요 앱",
+"link": "https://byline.network/2026/12/01_yogiyo/",
+"go": "https://www.yogiyo.co.kr/"
+},
+{
+"brand": "이마트",
+"cat": "마트",
+"title": "꽁치 과메기 5,000원 할인",
+"desc": "신세계포인트 적립 시 · 과메기 및 세트 16,980원부터 · 오늘까지",
+"start": "2026-12-03",
+"until": "2026-12-09",
+"where": "이마트 매장",
+"link": "https://www.wikitree.co.kr/articles/1181066",
+"go": "https://emart.ssg.com/"
 }
 ]
