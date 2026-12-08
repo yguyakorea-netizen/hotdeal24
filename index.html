@@ -27,7 +27,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
-<link rel="stylesheet" href="style.css?v=20261209pc">
+<link rel="stylesheet" href="style.css?v=20261209sb">
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -42,7 +42,11 @@
   <button class="x" id="installX" aria-label="닫기">✕</button>
 </div></div>
 
+<section class="wrap hero" id="hero" aria-label="오늘의 기획전" hidden></section>
+
 <nav class="wrap quick" id="quick" aria-label="모아보기"></nav>
+
+<section class="wrap shops" id="shops" aria-label="인기 쇼핑몰" hidden></section>
 
 <section class="wrap ctrl">
   <div class="tabs" id="tabs" role="toolbar" aria-label="카테고리"></div>
@@ -58,7 +62,7 @@
   </div>
 </section>
 
-<main class="wrap"><div class="list" id="list"><div class="empty">핫딜을 불러오는 중이에요…</div></div></main>
+<main class="wrap"><h2 class="sec" id="dealsHead" hidden>🔥 방금 올라온 핫딜</h2><div class="list" id="list"><div class="empty">핫딜을 불러오는 중이에요…</div></div></main>
 
 <footer class="wrap foot">
   가격·재고·배송비는 판매처 사정으로 바뀔 수 있으니 구매 전 꼭 확인해주세요.<br>
@@ -142,6 +146,7 @@ function renderCoupons(src=coupons,emptyMsg='지금 진행 중인 할인/쿠폰�
   $('list').innerHTML=H||`<div class="empty">${emptyMsg}</div>`;
 }
 function render(){
+  renderHome();
   if(cat==='쿠폰')return renderCoupons();
   if(cat==='이벤트')return renderCoupons(events,'이벤트·앱테크 소식을 모으는 중이에요. 곧 채워져요!');
   if(cat==='제휴몰')return renderMalls();
@@ -179,6 +184,28 @@ $('tabs').addEventListener('click',onTab);$('quick').addEventListener('click',e=
 window.addEventListener('hashchange',()=>{cat=catFromHash();tabs();render()});
 $('q').addEventListener('input',e=>{q=e.target.value.trim().toLowerCase();render()});
 $('sort').addEventListener('change',e=>{sort=e.target.value;render()});
+function renderHome(){
+  const on=cat==='전체'&&!q;$('hero').hidden=$('shops').hidden=$('dealsHead').hidden=!on;if(!on)return;
+  const live=deals.filter(d=>!d.ended&&!(d.until&&dleft(d.until)<0));
+  const pick=f=>live.filter(f).sort((a,b)=>new Date(b.created_at)-new Date(a.created_at));
+  const fresh=pick(d=>Date.now()-new Date(d.created_at)<864e5),under=pick(d=>d.price>0&&d.price<=10000),glob=pick(d=>OVERSEAS.test(d.mall+' '+d.title)),end=pick(soon);
+  const S=[
+    {c:'전체',k:'NEW',t:'방금 올라온 핫딜',s:(fresh.length?`오늘 ${fresh.length}개 새로 올라왔어요`:'매시간 새 딜이 올라와요'),L:fresh.length?fresh:pick(()=>1),bg:'linear-gradient(120deg,#e5251c,#ff7a45)'},
+    {c:'1만원',k:'💸',t:'1만원 이하 모음',s:`${under.length}개 · 부담 없이 담기 좋은 딜`,L:under,bg:'linear-gradient(120deg,#0f8a5f,#36c18a)'},
+    {c:'직구',k:'🌏',t:'해외직구 특가',s:`알리익스프레스 등 ${glob.length}개 · 무료배송 많아요`,L:glob,bg:'linear-gradient(120deg,#5b2be0,#a05cff)'},
+    {c:'마감',k:'⏰',t:'곧 끝나는 딜',s:`3일 안에 마감 ${end.length}개`,L:end,bg:'linear-gradient(120deg,#1d2230,#4a5068)'}
+  ].filter(x=>x.L.length);
+  $('hero').innerHTML=`<div class="slides" id="slides">${S.map(x=>`<button class="slide" data-c="${x.c}" style="background:${x.bg}"><span class="st"><em>${x.k}</em><b>${esc(x.t)}</b><span>${esc(x.s)}</span><u>바로 보기 →</u></span><span class="sp">${x.L.filter(d=>/^https:\/\//i.test(d.img||'')).slice(0,3).map(d=>`<span><img src="${esc(d.img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"><i>${d.price>0?won(d.price):''}</i></span>`).join('')}</span></button>`).join('')}</div><div class="dots">${S.map((_,i)=>`<i data-i="${i}"${i?'':' class="on"'}></i>`).join('')}</div>`;
+  const M=malls.filter(m=>/^https:\/\//i.test(m.link||''));
+  $('shops').innerHTML=M.length?`<div class="sh"><h2>🛍 인기 쇼핑몰</h2><button class="more" data-c="제휴몰">전체보기 →</button></div><div class="shopgrid">${M.map(m=>`<a class="shop" href="${esc(m.link)}" target="_blank" rel="noopener sponsored"${isCP(m.link)?' referrerpolicy="unsafe-url"':''}><span class="lg" style="background:${esc(m.bg||'#e5251c')}">${esc(String(m.name).slice(0,2))}${/^https:\/\//i.test(m.icon||'')?`<img src="${esc(m.icon)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:''}</span><b>${esc(m.name)}</b><small>${esc(String(m.desc||'').split('·')[0].trim())}</small></a>`).join('')}</div>${M.some(m=>isCP(m.link))?'<p class="cpn">'+CPNOTE+'</p>':''}`:'';
+}
+let heroI=0,heroHold=false;
+setInterval(()=>{const el=$('slides');if(!el||heroHold||$('hero').hidden)return;const n=el.children.length;if(n<2)return;const per=Math.round(el.clientWidth/el.children[0].clientWidth)||1;heroI=(heroI+1)%Math.max(1,n-per+1);el.scrollTo({left:el.children[heroI].offsetLeft-el.offsetLeft,behavior:'smooth'})},4500);
+$('hero').addEventListener('mouseenter',()=>heroHold=true);$('hero').addEventListener('mouseleave',()=>heroHold=false);
+$('hero').addEventListener('scroll',()=>{const el=$('slides');if(!el)return;const i=Math.round(el.scrollLeft/(el.children[0]?.clientWidth||1));heroI=i;$('hero').querySelectorAll('.dots i').forEach((d,j)=>d.classList.toggle('on',j===i))},true);
+$('hero').addEventListener('click',e=>{const d=e.target.closest('.dots i');if(d){const el=$('slides');heroI=+d.dataset.i;el.scrollTo({left:el.children[heroI].offsetLeft-el.offsetLeft,behavior:'smooth'});return}onTab(e);window.scrollTo({top:0})});
+$('shops').addEventListener('click',e=>{if(e.target.closest('.more')){onTab(e);window.scrollTo({top:0})}});
+
 tabs();
 
 const linkKey=u=>String(u||'').trim().replace(/\/+$/,'');
@@ -196,7 +223,7 @@ function merge(json,db){
   return [...seen.values()];
 }
 const jsonP=loadJson();
-fetch('malls.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():[]).then(a=>{malls=Array.isArray(a)?a:[];if(cat==='제휴몰')render()}).catch(()=>{});
+fetch('malls.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():[]).then(a=>{malls=Array.isArray(a)?a:[];render()}).catch(()=>{});
 fetch('events.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():[]).then(a=>{events=Array.isArray(a)?a:[];if(cat==='이벤트'||cat==='마감')render()}).catch(()=>{});
 fetch('coupons.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():[]).then(a=>{coupons=Array.isArray(a)?a:[];if(cat==='쿠폰'||cat==='마감')render()}).catch(()=>{});
 

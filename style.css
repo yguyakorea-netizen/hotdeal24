@@ -144,7 +144,7 @@ button{cursor:pointer}
 .qk span{font-size:13px}
 .ctrl{display:flex;align-items:center;gap:16px;border-bottom:0;padding-block:12px}
 .ctrl .tabs{flex:1;flex-wrap:wrap;padding:0}
-.ctrl .row{margin:0;flex:none;width:420px}
+.ctrl .row{margin:0;flex:none;width:340px}
 .tab:hover{color:var(--ink)}
 .list{background:none;border:0;border-radius:0;overflow:visible;margin-top:8px;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px}
 .list>.card{display:flex;flex-direction:column;gap:0;padding:0;border:1px solid var(--line);border-radius:16px;background:var(--card);overflow:hidden;transition:transform .15s,box-shadow .15s}
@@ -163,3 +163,55 @@ button{cursor:pointer}
 .foot{text-align:center;margin-top:24px}
 }
 @media(min-width:960px) and (max-width:1100px){.list{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}}
+
+/* ── 샵백 스타일 홈: 기획전 배너 + 인기 쇼핑몰 ── */
+.hero{padding-top:14px}
+.slides{display:grid;grid-auto-flow:column;grid-auto-columns:100%;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:18px}
+.slides::-webkit-scrollbar{display:none}
+.slide{scroll-snap-align:start;border:0;border-radius:18px;color:#fff;text-align:left;padding:18px 18px;min-height:132px;display:flex;align-items:center;gap:12px;position:relative;overflow:hidden}
+.slide::after{content:"";position:absolute;right:-40px;top:-60px;width:200px;height:200px;border-radius:50%;background:rgba(255,255,255,.12);pointer-events:none}
+.st{display:flex;flex-direction:column;gap:2px;flex:1;position:relative;z-index:1}
+.st em{font-style:normal;font-size:12px;font-weight:800;background:rgba(255,255,255,.22);align-self:flex-start;border-radius:6px;padding:1px 7px;margin-bottom:4px}
+.st b{font-size:21px;font-weight:900;letter-spacing:-.5px;line-height:1.25}
+.st span{font-size:13.5px;opacity:.92}
+.st u{text-decoration:none;font-size:13px;font-weight:800;margin-top:8px}
+.sp{display:flex;gap:6px;position:relative;z-index:1;flex:none}
+.sp span{width:64px;height:64px;border-radius:12px;background:#fff;position:relative;overflow:hidden;box-shadow:0 4px 12px rgba(0,0,0,.15)}
+.sp span:nth-child(n+2){display:none}
+.sp img{width:100%;height:100%;object-fit:cover}
+.sp i{position:absolute;left:0;right:0;bottom:0;font-style:normal;font-size:10.5px;font-weight:800;background:rgba(0,0,0,.6);color:#fff;text-align:center;line-height:1.6}
+.dots{display:flex;justify-content:center;gap:6px;margin-top:8px}
+.dots i{width:6px;height:6px;border-radius:3px;background:var(--line);cursor:pointer;transition:width .2s}
+.dots i.on{width:18px;background:var(--red)}
+
+.shops{padding-top:10px}
+.sh{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+.sh h2,.sec{font-size:17px;font-weight:900;margin:0;letter-spacing:-.3px}
+.sec{margin:18px 0 4px}
+.more{border:0;background:none;color:var(--mute);font-size:13px;font-weight:700;min-height:36px;padding:0 4px}
+.shopgrid{display:grid;grid-auto-flow:column;grid-auto-columns:96px;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
+.shopgrid::-webkit-scrollbar{display:none}
+.shop{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 6px 10px;display:flex;flex-direction:column;align-items:center;gap:4px;text-decoration:none;color:inherit;text-align:center;transition:transform .15s,box-shadow .15s}
+.lg{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;color:#fff;font-weight:900;font-size:14px;position:relative;overflow:hidden;margin-bottom:2px}
+.lg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#fff}
+.shop b{font-size:13px;font-weight:800;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.shop small{font-size:11px;color:var(--red);font-weight:700;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;word-break:keep-all}
+.shops .cpn{margin:6px 0 0}
+
+@media(min-width:960px){
+.slides{grid-auto-columns:calc(50% - 6px)}
+.slide{min-height:180px;padding:26px 28px}
+.st b{font-size:26px}
+.st span{font-size:15px}
+.sp span{width:86px;height:86px}
+.sp span:nth-child(2){display:block}
+.sh h2,.sec{font-size:20px}
+.sec{margin:26px 0 6px}
+.shopgrid{grid-auto-flow:row;grid-template-columns:repeat(7,1fr);overflow:visible}
+.shop{padding:18px 8px 14px}
+.shop:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(0,0,0,.08)}
+.lg{width:60px;height:60px;border-radius:16px}
+.shop b{font-size:14px}
+.shop small{font-size:12px}
+}
+@media(min-width:1200px){.sp span:nth-child(3){display:block}}
