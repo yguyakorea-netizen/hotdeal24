@@ -119,3 +119,7 @@ button{cursor:pointer}
 .mallcard .btn.go{margin-top:6px}
 .foot{border:0;margin-top:8px}
 @media(max-width:420px){.thumb,.thumb.cpt{width:72px;height:72px;--tw:72px}.list>.card{grid-template-columns:72px minmax(0,1fr)}}
+.quick{grid-template-columns:repeat(5,1fr);gap:2px}
+.qk i{width:44px;height:44px;font-size:21px}
+.qk span{font-size:12px}
+.tossb{background:#e8f1ff;color:#0064ff;font-weight:800;border-radius:6px;padding:0 6px}

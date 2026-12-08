@@ -1,6 +1,6 @@
 // 핫딜다모아24 앱용 서비스 워커
 // 화면 파일은 저장해두고, 딜 목록(deals.json)과 Supabase는 항상 최신으로 불러와요.
-const CACHE = 'hd24-v9';
+const CACHE = 'hd24-v10';
 const SHELL = ['./', './index.html', './style.css', './config.js', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
 
 self.addEventListener('install', e => {
