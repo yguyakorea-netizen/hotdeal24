@@ -8,6 +8,14 @@
 <meta property="og:title" content="핫딜다모아24 · 오늘의 최저가 핫딜">
 <meta property="og:description" content="매일 업데이트되는 생활 핫딜 모음">
 <meta name="theme-color" content="#e5251c">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="핫딜24">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta property="og:image" content="https://hotdeal24.kr/icons/icon-512.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -17,6 +25,12 @@
   <a class="pill" id="chat" href="#" hidden>알림방 입장</a>
 </div></header>
 <div class="notice"><div class="wrap"><b>제휴 고지</b> · 이 사이트의 구매 링크는 쿠팡 파트너스·애드픽·토스쇼핑 쉐어링크 등 제휴 링크일 수 있으며, 이를 통해 운영자가 일정 수수료를 받을 수 있습니다.</div></div>
+<div class="install" id="install" hidden><div class="wrap">
+  <img src="icons/icon-192.png" alt="" width="40" height="40">
+  <p id="installMsg"><b>핫딜24 앱</b>으로 설치하면 홈 화면에서 바로 열 수 있어요</p>
+  <button class="btn go" id="installBtn">설치</button>
+  <button class="x" id="installX" aria-label="닫기">✕</button>
+</div></div>
 
 <section class="wrap ctrl">
   <div class="tabs" id="tabs" role="toolbar" aria-label="카테고리"></div>
@@ -104,6 +118,28 @@ function merge(json,db){
   return [...seen.values()];
 }
 const jsonP=loadJson();
+
+// ── 앱(홈 화면) 설치 ──
+if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))}
+{
+  const bar=$('install'),btn=$('installBtn'),msg=$('installMsg');
+  const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+  const closedAt=store.get('hd24_install_closed',0);
+  const recentlyClosed=Date.now()-closedAt<7*864e5;
+  let deferred=null;
+  window.addEventListener('beforeinstallprompt',e=>{
+    e.preventDefault();deferred=e;
+    if(!standalone&&!recentlyClosed)bar.hidden=false;
+  });
+  btn.addEventListener('click',async()=>{
+    if(deferred){deferred.prompt();try{await deferred.userChoice}catch(_){}deferred=null;bar.hidden=true;return}
+    msg.innerHTML='아래 <b>공유 버튼(□↑)</b> → <b>홈 화면에 추가</b>를 눌러주세요';btn.hidden=true;
+  });
+  $('installX').addEventListener('click',()=>{bar.hidden=true;store.set('hd24_install_closed',Date.now())});
+  window.addEventListener('appinstalled',()=>{bar.hidden=true});
+  const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
+  if(ios&&!standalone&&!recentlyClosed){bar.hidden=false;btn.textContent='방법 보기'}
+}
 
 if(!window.supabase||!C.SUPABASE_URL||C.SUPABASE_URL.includes('여기에')){
   jsonP.then(j=>{deals=j;tabs();render()});
