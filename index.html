@@ -146,7 +146,7 @@ function render(){
   if(cat==='이벤트')return renderCoupons(events,'이벤트·앱테크 소식을 모으는 중이에요. 곧 채워져요!');
   if(cat==='제휴몰')return renderMalls();
   let L=deals.filter(d=>inCat(d)&&(!q||(d.title+d.mall).toLowerCase().includes(q)));
-  L.forEach(d=>{if(d.until&&dleft(d.until)<0)d.ended=true});
+  L.forEach(d=>{if(d.until&&dleft(d.until)<0)d.ended=true});L=L.filter(d=>!d.ended);
   L.sort(cat==='인기'?(a,b)=>(Number(b.up)||0)-(Number(a.up)||0)||new Date(b.created_at)-new Date(a.created_at):sort==='end'?(a,b)=>(dleft(a.until)??999)-(dleft(b.until)??999):sort==='low'?(a,b)=>((Number(a.price)||1e12)-(Number(b.price)||1e12)):sort==='hot'?(a,b)=>b.up-a.up:sort==='off'?(a,b)=>pct(b)-pct(a):(a,b)=>new Date(b.created_at)-new Date(a.created_at));
   L.sort((a,b)=>(a.ended?1:0)-(b.ended?1:0));
   $('list').innerHTML=L.length?L.map(d=>{const p=pct(d);return `
