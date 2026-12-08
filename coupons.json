@@ -524,5 +524,60 @@
 "where": "이마트 매장",
 "link": "https://www.wikitree.co.kr/articles/1181066",
 "go": "https://emart.ssg.com/"
+},
+{
+"brand": "투썸플레이스 · SKT",
+"cat": "카페",
+"title": "1만원 이상 35% 할인",
+"desc": "T멤버십 회원, T day 매직 바코드 제시 시 최대 5,000원 할인 · 기간 내 1회",
+"start": "2026-12-07",
+"until": "2026-12-11",
+"where": "투썸플레이스 매장",
+"link": "https://www.newswire.co.kr/newsRead.php?no=1048917",
+"go": "https://www.twosome.co.kr/"
+},
+{
+"brand": "11번가",
+"cat": "기타",
+"title": "월간 십일절 최대 83% 할인",
+"desc": "타임딜·원데이 빅딜 · 패션·뷰티 7만원 이상 3,000원 쿠폰(ID당 매일 2장)",
+"start": "2026-12-01",
+"until": "2026-12-11",
+"where": "11번가 앱·웹",
+"link": "https://www.slist.kr/news/articleView.html?idxno=786065",
+"go": "https://www.11st.co.kr/"
+},
+{
+"brand": "신세계몰",
+"cat": "기타",
+"title": "겨울 아우터 최대 70% 할인",
+"desc": "윈터 위시리스트 기획전 · 조건 충족 시 7% 쿠폰 추가 발급",
+"start": "2026-12-07",
+"until": "2026-12-13",
+"where": "신세계몰(SSG닷컴)",
+"link": "https://www.newsian.co.kr/news/articleView.html?idxno=102749",
+"go": "https://www.ssg.com/"
+},
+{
+"brand": "에이블리",
+"cat": "기타",
+"title": "홀리데이 최대 90% 할인",
+"desc": "약 3,800개 마켓 참여 연말 할인전",
+"start": "2026-12-07",
+"until": "2026-12-15",
+"where": "에이블리 앱",
+"link": "https://www.newsian.co.kr/news/articleView.html?idxno=102749",
+"go": "https://m.a-bly.com/"
+},
+{
+"brand": "칠성몰",
+"cat": "마트",
+"title": "인기 음료 30% 할인",
+"desc": "연말 결산 어워즈 부문별 1위 제품 30%, 칠성사이다 등 인기 제품 10% 할인 · 칠성몰 회원",
+"start": "2026-12-07",
+"until": "2026-12-13",
+"where": "칠성몰(롯데칠성 공식몰)",
+"link": "https://www.slist.kr/news/articleView.html?idxno=786462",
+"go": "https://www.chilsungmall.com/"
 }
 ]
