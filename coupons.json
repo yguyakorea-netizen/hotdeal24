@@ -246,5 +246,82 @@
 "where": "롯데온 앱·웹",
 "link": "https://www.segye.com/newsView/20261205502348",
 "go": "https://www.lotteon.com/"
+},
+{
+"brand": "세븐일레븐",
+"cat": "편의점",
+"title": "치킨 당일픽업 2,000원 쿠폰",
+"desc": "세븐일레븐 앱 당일픽업 주문 시 옛날통닭한마리·크리스피순살치킨버켓에 사용",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "세븐일레븐 앱 당일픽업",
+"link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=259796",
+"go": "https://www.7-eleven.co.kr/"
+},
+{
+"brand": "세븐일레븐",
+"cat": "편의점",
+"title": "즉석간식 사면 펩시 캔 공짜",
+"desc": "감자볼·감자모짜치즈스틱·후랑크꼬치 등 4종 중 1개 구매 시 펩시콜라 210ml 증정",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "세븐일레븐 매장",
+"link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=259796",
+"go": "https://www.7-eleven.co.kr/"
+},
+{
+"brand": "배달특급 · 피자헛",
+"cat": "피자",
+"title": "피자헛 포장 1만원 할인",
+"desc": "경기도 공공배달앱 배달특급, 포장 1만원·배달 7천원 할인. 브랜드별 쿠폰 수량·최소주문금액 다름",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "배달특급 앱",
+"link": "https://www.lawissue.co.kr/view.php?ud=202612071520447998d94aa4ada6_12",
+"go": "https://apps.apple.com/kr/app/id1530874203"
+},
+{
+"brand": "배달특급 · 호식이·자담·멕시카나 등",
+"cat": "치킨",
+"title": "치킨 3,000~5,000원 할인",
+"desc": "배달특급 연말 행사, 호식이두마리 4천원·자담·멕시카나·CU 등 3천원 쿠폰. 수량·최소주문금액 브랜드별 상이",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "배달특급 앱",
+"link": "https://www.lawissue.co.kr/view.php?ud=202612071520447998d94aa4ada6_12",
+"go": "https://apps.apple.com/kr/app/id1530874203"
+},
+{
+"brand": "11번가 · 뚜레쥬르",
+"cat": "베이커리",
+"title": "크리스마스 케이크 23% 할인",
+"desc": "홀리데이 스트로베리·블랙 퀸 e쿠폰 23%, 신상 케이크·금액권 20%. 오늘 하루, 저녁 7시 LIVE11 방송 특가",
+"start": "2026-12-08",
+"until": "2026-12-08",
+"where": "11번가",
+"link": "https://www.specialtimes.co.kr/news/articleView.html?idxno=494878",
+"go": "https://www.11st.co.kr/"
+},
+{
+"brand": "파스쿠찌",
+"cat": "카페",
+"title": "크리스마스 케이크 예약 25% 혜택",
+"desc": "해피오더 앱으로 크리스마스 케이크 사전예약 시 25% 혜택",
+"start": "2026-12-07",
+"until": "2026-12-17",
+"where": "해피오더 앱",
+"link": "https://www.fnnews.com/news/202612071829584511",
+"go": "https://www.caffe-pascucci.co.kr/"
+},
+{
+"brand": "홈플러스 익스프레스",
+"cat": "마트",
+"title": "한우 등심 300g 19,900원",
+"desc": "'베리베리 맛잇쇼' 회원 전용 반값, 노르웨이 생연어 400g 16,900원도",
+"start": "2026-12-05",
+"until": "2026-12-09",
+"where": "홈플러스 익스프레스 매장",
+"link": "https://www.segye.com/newsView/20261205502326",
+"go": "https://www.homeplus.co.kr/"
 }
 ]

@@ -1,1 +1,24 @@
-[]
+[
+{
+"brand": "홈앤쇼핑",
+"cat": "출석",
+"title": "앱 출석체크 최대 5,000원 적립",
+"desc": "홈앤쇼핑 앱 출석 횟수에 따라 적립금 지급",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "홈앤쇼핑 앱",
+"link": "https://www.youthdaily.co.kr/news/article.html?no=230564",
+"go": "https://www.hnsmall.com/"
+},
+{
+"brand": "홈앤쇼핑",
+"cat": "응모",
+"title": "응모만 해도 적립금 2,000원",
+"desc": "'홈앤래플' 참여자 전원 2,000원 적립, 추첨으로 아이폰 18 Pro·적립금 5만원",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "홈앤쇼핑 앱·모바일",
+"link": "https://www.youthdaily.co.kr/news/article.html?no=230564",
+"go": "https://www.hnsmall.com/"
+}
+]
