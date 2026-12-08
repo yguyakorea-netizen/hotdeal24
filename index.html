@@ -40,6 +40,7 @@
       <option value="new">최신순</option>
       <option value="hot">추천순</option>
       <option value="off">할인율순</option>
+      <option value="end">마감임박순</option>
     </select>
   </div>
 </section>
@@ -56,7 +57,7 @@
 <script>
 {
 const C=window.HD_CONFIG||{};
-const CATS=['전체','찜','살림','생활','육아','뷰티','패션','반려','디지털','가전','식품','건강','여행','캠핑·스포츠'];
+const CATS=['전체','찜','쿠폰','살림','생활','육아','뷰티','패션','반려','디지털','가전','식품','건강','여행','캠핑·스포츠'];
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const won=n=>Number(n).toLocaleString('ko-KR')+'원';
@@ -71,16 +72,39 @@ let deals=[],voted=store.get('hd24_votes',{}),saved=store.get('hd24_saved',{}),c
 if(!CATS.includes(cat))cat='전체';
 
 const nSaved=()=>deals.filter(d=>saved[d.id]).length;
-function tabs(){$('tabs').innerHTML=CATS.map(c=>`<button class="tab" aria-pressed="${c===cat}" data-c="${c}">${c==='찜'?'♥ 찜 '+nSaved():c}</button>`).join('')}
+function tabs(){$('tabs').innerHTML=CATS.map(c=>`<button class="tab" aria-pressed="${c===cat}" data-c="${c}">${c==='찜'?'♥ 찜 '+nSaved():c==='쿠폰'?'🎟 할인/쿠폰':c}</button>`).join('')}
+const today=()=>{const d=new Date();return new Date(d.getFullYear(),d.getMonth(),d.getDate())};
+const dayOf=s=>{if(!s)return null;const m=String(s).match(/^(\d{4})-(\d{2})-(\d{2})/);return m?new Date(+m[1],+m[2]-1,+m[3]):null};
+const dleft=s=>{const d=dayOf(s);return d?Math.round((d-today())/864e5):null};
+const md=s=>{const d=dayOf(s);return d?(d.getMonth()+1)+'.'+d.getDate():''};
+const ddayTag=s=>{const n=dleft(s);if(n===null||n<0)return '';return `<span class="dday${n<=1?' hot':''}">${n===0?'오늘 마감':n===1?'내일 마감':'D-'+n}</span>`};
+let coupons=[];
+function renderCoupons(){
+  const L=coupons.filter(c=>{const n=dleft(c.until);return n===null||n>=0}).filter(c=>!q||(c.brand+c.title+c.desc).toLowerCase().includes(q))
+    .sort((a,b)=>{const sa=dleft(a.start)>0,sb=dleft(b.start)>0;if(sa!==sb)return sa?1:-1;return (dleft(a.until)??999)-(dleft(b.until)??999)});
+  $('list').innerHTML=L.length?L.map(c=>{const st=dleft(c.start);return `
+  <article class="card coupon">
+    <div class="thumb cp">🎟</div>
+    <div>
+      <div class="meta"><span class="mall">${esc(c.brand)}</span><span>${esc(c.cat||'')}</span>${st>0?`<span class="dday soon">${md(c.start)} 시작</span>`:ddayTag(c.until)}</div>
+      <div class="title">${esc(c.title)}</div>
+      <div class="cdesc">${esc(c.desc||'')}</div>
+      <div class="meta">${c.start?md(c.start)+' ~ ':''}${c.until?md(c.until)+' 까지':''}${c.where?' · '+esc(c.where):''}</div>
+      ${/^https?:\/\//i.test(c.link||'')?`<div class="acts"><a class="btn go" href="${esc(c.link)}" target="_blank" rel="noopener sponsored">쿠폰 받으러 가기 →</a></div>`:''}
+    </div>
+  </article>`}).join(''):'<div class="empty">지금 진행 중인 할인/쿠폰이 없어요.</div>';
+}
 function render(){
+  if(cat==='쿠폰')return renderCoupons();
   let L=deals.filter(d=>(cat==='전체'||(cat==='찜'?saved[d.id]:d.cat===cat))&&(!q||(d.title+d.mall).toLowerCase().includes(q)));
-  L.sort(sort==='hot'?(a,b)=>b.up-a.up:sort==='off'?(a,b)=>pct(b)-pct(a):(a,b)=>new Date(b.created_at)-new Date(a.created_at));
+  L.forEach(d=>{if(d.until&&dleft(d.until)<0)d.ended=true});
+  L.sort(sort==='end'?(a,b)=>(dleft(a.until)??999)-(dleft(b.until)??999):sort==='hot'?(a,b)=>b.up-a.up:sort==='off'?(a,b)=>pct(b)-pct(a):(a,b)=>new Date(b.created_at)-new Date(a.created_at));
   L.sort((a,b)=>(a.ended?1:0)-(b.ended?1:0));
   $('list').innerHTML=L.length?L.map(d=>{const p=pct(d);return `
   <article class="card${d.ended?' end':''}">
     <div class="thumb">${esc(String(d.cat).slice(0,2))}${/^https:\/\//i.test(d.img||'')?`<img src="${esc(d.img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:''}${p?`<span class="off">${p}%</span>`:''}</div>
     <div>
-      <div class="meta"><span class="mall">${esc(d.mall)}</span><span>${esc(d.cat)}</span><span>${ago(d.created_at)}</span></div>
+      <div class="meta"><span class="mall">${esc(d.mall)}</span><span>${esc(d.cat)}</span><span>${ago(d.created_at)}</span>${d.ended?'':ddayTag(d.until)}</div>
       <div class="title">${esc(d.title)}</div>
       <div class="price"><strong>${won(d.price)}</strong>${p?`<s>${won(d.orig)}</s>`:''}</div>
       <div class="acts">
@@ -118,6 +142,7 @@ function merge(json,db){
   return [...seen.values()];
 }
 const jsonP=loadJson();
+fetch('coupons.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():[]).then(a=>{coupons=Array.isArray(a)?a:[];if(cat==='쿠폰')render()}).catch(()=>{});
 
 // ── 앱(홈 화면) 설치 ──
 if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))}
