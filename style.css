@@ -215,3 +215,5 @@ button{cursor:pointer}
 .shop small{font-size:12px}
 }
 @media(min-width:1200px){.sp span:nth-child(3){display:block}}
+.drop{font-size:12px;font-weight:800;color:#0a5bd8;background:#e8f1ff;border-radius:6px;padding:1px 7px;white-space:nowrap;align-self:center}
+@media(prefers-color-scheme:dark){.drop{background:#132845;color:#7db4ff}}

@@ -27,7 +27,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
-<link rel="stylesheet" href="style.css?v=20261209sb">
+<link rel="stylesheet" href="style.css?v=20261209pr">
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -118,7 +118,10 @@ function renderMalls(){
     </div>
   </a>`}).join(''):'<div class="empty">등록된 제휴몰이 없어요.</div>';
 }
-let coupons=[],events=[];
+let coupons=[],events=[],priceBy={};
+const kday=t=>{const d=new Date(new Date(t).getTime()+9*36e5);return isNaN(d)?'':d.toISOString().slice(0,10)};
+const drop=d=>{const e=priceBy[linkKey(d.link)];if(!e||!(d.price>0))return null;const day=kday(d.created_at),old=e.h.filter(r=>r[0]<day).map(r=>r[1]);if(!old.length)return null;
+  const low=Math.min(...old),last=old[old.length-1];return d.price<low?{t:'📉 최저가 갱신',n:low-d.price,low}:d.price<last?{t:'▼ '+won(last-d.price)+' 내림',n:last-d.price,low}:null};
 const OVERSEAS=/알리|aliexpress|아마존|amazon|테무|temu|큐텐|qoo10|직구|iherb|아이허브/i;
 const soon=x=>{const n=dleft(x.until);return n!==null&&n>=0&&n<=3};
 const inCat=d=>cat==='전체'||(cat==='인기'?!d.ended:cat==='찜'?saved[d.id]:cat==='1만원'?Number(d.price)>0&&Number(d.price)<=10000&&!d.ended:cat==='토스'?/토스/.test(d.mall):cat==='직구'?OVERSEAS.test(d.mall+' '+d.title)||d.cat==='해외직구':cat==='마감'?soon(d):d.cat===cat);
@@ -161,7 +164,7 @@ function render(){
       <div class="meta"><span class="mall">${esc(d.mall)}</span>${/토스/.test(d.mall)?'<span class="tossb">최저가 보상</span>':''}<span>${esc(d.cat)}</span><span>${ago(d.created_at)}</span>${d.ended?'':ddayTag(d.until)}</div>
       <div class="title">${esc(d.title)}</div>
       ${isCP(d.link)?'<div class="cpn">'+CPNOTE+'</div>':''}${isTS(d.link)?'<div class="cpn">'+TSNOTE+'</div>':''}
-      <div class="price"><strong>${d.price>0?won(d.price):'가격은 링크에서 확인'}</strong>${p?`<s>${won(d.orig)}</s>`:''}</div>
+      <div class="price"><strong>${d.price>0?won(d.price):'가격은 링크에서 확인'}</strong>${p?`<s>${won(d.orig)}</s>`:''}${(()=>{const r=drop(d);return r?`<span class="drop" title="핫딜24가 기록한 이전 최저가 ${won(r.low)}">${r.t}</span>`:''})()}</div>
       <div class="acts">
         ${typeof d.id==='number'?`<button class="btn" data-up="${d.id}" aria-pressed="${!!voted[d.id]}" ${voted[d.id]||d.ended?'disabled':''}>👍 추천 ${Number(d.up)}</button>`:''}
         <button class="btn" data-save="${esc(String(d.id))}" aria-pressed="${!!saved[d.id]}">${saved[d.id]?'♥ 찜함':'♡ 찜'}</button>
@@ -191,6 +194,7 @@ function renderHome(){
   const fresh=pick(d=>Date.now()-new Date(d.created_at)<864e5),under=pick(d=>d.price>0&&d.price<=10000),glob=pick(d=>OVERSEAS.test(d.mall+' '+d.title)),end=pick(soon);
   const S=[
     {c:'전체',k:'NEW',t:'방금 올라온 핫딜',s:(fresh.length?`오늘 ${fresh.length}개 새로 올라왔어요`:'매시간 새 딜이 올라와요'),L:fresh.length?fresh:pick(()=>1),bg:'linear-gradient(120deg,#e5251c,#ff7a45)'},
+    {c:'전체',k:'📉',t:'가격 내려간 딜',s:`지난번보다 싸진 딜 ${live.filter(drop).length}개`,L:live.filter(drop),bg:'linear-gradient(120deg,#0a5bd8,#3aa0ff)'},
     {c:'1만원',k:'💸',t:'1만원 이하 모음',s:`${under.length}개 · 부담 없이 담기 좋은 딜`,L:under,bg:'linear-gradient(120deg,#0f8a5f,#36c18a)'},
     {c:'직구',k:'🌏',t:'해외직구 특가',s:`알리익스프레스 등 ${glob.length}개 · 무료배송 많아요`,L:glob,bg:'linear-gradient(120deg,#5b2be0,#a05cff)'},
     {c:'마감',k:'⏰',t:'곧 끝나는 딜',s:`3일 안에 마감 ${end.length}개`,L:end,bg:'linear-gradient(120deg,#1d2230,#4a5068)'}
@@ -217,12 +221,15 @@ async function loadJson(){
 function merge(json,db){
   const seen=new Map();
   for(const d of db||[])seen.set(linkKey(d.link),d);
+  const fromJson=new Set();
   for(const d of json){const k=linkKey(d.link),ex=seen.get(k);
+    if(ex&&fromJson.has(k)){if(new Date(d.created_at)>new Date(ex.created_at))seen.set(k,d);continue}
     if(ex){ex.ended=ex.ended||d.ended;if(!ex.img&&d.img)ex.img=d.img;continue}
-    seen.set(k,d)}
+    seen.set(k,d);fromJson.add(k)}
   return [...seen.values()];
 }
 const jsonP=loadJson();
+fetch('prices.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():{}).then(o=>{for(const k in o){const e=o[k];if(e&&e.l&&Array.isArray(e.h))priceBy[linkKey(e.l)]=e}render()}).catch(()=>{});
 fetch('malls.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():[]).then(a=>{malls=Array.isArray(a)?a:[];render()}).catch(()=>{});
 fetch('events.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():[]).then(a=>{events=Array.isArray(a)?a:[];if(cat==='이벤트'||cat==='마감')render()}).catch(()=>{});
 fetch('coupons.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():[]).then(a=>{coupons=Array.isArray(a)?a:[];if(cat==='쿠폰'||cat==='마감')render()}).catch(()=>{});
