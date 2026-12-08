@@ -131,3 +131,4 @@ button{cursor:pointer}
 .logo span{background:#e5251c;color:#fff}
 .pill{color:#134a30}
 .logo::before{content:"🎄";margin-right:6px;font-size:.85em}
+.cpn{font-size:11.5px;color:var(--mute);line-height:1.4;margin:0 0 4px}

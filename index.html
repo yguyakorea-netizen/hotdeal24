@@ -23,7 +23,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
-<link rel="stylesheet" href="style.css?v=20261208x">
+<link rel="stylesheet" href="style.css?v=20261208y">
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -57,6 +57,7 @@
 
 <footer class="wrap foot">
   가격·재고·배송비는 판매처 사정으로 바뀔 수 있으니 구매 전 꼭 확인해주세요.<br>
+  이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.<br>
   © 핫딜다모아24
 </footer>
 
@@ -92,10 +93,12 @@ const dleft=s=>{const d=dayOf(s);return d?Math.round((d-today())/864e5):null};
 const md=s=>{const d=dayOf(s);return d?(d.getMonth()+1)+'.'+d.getDate():''};
 const ddayTag=s=>{const n=dleft(s);if(n===null||n<0)return '';return `<span class="dday${n<=1?' hot':''}">${n===0?'오늘 마감':n===1?'내일 마감':'D-'+n}</span>`};
 let malls=[];
+const isCP=u=>/^https:\/\/link\.coupang\.com\//i.test(u||'');
+const CPNOTE='이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.';
 function renderMalls(){
   const L=malls.filter(m=>/^https:\/\//i.test(m.link||'')&&(!q||(m.name+m.desc).toLowerCase().includes(q)));
-  $('list').innerHTML=L.length?`<div class="mallnote">아래 링크로 들어가 구매하면 운영자가 일정 수수료를 받을 수 있어요. 구매 가격은 똑같습니다.</div>`+L.map(m=>{const n=String(m.name).length,fs=n<=3?.27:n<=5?.19:.15;return `
-  <a class="card mallcard" href="${esc(m.link)}" target="_blank" rel="noopener sponsored">
+  $('list').innerHTML=L.length?`<div class="mallnote">아래 링크로 들어가 구매하면 운영자가 일정 수수료를 받을 수 있어요. 구매 가격은 똑같습니다.${L.some(m=>isCP(m.link))?'<br>'+CPNOTE:''}</div>`+L.map(m=>{const n=String(m.name).length,fs=n<=3?.27:n<=5?.19:.15;return `
+  <a class="card mallcard" href="${esc(m.link)}" target="_blank" rel="noopener sponsored"${isCP(m.link)?' referrerpolicy="unsafe-url"':''}>
     <div class="thumb cpt" style="--bb:${esc(m.bg||'#e5251c')};--bf:#fff"><span class="cptx"><b style="font-size:calc(var(--tw) * ${fs})">${esc(m.name)}</b></span>${/^https:\/\//i.test(m.icon||'')?`<img src="${esc(m.icon)}" alt="${esc(m.name)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:''}</div>
     <div>
       <div class="title">${esc(m.name)}</div>
@@ -145,11 +148,12 @@ function render(){
     <div>
       <div class="meta"><span class="mall">${esc(d.mall)}</span>${/토스/.test(d.mall)?'<span class="tossb">최저가 보상</span>':''}<span>${esc(d.cat)}</span><span>${ago(d.created_at)}</span>${d.ended?'':ddayTag(d.until)}</div>
       <div class="title">${esc(d.title)}</div>
+      ${isCP(d.link)?'<div class="cpn">'+CPNOTE+'</div>':''}
       <div class="price"><strong>${won(d.price)}</strong>${p?`<s>${won(d.orig)}</s>`:''}</div>
       <div class="acts">
         ${typeof d.id==='number'?`<button class="btn" data-up="${d.id}" aria-pressed="${!!voted[d.id]}" ${voted[d.id]||d.ended?'disabled':''}>👍 추천 ${Number(d.up)}</button>`:''}
         <button class="btn" data-save="${esc(String(d.id))}" aria-pressed="${!!saved[d.id]}">${saved[d.id]?'♥ 찜함':'♡ 찜'}</button>
-        ${d.ended?'<span class="btn dim">종료된 딜</span>':`<a class="btn go" href="${esc(safe(d.link))}" target="_blank" rel="noopener sponsored">구매하기</a>`}
+        ${d.ended?'<span class="btn dim">종료된 딜</span>':`<a class="btn go" href="${esc(safe(d.link))}" target="_blank" rel="noopener sponsored"${isCP(d.link)?' referrerpolicy="unsafe-url"':''}>구매하기</a>`}
       </div>
     </div>
   </article>`}).join(''):cat==='토스'?'<div class="empty">토스쇼핑 최저가 보상 딜을 준비 중이에요.<br>곧 올라와요!</div>':cat==='직구'?'<div class="empty">해외직구 딜을 모으는 중이에요.<br>알리익스프레스 특가가 곧 올라와요!</div>':cat==='1만원'?'<div class="empty">지금은 1만원 이하 딜이 없어요.<br>잠시 후 다시 확인해보세요.</div>':cat==='찜'?'<div class="empty">아직 찜한 딜이 없어요.<br>마음에 드는 딜의 ♡ 찜 버튼을 눌러 저장해보세요.</div>':'<div class="empty">조건에 맞는 딜이 없어요.<br>다른 카테고리를 확인해보세요.</div>';
