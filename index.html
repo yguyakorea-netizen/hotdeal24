@@ -57,7 +57,7 @@
 <script>
 {
 const C=window.HD_CONFIG||{};
-const CATS=['전체','찜','쿠폰','제휴몰','살림','생활','육아','뷰티','패션','반려','디지털','가전','식품','건강','여행','캠핑·스포츠'];
+const CATS=['전체','찜','쿠폰','마감','1만원','직구','이벤트','제휴몰','살림','생활','육아','뷰티','패션','반려','디지털','가전','식품','건강','여행','캠핑·스포츠'];
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const won=n=>Number(n).toLocaleString('ko-KR')+'원';
@@ -68,12 +68,12 @@ const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v)
 
 if(C.OPENCHAT_URL){$('chat').href=C.OPENCHAT_URL;$('chat').hidden=false;$('chat').target='_blank';$('chat').rel='noopener'}
 
-const ALIAS={mall:'제휴몰',malls:'제휴몰','제휴몰바로가기':'제휴몰',coupon:'쿠폰',coupons:'쿠폰','할인쿠폰':'쿠폰','할인/쿠폰':'쿠폰','할인':'쿠폰',saved:'찜'};
+const ALIAS={deadline:'마감','오늘마감':'마감',under10k:'1만원','1만원이하':'1만원',global:'직구','해외직구':'직구',event:'이벤트',events:'이벤트','앱테크':'이벤트',mall:'제휴몰',malls:'제휴몰','제휴몰바로가기':'제휴몰',coupon:'쿠폰',coupons:'쿠폰','할인쿠폰':'쿠폰','할인/쿠폰':'쿠폰','할인':'쿠폰',saved:'찜'};
 const catFromHash=()=>{let h='';try{h=decodeURIComponent(location.hash.slice(1)).trim()}catch(e){h=location.hash.slice(1)}h=ALIAS[h]||ALIAS[h.toLowerCase()]||h;return CATS.includes(h)?h:'전체'};
 let deals=[],voted=store.get('hd24_votes',{}),saved=store.get('hd24_saved',{}),cat=catFromHash(),sort='new',q='';
 
 const nSaved=()=>deals.filter(d=>saved[d.id]).length;
-function tabs(){$('tabs').innerHTML=CATS.map(c=>`<button class="tab" aria-pressed="${c===cat}" data-c="${c}">${c==='찜'?'♥ 찜 '+nSaved():c==='쿠폰'?'🎟 할인/쿠폰':c==='제휴몰'?'🛍 제휴몰 바로가기':c}</button>`).join('')}
+function tabs(){$('tabs').innerHTML=CATS.map(c=>`<button class="tab" aria-pressed="${c===cat}" data-c="${c}">${c==='찜'?'♥ 찜 '+nSaved():c==='쿠폰'?'🎟 할인/쿠폰':c==='제휴몰'?'🛍 제휴몰 바로가기':c==='마감'?'⏰ 마감임박':c==='1만원'?'💸 1만원 이하':c==='직구'?'🌏 해외직구':c==='이벤트'?'🎁 이벤트·앱테크':c}</button>`).join('')}
 const today=()=>{const d=new Date();return new Date(d.getFullYear(),d.getMonth(),d.getDate())};
 const dayOf=s=>{if(!s)return null;const m=String(s).match(/^(\d{4})-(\d{2})-(\d{2})/);return m?new Date(+m[1],+m[2]-1,+m[3]):null};
 const dleft=s=>{const d=dayOf(s);return d?Math.round((d-today())/864e5):null};
@@ -92,17 +92,20 @@ function renderMalls(){
     </div>
   </a>`}).join(''):'<div class="empty">등록된 제휴몰이 없어요.</div>';
 }
-let coupons=[];
+let coupons=[],events=[];
+const OVERSEAS=/알리|aliexpress|아마존|amazon|테무|temu|큐텐|qoo10|직구|iherb|아이허브/i;
+const soon=x=>{const n=dleft(x.until);return n!==null&&n>=0&&n<=3};
+const inCat=d=>cat==='전체'||(cat==='찜'?saved[d.id]:cat==='1만원'?Number(d.price)>0&&Number(d.price)<=10000&&!d.ended:cat==='직구'?OVERSEAS.test(d.mall+' '+d.title)||d.cat==='해외직구':cat==='마감'?soon(d):d.cat===cat);
 const BRANDS=[[/배민|배달의민족/,'배달의민족','#2ac1bc','#fff','https://play-lh.googleusercontent.com/HEBJci4dRRkkqx3edgDe5bWKpErSnL2jU_WgzsvgNxqheR6Rw9yN01iAoqubwMbg-xOyGbMlkjBU5rAoS8QBPQ=s256'],[/쿠팡이츠/,'쿠팡이츠','#00a5e5','#fff','https://play-lh.googleusercontent.com/CBkhhaayZnh_KbjEcNjUwicICY8BPhzkpM_FTEinbFTPuE8L4ptnYBNCKjbTw6f34KSgvKyhI99BclOkhy0R=s256'],[/요기요/,'요기요','#fa0050','#fff','https://play-lh.googleusercontent.com/Wfho90kJrV3tFfOQK0SBoEllT9gIUM0V9YyuRqRgQtfYWPRuRGG6fSNqJ0oYv-D7ukzydj_nw3-fBjmIu_z4BQ=s256'],[/땡겨요/,'땡겨요','#ff5f00','#fff','https://play-lh.googleusercontent.com/IZqyzfpuzP8HjPdGDSQm0Yjm_1JxeOLlH5RRKRS7D04qAkgzQaQaNML--Ewxk_WGqht1HdiEfFFVSAFHENvT=s256'],[/GS25/i,'GS25','#0a8fd8','#fff','https://play-lh.googleusercontent.com/K_O-u1tTmpwD-EXSBv7z52XGBNu4ANCSIpJz_YnTraPdI05KUP5TBRn7OStu-CzpHcediDyVZN4VAHzGrbvk=s256'],[/^CU|CU\b/,'CU','#652f8d','#fff','https://play-lh.googleusercontent.com/BrsA4goInqyz4gCt94UWc2eaJdCGamjAnBpPVSSFXcPPaTf1xWgfYB2-5e_-1YYV4MtfJdqa--DKwz1raQkN=s256'],[/세븐일레븐/,'세븐일레븐','#00704a','#fff'],[/이마트24/,'이마트24','#ffb81c','#222'],[/스타벅스/,'스타벅스','#00704a','#fff','https://play-lh.googleusercontent.com/vD7K2him82DhJFyfPjw9WbPIXTqLoS8_LoC4GPpfBKKsc2apjowqvcCw2l9zNRrI_YbortUyLhfKW14ePgL0pA=s256'],[/메가커피|메가MGC/,'메가커피','#ffd400','#3a2a1a'],[/컴포즈/,'컴포즈커피','#ffd600','#222'],[/빽다방/,'빽다방','#ffe100','#1d2d6b'],[/투썸/,'투썸플레이스','#222','#fff'],[/이디야/,'이디야커피','#1b2e5a','#fff'],[/버거킹/,'버거킹','#d62300','#ffe9c7'],[/맥도날드/,'맥도날드','#da291c','#ffc72c'],[/KFC/,'KFC','#a3080c','#fff'],[/롯데리아/,'롯데리아','#e60012','#fff'],[/파리바게뜨/,'파리바게뜨','#1c3f94','#fff'],[/뚜레쥬르/,'뚜레쥬르','#00704a','#fff'],[/CGV/,'CGV','#e71a0f','#fff'],[/메가박스/,'메가박스','#351f66','#fff'],[/롯데시네마/,'롯데시네마','#ed1c24','#fff'],[/네이버페이/,'네이버페이','#03c75a','#fff'],[/카카오페이/,'카카오페이','#ffeb00','#191919'],[/토스/,'토스','#0064ff','#fff'],[/컬리/,'컬리','#5f0080','#fff'],[/쿠팡/,'쿠팡','#e52528','#fff'],[/홈플러스/,'홈플러스','#e2001a','#fff'],[/롯데마트/,'롯데마트','#ed1c24','#fff'],[/이마트/,'이마트','#ffb81c','#222'],[/티빙/,'티빙','#ff153c','#fff'],[/넷플릭스/,'넷플릭스','#141414','#e50914']];
 const cpBrand=c=>{const parts=String(c.brand||'').split(/\s*·\s*/);const main=parts[0]||'';const hit=BRANDS.find(b=>b[0].test(main))||BRANDS.find(b=>b[0].test(c.brand+' '+(c.where||'')));const sub=parts.slice(1).join(' · ');return hit?{name:hit[1],bg:hit[2],fg:hit[3],icon:hit[4]||'',sub}:{name:main||'할인',bg:'var(--red)',fg:'#fff',sub}};
 const cpBadge=c=>{const m=String(c.title||'').match(/\d\+\d|반값|무료|최대\s?\d+%|\d+%|[\d,]+원/);return m?m[0].replace(/\s/g,''):''};
 const cpThumb=c=>{const b=cpBrand(c),bd=cpBadge(c),n=b.name.length;const fs=n<=2?34:n<=3?27:n<=4?21:n<=5?17:n<=6?14:12;
   const src=/^https:\/\//i.test(c.img||'')?c.img:b.icon;const img=src?`<img src="${esc(src)}" alt="${esc(b.name)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:'';
   return `<div class="thumb cpt" style="--bb:${b.bg};--bf:${b.fg}"><span class="cptx"><b style="font-size:calc(var(--tw) * ${fs/100})">${esc(b.name)}</b>${b.sub?`<small>${esc(b.sub)}</small>`:''}</span>${img}${bd?`<span class="off">${esc(bd)}</span>`:''}</div>`};
-function renderCoupons(){
-  const L=coupons.filter(c=>{const n=dleft(c.until);return n===null||n>=0}).filter(c=>!q||(c.brand+c.title+c.desc).toLowerCase().includes(q))
+function renderCoupons(src=coupons,emptyMsg='지금 진행 중인 할인/쿠폰이 없어요.',only=false){
+  const L=src.filter(c=>{const n=dleft(c.until);return n===null||n>=0}).filter(c=>!q||(c.brand+c.title+c.desc).toLowerCase().includes(q))
     .sort((a,b)=>{const sa=dleft(a.start)>0,sb=dleft(b.start)>0;if(sa!==sb)return sa?1:-1;return (dleft(a.until)??999)-(dleft(b.until)??999)});
-  $('list').innerHTML=L.length?L.map(c=>{const st=dleft(c.start);return `
+  const H=L.map(c=>{const st=dleft(c.start);return `
   <article class="card coupon">
     ${cpThumb(c)}
     <div>
@@ -112,12 +115,15 @@ function renderCoupons(){
       <div class="meta">${c.start?md(c.start)+' ~ ':''}${c.until?md(c.until)+' 까지':''}${c.where?' · '+esc(c.where):''}</div>
       ${(/^https?:\/\//i.test(c.go||'')||/^https?:\/\//i.test(c.link||''))?`<div class="acts">${/^https?:\/\//i.test(c.go||'')?`<a class="btn go" href="${esc(c.go)}" target="_blank" rel="noopener">${esc((c.where||'').split(' · ')[0].replace(/ (앱|매장)$/,'')||'사용처')} 바로가기 →</a>`:''}${/^https?:\/\//i.test(c.link||'')?`<a class="btn" href="${esc(c.link)}" target="_blank" rel="noopener">행사 자세히 보기</a>`:''}</div>`:''}
     </div>
-  </article>`}).join(''):'<div class="empty">지금 진행 중인 할인/쿠폰이 없어요.</div>';
+  </article>`}).join('');
+  if(only)return H;
+  $('list').innerHTML=H||`<div class="empty">${emptyMsg}</div>`;
 }
 function render(){
   if(cat==='쿠폰')return renderCoupons();
+  if(cat==='이벤트')return renderCoupons(events,'이벤트·앱테크 소식을 모으는 중이에요. 곧 채워져요!');
   if(cat==='제휴몰')return renderMalls();
-  let L=deals.filter(d=>(cat==='전체'||(cat==='찜'?saved[d.id]:d.cat===cat))&&(!q||(d.title+d.mall).toLowerCase().includes(q)));
+  let L=deals.filter(d=>inCat(d)&&(!q||(d.title+d.mall).toLowerCase().includes(q)));
   L.forEach(d=>{if(d.until&&dleft(d.until)<0)d.ended=true});
   L.sort(sort==='end'?(a,b)=>(dleft(a.until)??999)-(dleft(b.until)??999):sort==='hot'?(a,b)=>b.up-a.up:sort==='off'?(a,b)=>pct(b)-pct(a):(a,b)=>new Date(b.created_at)-new Date(a.created_at));
   L.sort((a,b)=>(a.ended?1:0)-(b.ended?1:0));
@@ -134,7 +140,8 @@ function render(){
         ${d.ended?'<span class="btn dim">종료된 딜</span>':`<a class="btn go" href="${esc(safe(d.link))}" target="_blank" rel="noopener sponsored">구매하러 가기 →</a>`}
       </div>
     </div>
-  </article>`}).join(''):cat==='찜'?'<div class="empty">아직 찜한 딜이 없어요.<br>마음에 드는 딜의 ♡ 찜 버튼을 눌러 저장해보세요.</div>':'<div class="empty">조건에 맞는 딜이 없어요.<br>다른 카테고리를 확인해보세요.</div>';
+  </article>`}).join(''):cat==='직구'?'<div class="empty">해외직구 딜을 모으는 중이에요.<br>알리익스프레스 특가가 곧 올라와요!</div>':cat==='1만원'?'<div class="empty">지금은 1만원 이하 딜이 없어요.<br>잠시 후 다시 확인해보세요.</div>':cat==='찜'?'<div class="empty">아직 찜한 딜이 없어요.<br>마음에 드는 딜의 ♡ 찜 버튼을 눌러 저장해보세요.</div>':'<div class="empty">조건에 맞는 딜이 없어요.<br>다른 카테고리를 확인해보세요.</div>';
+  if(cat==='마감'){const ch=renderCoupons(coupons.concat(events).filter(soon),'',true);if(!L.length)$('list').innerHTML=ch||'<div class="empty">3일 안에 마감되는 딜이 없어요.</div>';else $('list').innerHTML+=ch;}
 }
 
 $('list').addEventListener('click',e=>{
@@ -143,7 +150,7 @@ $('list').addEventListener('click',e=>{
   store.set('hd24_saved',saved);tabs();render();
 });
 
-$('tabs').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;cat=b.dataset.c;history.replaceState(null,'',cat==='전체'?location.pathname:'#'+(cat==='쿠폰'?'coupon':cat==='제휴몰'?'mall':cat));tabs();render()});
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;cat=b.dataset.c;history.replaceState(null,'',cat==='전체'?location.pathname:'#'+(cat==='쿠폰'?'coupon':cat==='제휴몰'?'mall':({'마감':'deadline','1만원':'under10k','직구':'global','이벤트':'event'})[cat]||cat));tabs();render()});
 window.addEventListener('hashchange',()=>{cat=catFromHash();tabs();render()});
 $('q').addEventListener('input',e=>{q=e.target.value.trim().toLowerCase();render()});
 $('sort').addEventListener('change',e=>{sort=e.target.value;render()});
@@ -165,7 +172,8 @@ function merge(json,db){
 }
 const jsonP=loadJson();
 fetch('malls.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():[]).then(a=>{malls=Array.isArray(a)?a:[];if(cat==='제휴몰')render()}).catch(()=>{});
-fetch('coupons.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():[]).then(a=>{coupons=Array.isArray(a)?a:[];if(cat==='쿠폰')render()}).catch(()=>{});
+fetch('events.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():[]).then(a=>{events=Array.isArray(a)?a:[];if(cat==='이벤트'||cat==='마감')render()}).catch(()=>{});
+fetch('coupons.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():[]).then(a=>{coupons=Array.isArray(a)?a:[];if(cat==='쿠폰'||cat==='마감')render()}).catch(()=>{});
 
 // ── 앱(홈 화면) 설치 ──
 if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))}
