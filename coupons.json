@@ -469,5 +469,60 @@
 "where": "CU 매장",
 "link": "https://supple.kr/news/cmxdxai3h9eeydgw0s2wnf0n3",
 "go": "https://pocketcu.co.kr/"
+},
+{
+"brand": "이마트24",
+"cat": "편의점",
+"title": "수입맥주 4캔 체감가 7,000원",
+"desc": "맥주 4입 번들 10,000원, 카카오페이·네이버페이 머니/포인트 또는 페이코 포인트 결제 시 30% 페이백",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "이마트24 매장",
+"link": "https://newspim.com/news/view/20261208000061",
+"go": "https://www.emart24.co.kr/"
+},
+{
+"brand": "이마트24",
+"cat": "편의점",
+"title": "위스키 KB QR결제 20% 추가 할인",
+"desc": "발베니 12년·맥캘란 더블캐스크 12년·니카 요이치 대상, KB스타뱅킹 앱 QR결제 시 (발베니 12년 혜택가 89,600원)",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "이마트24 매장",
+"link": "https://newspim.com/news/view/20261208000061",
+"go": "https://www.emart24.co.kr/"
+},
+{
+"brand": "이마트",
+"cat": "마트",
+"title": "감귤 6,000원 할인",
+"desc": "신세계포인트 적립 시 9,980원, 금주의 먹거리 행사",
+"start": "2026-12-03",
+"until": "2026-12-09",
+"where": "이마트 매장",
+"link": "https://www.wikitree.co.kr/articles/1181066",
+"go": "https://emart.ssg.com/"
+},
+{
+"brand": "이마트",
+"cat": "마트",
+"title": "애호박 1,280원",
+"desc": "금주의 먹거리 행사가, 3일간 한정",
+"start": "2026-12-07",
+"until": "2026-12-09",
+"where": "이마트 매장",
+"link": "https://www.wikitree.co.kr/articles/1181066",
+"go": "https://emart.ssg.com/"
+},
+{
+"brand": "이마트",
+"cat": "마트",
+"title": "노르웨이 고등어 40% 할인",
+"desc": "2팩 이상 구매·신세계포인트 적립 시",
+"start": "2026-12-03",
+"until": "2026-12-09",
+"where": "이마트 매장",
+"link": "https://www.wikitree.co.kr/articles/1181066",
+"go": "https://emart.ssg.com/"
 }
 ]
