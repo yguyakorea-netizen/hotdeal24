@@ -69,4 +69,5 @@ button{cursor:pointer}
 .dday.hot{background:var(--red);color:#fff}
 .dday.soon{background:var(--line);color:var(--mute)}
 .thumb.cp{font-size:36px;background:var(--tint)}
+.thumb img.logo{object-fit:contain;padding:18px;background:#fff;border:1px solid var(--line);box-sizing:border-box}
 .cdesc{font-size:14px;color:var(--mute);margin:-2px 0 6px;line-height:1.45}

@@ -80,12 +80,14 @@ const dleft=s=>{const d=dayOf(s);return d?Math.round((d-today())/864e5):null};
 const md=s=>{const d=dayOf(s);return d?(d.getMonth()+1)+'.'+d.getDate():''};
 const ddayTag=s=>{const n=dleft(s);if(n===null||n<0)return '';return `<span class="dday${n<=1?' hot':''}">${n===0?'오늘 마감':n===1?'내일 마감':'D-'+n}</span>`};
 let coupons=[];
+const cpLogo=u=>{try{const h=new URL(u).hostname;return 'https://www.google.com/s2/favicons?sz=128&domain='+encodeURIComponent(h)}catch(e){return ''}};
+const cpImg=c=>/^https:\/\//i.test(c.img||'')?`<img src="${esc(c.img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:/^https?:\/\//i.test(c.go||'')?`<img class="logo" src="${esc(cpLogo(c.go))}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:'';
 function renderCoupons(){
   const L=coupons.filter(c=>{const n=dleft(c.until);return n===null||n>=0}).filter(c=>!q||(c.brand+c.title+c.desc).toLowerCase().includes(q))
     .sort((a,b)=>{const sa=dleft(a.start)>0,sb=dleft(b.start)>0;if(sa!==sb)return sa?1:-1;return (dleft(a.until)??999)-(dleft(b.until)??999)});
   $('list').innerHTML=L.length?L.map(c=>{const st=dleft(c.start);return `
   <article class="card coupon">
-    <div class="thumb cp">🎟</div>
+    <div class="thumb cp">🎟${cpImg(c)}</div>
     <div>
       <div class="meta"><span class="mall">${esc(c.brand)}</span><span>${esc(c.cat||'')}</span>${st>0?`<span class="dday soon">${md(c.start)} 시작</span>`:ddayTag(c.until)}</div>
       <div class="title">${esc(c.title)}</div>
