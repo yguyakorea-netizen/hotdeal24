@@ -91,7 +91,7 @@ function renderCoupons(){
       <div class="title">${esc(c.title)}</div>
       <div class="cdesc">${esc(c.desc||'')}</div>
       <div class="meta">${c.start?md(c.start)+' ~ ':''}${c.until?md(c.until)+' 까지':''}${c.where?' · '+esc(c.where):''}</div>
-      ${/^https?:\/\//i.test(c.link||'')?`<div class="acts"><a class="btn go" href="${esc(c.link)}" target="_blank" rel="noopener sponsored">쿠폰 받으러 가기 →</a></div>`:''}
+      ${(/^https?:\/\//i.test(c.go||'')||/^https?:\/\//i.test(c.link||''))?`<div class="acts">${/^https?:\/\//i.test(c.go||'')?`<a class="btn go" href="${esc(c.go)}" target="_blank" rel="noopener">${esc((c.where||'').split(' · ')[0].replace(/ (앱|매장)$/,'')||'사용처')} 바로가기 →</a>`:''}${/^https?:\/\//i.test(c.link||'')?`<a class="btn" href="${esc(c.link)}" target="_blank" rel="noopener">행사 자세히 보기</a>`:''}</div>`:''}
     </div>
   </article>`}).join(''):'<div class="empty">지금 진행 중인 할인/쿠폰이 없어요.</div>';
 }
