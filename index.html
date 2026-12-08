@@ -70,8 +70,8 @@ function render(){
       <div class="title">${esc(d.title)}</div>
       <div class="price"><strong>${won(d.price)}</strong>${p?`<s>${won(d.orig)}</s>`:''}</div>
       <div class="acts">
-        <button class="btn" data-up="${Number(d.id)}" aria-pressed="${!!voted[d.id]}" ${voted[d.id]||d.ended?'disabled':''}>👍 추천 ${Number(d.up)}</button>
-        <button class="btn" data-save="${Number(d.id)}" aria-pressed="${!!saved[d.id]}">${saved[d.id]?'♥ 찜함':'♡ 찜'}</button>
+        ${typeof d.id==='number'?`<button class="btn" data-up="${d.id}" aria-pressed="${!!voted[d.id]}" ${voted[d.id]||d.ended?'disabled':''}>👍 추천 ${Number(d.up)}</button>`:''}
+        <button class="btn" data-save="${esc(String(d.id))}" aria-pressed="${!!saved[d.id]}">${saved[d.id]?'♥ 찜함':'♡ 찜'}</button>
         ${d.ended?'<span class="btn dim">종료된 딜</span>':`<a class="btn go" href="${esc(safe(d.link))}" target="_blank" rel="noopener sponsored">구매하러 가기 →</a>`}
       </div>
     </div>
@@ -89,8 +89,24 @@ $('q').addEventListener('input',e=>{q=e.target.value.trim().toLowerCase();render
 $('sort').addEventListener('change',e=>{sort=e.target.value;render()});
 tabs();
 
+const linkKey=u=>String(u||'').trim().replace(/\/+$/,'');
+async function loadJson(){
+  try{const r=await fetch('deals.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)return [];const a=await r.json();
+    return Array.isArray(a)?a.map((d,i)=>({...d,id:'j'+linkKey(d.link).split('/').pop(),up:0,price:Number(d.price),orig:d.orig?Number(d.orig):null,ended:!!d.ended})):[]}
+  catch(e){return []}
+}
+function merge(json,db){
+  const seen=new Map();
+  for(const d of db||[])seen.set(linkKey(d.link),d);
+  for(const d of json){const k=linkKey(d.link),ex=seen.get(k);
+    if(ex){ex.ended=ex.ended||d.ended;continue}
+    seen.set(k,d)}
+  return [...seen.values()];
+}
+const jsonP=loadJson();
+
 if(!window.supabase||!C.SUPABASE_URL||C.SUPABASE_URL.includes('여기에')){
-  $('list').innerHTML='<div class="empty">config.js에 Supabase 주소와 키를 넣어주세요.</div>';
+  jsonP.then(j=>{deals=j;tabs();render()});
 }else{
   const sb=window.supabase.createClient(C.SUPABASE_URL,C.SUPABASE_ANON_KEY);
   $('list').addEventListener('click',async e=>{
@@ -101,9 +117,9 @@ if(!window.supabase||!C.SUPABASE_URL||C.SUPABASE_URL.includes('여기에')){
     voted[id]=1;store.set('hd24_votes',voted);
     const d=deals.find(x=>x.id===id);if(d&&typeof data==='number')d.up=data;render();
   });
-  sb.from('deals').select('*').order('created_at',{ascending:false}).limit(300).then(({data,error})=>{
-    if(error){$('list').innerHTML='<div class="empty">핫딜을 불러오지 못했어요. 잠시 후 새로고침 해주세요.</div>';return}
-    deals=data||[];tabs();render();
+  Promise.all([jsonP,sb.from('deals').select('*').order('created_at',{ascending:false}).limit(300).then(r=>r,()=>({data:null,error:true}))]).then(([j,{data,error}])=>{
+    if(error&&!j.length){$('list').innerHTML='<div class="empty">핫딜을 불러오지 못했어요. 잠시 후 새로고침 해주세요.</div>';return}
+    deals=merge(j,error?[]:data);tabs();render();
   });
 }
 }
