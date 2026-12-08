@@ -33,5 +33,33 @@
 "link": "https://saleinfo.co.kr/29IPJx",
 "bg": "#6f2cf5",
 "icon": "https://play-lh.googleusercontent.com/YZdj_hgZ0_I4BqQi1V2gDJD9WqY7j7Pi_FziELAcdMf7qDo8YMwOVsjXMV88mMLfd5YJ4wy2-CCg4TK_ee6rzw=s256"
+},
+{
+"name": "이마트몰",
+"desc": "신선식품 · 생필품 장보기 · 쓱배송",
+"link": "https://saleinfo.co.kr/rzQqwB",
+"bg": "#ffb81c",
+"icon": "https://play-lh.googleusercontent.com/fEMZZVTr_60J06evBSXbOh6--_J1OVxXLx2hP_pMDWejN7ENoFi-P_TUsuLp_R9M0dAqcfyEBBSDIsaMZm8E_Z8=s256"
+},
+{
+"name": "예스24",
+"desc": "도서 · 음반 · 문구 · 굿즈",
+"link": "https://saleinfo.co.kr/vq38mw",
+"bg": "#1d5dde",
+"icon": "https://play-lh.googleusercontent.com/fza0YYlxGW8-a75Ue9yTUQUv-ShY1sB_E8Dfbj2Llkjm6RLjjQOHEMUwemVZw6aYwxKWdpCULFd04jqq7qakuw=s256"
+},
+{
+"name": "GS SHOP",
+"desc": "홈쇼핑 방송 특가 · 생활 · 식품",
+"link": "https://saleinfo.co.kr/uYG7RT",
+"bg": "#00b0b9",
+"icon": "https://play-lh.googleusercontent.com/wscOwoO3NrECPD68COZMarLTIeONK4fF03AzAI-XTHqLsFnfTVdjD7OSqH_mTtiIzlmFwiPDIChm3Oo9l3DCgw=s256"
+},
+{
+"name": "W컨셉",
+"desc": "디자이너 브랜드 패션 · 시즌 세일",
+"link": "https://saleinfo.co.kr/II4EAM",
+"bg": "#111111",
+"icon": "https://play-lh.googleusercontent.com/Y-sE1ykun2wiNIRfjoFsilQTI2wUOxMTIo_fHCoT66amJ0lCFZVhFObTUsMZWhKoC29gOpXXes9yyisAvgPx3Q=s256"
 }
 ]
