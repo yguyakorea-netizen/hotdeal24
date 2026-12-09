@@ -868,5 +868,27 @@
 "where": "롯데온 앱·땡겨요 앱",
 "link": "https://www.newsis.com/view/NISX20261124_0003881638",
 "go": "https://www.lotteon.com/"
+},
+{
+"brand": "요기요 · 자담치킨",
+"cat": "배달",
+"title": "맵슐랭·치폴레 최대 30% 포인트 적립",
+"desc": "요기패스 Plus 회원 30%·일반 회원 15% 적립, 3,500원 할인과 중복 가능",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "요기요 앱",
+"link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091879",
+"go": "https://www.yogiyo.co.kr/"
+},
+{
+"brand": "금호리조트",
+"cat": "기타",
+"title": "온천·숙박 최대 41% 할인",
+"desc": "아산스파비스·화순스파리조트 온천/연박 패키지, 주요 여행 플랫폼 순차 판매, 투숙은 1/31까지",
+"start": "2026-12-09",
+"until": "2026-12-24",
+"where": "주요 여행 플랫폼",
+"link": "https://biz.heraldcorp.com/article/10962474",
+"go": "https://www.kumhoresort.co.kr/"
 }
 ]
