@@ -1,1 +1,30 @@
-[]
+[
+{
+"url": "https://www.coupang.com/vp/products/218520566",
+"title": "돌 스위티오 바나나",
+"mall": "쿠팡",
+"price": 3990,
+"img": "https://static.coupangcdn.com/image/retail/images/216707697399849-f5636001-2526-4fc9-9c7b-e13d6364c9a0.jpg",
+"aff": "https://link.coupang.com/re/AFFSDP?lptag=AF9566896&subid=hotdeal24&pageKey=218520566&itemId=490814306&vendorItemId=4242007843&traceid=V0-113-1286db42c5993e56&pt=0&slot=7",
+"cat": "식품",
+"rocket": true,
+"판정": "최저가 갱신 (이전 최저 4,780원 → 3,990원)",
+"이전최저": 4780,
+"지난번": 4780,
+"확인": "2026-12-10"
+},
+{
+"url": "https://www.coupang.com/vp/products/130170909",
+"title": "더건강한 샌드위치햄",
+"mall": "쿠팡",
+"price": 1340,
+"img": "https://image7.coupangcdn.com/image/retail/images/501682327389009-8b4b67c3-3988-4ab3-b888-9c5d06db06ab.jpg",
+"aff": "https://link.coupang.com/re/AFFSDP?lptag=AF9566896&subid=hotdeal24&pageKey=130170909&itemId=383084866&vendorItemId=3930027013&traceid=V0-113-fa823dbabce465c6&pt=0&slot=38",
+"cat": "식품",
+"rocket": true,
+"판정": "최저가 갱신 (이전 최저 2,470원 → 1,340원)",
+"이전최저": 2470,
+"지난번": 2470,
+"확인": "2026-12-10"
+}
+]
