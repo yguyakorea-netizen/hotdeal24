@@ -1067,5 +1067,27 @@
 "where": "배달의민족 앱 픽업탭",
 "link": "https://www.ceoscoredaily.com/page/view/2026120109294025742",
 "go": "https://www.baemin.com/"
+},
+{
+"brand": "세븐일레븐",
+"cat": "편의점",
+"title": "치킨데이 옛날통닭 8,720원",
+"desc": "12/18 하루, 옛날통닭한마리 2,000원 할인 + 네이버페이 포인트·머니 결제 시 20% 추가. 치즈스틱·숯불통다리 30% 할인",
+"start": "2026-12-18",
+"until": "2026-12-18",
+"where": "세븐일레븐 매장",
+"link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=259796",
+"go": "https://www.7-eleven.co.kr/"
+},
+{
+"brand": "세븐일레븐",
+"cat": "편의점",
+"title": "크리스마스 피자·통닭 2,000원 할인",
+"desc": "옛날통닭한마리·즉석피자 전 제품(ALL페퍼로니·불고기트러플 등) 각 2,000원 할인",
+"start": "2026-12-24",
+"until": "2026-12-31",
+"where": "세븐일레븐 매장",
+"link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=259796",
+"go": "https://www.7-eleven.co.kr/"
 }
 ]
