@@ -989,5 +989,38 @@
 "where": "스타벅스 매장 (KT 멤버십 앱 쿠폰)",
 "link": "https://www.dailian.co.kr/news/view/1721113",
 "go": "https://www.starbucks.co.kr/"
+},
+{
+"brand": "더샘",
+"cat": "기타",
+"title": "네이버 브랜드데이 최대 50% 할인",
+"desc": "오늘 하루만, PDRN 젤·레티날 캡슐 최대 50%, 신제품 크림 선착순 500명 5,000원, 2만원 이상 구매 시 사은품",
+"start": "2026-12-09",
+"until": "2026-12-09",
+"where": "네이버 더샘 브랜드스토어",
+"link": "https://www.baccro.com/news/articleView.html?idxno=68078",
+"go": "https://brand.naver.com/thesaem"
+},
+{
+"brand": "세븐일레븐",
+"cat": "편의점",
+"title": "군고구마·붕어빵 등 겨울간식 20% 할인",
+"desc": "군고구마·군밤·붕어빵·어묵 등 겨울간식 10여종, NH농협카드 결제 시 20% 할인",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "세븐일레븐 매장",
+"link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=259796",
+"go": "https://www.7-eleven.co.kr/"
+},
+{
+"brand": "세븐일레븐",
+"cat": "카페",
+"title": "세븐카페 핫커피 반값",
+"desc": "세븐카페 핫 레귤러, 롯데멤버스 카드 결제 시 50% 할인",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "세븐일레븐 매장",
+"link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=259796",
+"go": "https://www.7-eleven.co.kr/"
 }
 ]
