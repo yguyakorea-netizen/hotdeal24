@@ -1,5 +1,49 @@
 [
 {
+"brand": "롯데마트",
+"cat": "마트",
+"title": "국산 딸기 팩당 3,000원 할인",
+"desc": "국산 팩 딸기 전 품목 2개 이상 구매 시 팩당 3,000원 할인",
+"start": "2026-12-10",
+"until": "2026-12-16",
+"where": "롯데마트 매장",
+"link": "https://newspim.com/news/view/20261209000071",
+"go": "https://www.lottemart.com/"
+},
+{
+"brand": "롯데마트",
+"cat": "마트",
+"title": "냉동 BBQ치킨·피자치즈·우동 1+1",
+"desc": "냉동 BBQ치킨 5종·피자 치즈·우동 1+1, 요리하다 간편식 23종 2개 이상 30% 할인",
+"start": "2026-12-10",
+"until": "2026-12-16",
+"where": "롯데마트 매장",
+"link": "https://newspim.com/news/view/20261209000071",
+"go": "https://www.lottemart.com/"
+},
+{
+"brand": "롯데마트",
+"cat": "마트",
+"title": "칠레 체리 450g 9,990원",
+"desc": "칠레산 체리 450g 4일 한정 특가",
+"start": "2026-12-10",
+"until": "2026-12-13",
+"where": "롯데마트 매장",
+"link": "https://newspim.com/news/view/20261209000071",
+"go": "https://www.lottemart.com/"
+},
+{
+"brand": "현대홈쇼핑 코아시스",
+"cat": "기타",
+"title": "뷰티 최대 80% 할인",
+"desc": "오프라인 뷰티 편집숍 1주년 감사전, 최초 판매가 대비 최대 80%",
+"start": "2026-12-10",
+"until": "2026-12-31",
+"where": "코아시스 전국 5개 매장",
+"link": "https://www.cnbnews.com/news/articleView.html?idxno=1027374",
+"go": "https://www.hmall.com/"
+},
+{
 "brand": "bhc",
 "cat": "치킨",
 "title": "매일 하루 1장 치킨 할인쿠폰",
