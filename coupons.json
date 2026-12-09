@@ -1,5 +1,38 @@
 [
 {
+"brand": "bhc",
+"cat": "치킨",
+"title": "매일 하루 1장 치킨 할인쿠폰",
+"desc": "bhc 앱 '메리 치킨 박스' 매일 열면 당일 쿠폰 지급, 7·15·25일 출석 시 5천~1만원 추가 쿠폰(최소주문 2~4만원)",
+"start": "2026-12-01",
+"until": "2026-12-25",
+"where": "bhc 앱",
+"link": "https://www.e-science.co.kr/news/articleView.html?idxno=141833",
+"go": "https://www.bhc.co.kr/"
+},
+{
+"brand": "디지털 온누리상품권",
+"cat": "페이",
+"title": "온누리상품권 10% 할인 충전",
+"desc": "할인율 7%→10% 상향, 1인 특별할인 한도 100만원, 예산 소진 시 조기 종료",
+"start": "2026-12-10",
+"until": "2026-12-31",
+"where": "디지털온누리 앱 · 전통시장 가맹점",
+"link": "https://www.asiatoday.co.kr/kn/view.php?key=20261209010003375",
+"go": "https://www.mss.go.kr/"
+},
+{
+"brand": "롯데마트",
+"cat": "마트",
+"title": "연어회·소고기 최대 40% 할인",
+"desc": "'맛있는 우리 집' 홈파티 행사, K-연어회·방어회·블랙앵거스·두마리 치킨 등 특가, 파티 플래터는 제타 앱 예약",
+"start": "2026-12-10",
+"until": "2026-12-16",
+"where": "롯데마트 매장 · 롯데마트 제타 앱",
+"link": "https://www.smartbizn.com/news/articleView.html?idxno=161918",
+"go": "https://www.lottemart.com/"
+},
+{
 "brand": "배민 · KFC",
 "cat": "배달",
 "title": "징거버거 1+1",
