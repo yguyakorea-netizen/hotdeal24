@@ -13,5 +13,10 @@
 {"name": "W컨셉", "desc": "디자이너 브랜드 패션 · 시즌 세일", "link": "https://saleinfo.co.kr/II4EAM", "bg": "#111111", "icon": "https://play-lh.googleusercontent.com/Y-sE1ykun2wiNIRfjoFsilQTI2wUOxMTIo_fHCoT66amJ0lCFZVhFObTUsMZWhKoC29gOpXXes9yyisAvgPx3Q=s256"},
 {"name": "하이마트", "desc": "가전 · 디지털 전문몰 · 행사 특가", "link": "https://saleinfo.co.kr/dtoJnf", "bg": "#e60012"},
 {"name": "롯데홈쇼핑", "desc": "홈쇼핑 방송 상품 · 패션 · 뷰티 · 식품", "link": "https://saleinfo.co.kr/wNn77K", "bg": "#e60012"},
-{"name": "크몽", "desc": "디자인 · 마케팅 · IT 외주 · 전문가 재능마켓", "link": "https://saleinfo.co.kr/bmvZa3", "bg": "#222222", "icon": "https://s3.ap-northeast-2.amazonaws.com/oddm.img/2025/8d4bcfbf291747201635.png"}
+{"name": "크몽", "desc": "디자인 · 마케팅 · IT 외주 · 전문가 재능마켓", "link": "https://saleinfo.co.kr/bmvZa3", "bg": "#222222", "icon": "https://s3.ap-northeast-2.amazonaws.com/oddm.img/2025/8d4bcfbf291747201635.png"},
+{"name": "Hmall", "desc": "현대백화점 상품 · 홈쇼핑 특가 · 할인쿠폰", "link": "https://saleinfo.co.kr/7MQjZO", "bg": "#1f2a44"},
+{"name": "보리보리", "desc": "유아동·생활용품 특가 · 기저귀·물티슈 대용량", "link": "https://saleinfo.co.kr/160dZD", "bg": "#ff6b6b"},
+{"name": "마이리얼트립", "desc": "입장권·투어·숙소 특가 · 국내외 여행", "link": "https://saleinfo.co.kr/lTzUSb", "bg": "#2b96ed"},
+{"name": "교보문고", "desc": "도서 · 문구 · 음반 · 기프트", "link": "https://saleinfo.co.kr/JvZKTF", "bg": "#4a7c2f"},
+{"name": "클리오", "desc": "클리오 공식몰 · 쿠션·립 기획세트 특가", "link": "https://saleinfo.co.kr/IcHMEL", "bg": "#111111"}
 ]
