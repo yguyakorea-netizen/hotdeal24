@@ -237,17 +237,6 @@
 "go": "https://www.kurly.com/"
 },
 {
-"brand": "11번가",
-"cat": "기타",
-"title": "E쿠폰 최대 45% 할인",
-"desc": "메가커피·파스쿠찌·배스킨라빈스·뚜레쥬르·피자헛 모바일 쿠폰 특가",
-"start": "2026-12-05",
-"until": "2026-12-09",
-"where": "11번가 앱·웹",
-"link": "https://www.segye.com/newsView/20261205502348",
-"go": "https://www.11st.co.kr/"
-},
-{
 "brand": "쿠팡",
 "cat": "마트",
 "title": "크리스마스 푸드마켓 특가",
@@ -268,17 +257,6 @@
 "where": "롯데마트 매장",
 "link": "https://www.wikitree.co.kr/articles/1179993",
 "go": "https://www.lottemart.com/"
-},
-{
-"brand": "홈플러스 익스프레스",
-"cat": "마트",
-"title": "딸기 500g 9,900원",
-"desc": "행사카드 결제 시 / 멤버십은 한우 등심·생연어 반값",
-"start": "2026-12-05",
-"until": "2026-12-09",
-"where": "홈플러스 익스프레스 매장",
-"link": "https://www.segye.com/newsView/20261205502326",
-"go": "https://front.homeplus.co.kr/"
 },
 {
 "brand": "롯데마트 토이저러스",
@@ -312,17 +290,6 @@
 "where": "아모레몰",
 "link": "https://www.segye.com/newsView/20261205502348",
 "go": "https://www.amoremall.com/"
-},
-{
-"brand": "롯데온",
-"cat": "기타",
-"title": "뷰티어워즈 13~15% 쿠폰",
-"desc": "인기 뷰티 상품 쿠폰 + 신상품 선착순 체험 특가",
-"start": "2026-12-05",
-"until": "2026-12-09",
-"where": "롯데온 앱·웹",
-"link": "https://www.segye.com/newsView/20261205502348",
-"go": "https://www.lotteon.com/"
 },
 {
 "brand": "세븐일레븐",
@@ -378,17 +345,6 @@
 "where": "해피오더 앱",
 "link": "https://www.fnnews.com/news/202612071829584511",
 "go": "https://www.caffe-pascucci.co.kr/"
-},
-{
-"brand": "홈플러스 익스프레스",
-"cat": "마트",
-"title": "한우 등심 300g 19,900원",
-"desc": "'베리베리 맛잇쇼' 회원 전용 반값, 노르웨이 생연어 400g 16,900원도",
-"start": "2026-12-05",
-"until": "2026-12-09",
-"where": "홈플러스 익스프레스 매장",
-"link": "https://www.segye.com/newsView/20261205502326",
-"go": "https://www.homeplus.co.kr/"
 },
 {
 "brand": "BC카드 · GS25·CU·세븐일레븐·이마트24",
@@ -457,18 +413,6 @@
 "go": "https://www.puradakchicken.com/"
 },
 {
-"brand": "이마트",
-"cat": "마트",
-"title": "생삼치 전 품목 40% 할인",
-"desc": "신세계포인트 적립 시, 경남 사천시 협업 행사",
-"start": "2026-12-03",
-"until": "2026-12-09",
-"where": "이마트 매장",
-"link": "https://www.shinsegaegroupnewsroom.com/emart-hosts-final-goraeit-festa-of-2026/",
-"go": "https://emart.ssg.com/",
-"img": "https://images.shinsegaegroupnewsroom.com/wp-content/uploads/2026/12/NR_Press_List-9.png"
-},
-{
 "brand": "이마트24",
 "cat": "편의점",
 "title": "연말 주류 할인전 꼬모 와인 최대 31%",
@@ -515,17 +459,6 @@
 "go": "https://www.twosome.co.kr/"
 },
 {
-"brand": "이마트",
-"cat": "마트",
-"title": "호주청정우 특수부위 40% 할인",
-"desc": "신세계포인트 적립 시, 금주의 먹거리 행사(감귤 6,000원 할인 등 함께)",
-"start": "2026-12-03",
-"until": "2026-12-09",
-"where": "이마트 매장",
-"link": "https://www.wikitree.co.kr/articles/1181066",
-"go": "https://emart.ssg.com/"
-},
-{
 "brand": "CU",
 "cat": "편의점",
 "title": "아이스크림 200여종 1+1·2+1",
@@ -557,39 +490,6 @@
 "where": "이마트24 매장",
 "link": "https://newspim.com/news/view/20261208000061",
 "go": "https://www.emart24.co.kr/"
-},
-{
-"brand": "이마트",
-"cat": "마트",
-"title": "감귤 6,000원 할인",
-"desc": "신세계포인트 적립 시 9,980원, 금주의 먹거리 행사",
-"start": "2026-12-03",
-"until": "2026-12-09",
-"where": "이마트 매장",
-"link": "https://www.wikitree.co.kr/articles/1181066",
-"go": "https://emart.ssg.com/"
-},
-{
-"brand": "이마트",
-"cat": "마트",
-"title": "애호박 1,280원",
-"desc": "금주의 먹거리 행사가, 3일간 한정",
-"start": "2026-12-07",
-"until": "2026-12-09",
-"where": "이마트 매장",
-"link": "https://www.wikitree.co.kr/articles/1181066",
-"go": "https://emart.ssg.com/"
-},
-{
-"brand": "이마트",
-"cat": "마트",
-"title": "노르웨이 고등어 40% 할인",
-"desc": "2팩 이상 구매·신세계포인트 적립 시",
-"start": "2026-12-03",
-"until": "2026-12-09",
-"where": "이마트 매장",
-"link": "https://www.wikitree.co.kr/articles/1181066",
-"go": "https://emart.ssg.com/"
 },
 {
 "brand": "투썸플레이스 · SKT",
@@ -779,17 +679,6 @@
 "go": "https://www.coupang.com/"
 },
 {
-"brand": "홈플러스 익스프레스",
-"cat": "마트",
-"title": "노르웨이 생연어 반값 16,900원",
-"desc": "멤버십 회원 400g 기준, 피자·치킨·슬라이스치즈 1+1도 함께 진행 (오늘까지)",
-"start": "2026-12-04",
-"until": "2026-12-09",
-"where": "홈플러스 익스프레스 매장",
-"link": "https://www.segye.com/newsView/20261205502326",
-"go": "https://www.homeplus.co.kr/"
-},
-{
 "brand": "카페스토리웨이",
 "cat": "카페",
 "title": "기차역 아메리카노 2,000원",
@@ -865,17 +754,6 @@
 "where": "요기요 앱",
 "link": "https://byline.network/2026/12/01_yogiyo/",
 "go": "https://www.yogiyo.co.kr/"
-},
-{
-"brand": "이마트",
-"cat": "마트",
-"title": "꽁치 과메기 5,000원 할인",
-"desc": "신세계포인트 적립 시 · 과메기 및 세트 16,980원부터 · 오늘까지",
-"start": "2026-12-03",
-"until": "2026-12-09",
-"where": "이마트 매장",
-"link": "https://www.wikitree.co.kr/articles/1181066",
-"go": "https://emart.ssg.com/"
 },
 {
 "brand": "영덕 강구항",
@@ -1035,17 +913,6 @@
 "go": "https://www.starbucks.co.kr/"
 },
 {
-"brand": "더샘",
-"cat": "기타",
-"title": "네이버 브랜드데이 최대 50% 할인",
-"desc": "오늘 하루만, PDRN 젤·레티날 캡슐 최대 50%, 신제품 크림 선착순 500명 5,000원, 2만원 이상 구매 시 사은품",
-"start": "2026-12-09",
-"until": "2026-12-09",
-"where": "네이버 더샘 브랜드스토어",
-"link": "https://www.baccro.com/news/articleView.html?idxno=68078",
-"go": "https://brand.naver.com/thesaem"
-},
-{
 "brand": "세븐일레븐",
 "cat": "편의점",
 "title": "군고구마·붕어빵 등 겨울간식 20% 할인",
@@ -1123,5 +990,27 @@
 "where": "에잇세컨즈 전국 매장, SSF샵",
 "link": "https://www.fnnews.com/news/202612090910124646",
 "go": "https://www.ssfshop.com/8seconds"
+},
+{
+"brand": "쿠팡",
+"cat": "기타",
+"title": "메가뷰티쇼 뷰티 1+1·최대 3만원 할인",
+"desc": "71개 뷰티 브랜드, 주중 금액대별 최대 3만원·주말 최대 50% 할인, 40개 브랜드 3만원 이상 구매 시 3천원 쿠폰",
+"start": "2026-12-01",
+"until": "2026-12-20",
+"where": "쿠팡 앱·웹",
+"link": "https://www.techsuda.com/coupang-mega-beauty-show-2026/",
+"go": "https://www.coupang.com/"
+},
+{
+"brand": "나폴레옹베이커리",
+"cat": "베이커리",
+"title": "크리스마스 케이크 사전예약 10% 할인",
+"desc": "네이버 사전예약 고객 10% 할인, 픽업 12/18~12/27",
+"start": "2026-12-08",
+"until": "2026-12-15",
+"where": "네이버 예약 · 나폴레옹베이커리 매장 픽업",
+"link": "https://www.ibabynews.com/news/articleView.html?idxno=157677",
+"go": "https://www.napoleonbakery.co.kr/"
 }
 ]
