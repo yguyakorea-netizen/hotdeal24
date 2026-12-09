@@ -27,7 +27,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
-<link rel="stylesheet" href="style.css?v=20261209pr">
+<link rel="stylesheet" href="style.css?v=20261209t">
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -80,6 +80,7 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const won=n=>Number(n).toLocaleString('ko-KR')+'원';
 const ago=t=>{const m=Math.floor((Date.now()-new Date(t))/6e4);return m<1?'방금':m<60?m+'분 전':m<1440?Math.floor(m/60)+'시간 전':Math.floor(m/1440)+'일 전'};
+const agoTag=t=>{const m=Math.floor((Date.now()-new Date(t))/6e4);if(!(m>=0))return '';if(m<180)return `<span class="fresh">NEW · ${m<1?'방금':m<60?m+'분 전':Math.floor(m/60)+'시간 전'} 가격 확인</span>`;if(m<4320)return `<span>${ago(t)} 가격 확인</span>`;const d=new Date(t);return `<span>${d.getMonth()+1}/${d.getDate()} 가격 확인</span>`};
 const pct=d=>d.orig&&d.orig>d.price?Math.round((1-d.price/d.orig)*100):0;
 const safe=u=>/^https?:\/\//i.test(u)?u:'#';
 const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
@@ -161,7 +162,7 @@ function render(){
   <article class="card${d.ended?' end':''}">
     <div class="thumb">${esc(String(d.cat).slice(0,2))}${/^https:\/\//i.test(d.img||'')?`<img src="${esc(d.img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:''}${p?`<span class="off">${p}%</span>`:''}</div>
     <div>
-      <div class="meta"><span class="mall">${esc(d.mall)}</span>${/토스/.test(d.mall)?'<span class="tossb">최저가 보상</span>':''}<span>${esc(d.cat)}</span><span>${ago(d.created_at)}</span>${d.ended?'':ddayTag(d.until)}</div>
+      <div class="meta"><span class="mall">${esc(d.mall)}</span>${/토스/.test(d.mall)?'<span class="tossb">최저가 보상</span>':''}<span>${esc(d.cat)}</span>${agoTag(d.created_at)}${d.ended?'':ddayTag(d.until)}</div>
       <div class="title">${esc(d.title)}</div>
       ${isCP(d.link)?'<div class="cpn">'+CPNOTE+'</div>':''}${isTS(d.link)?'<div class="cpn">'+TSNOTE+'</div>':''}
       <div class="price"><strong>${d.price>0?won(d.price):'가격은 링크에서 확인'}</strong>${p?`<s>${won(d.orig)}</s>`:''}${(()=>{const r=drop(d);return r?`<span class="drop" title="핫딜24가 기록한 이전 최저가 ${won(r.low)}">${r.t}</span>`:''})()}</div>
