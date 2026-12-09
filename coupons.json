@@ -1089,5 +1089,16 @@
 "where": "세븐일레븐 매장",
 "link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=259796",
 "go": "https://www.7-eleven.co.kr/"
+},
+{
+"brand": "네이버 예약",
+"cat": "기타",
+"title": "맛집·뷰티 예약 최대 반값 쿠폰",
+"desc": "월·목 오전 10시 선착순 50% 쿠폰(최대 2만원), 네이버 예약 또는 네이버페이 현장결제 시 사용",
+"start": "2026-12-01",
+"until": "2026-12-23",
+"where": "네이버 예약",
+"link": "https://www.sentv.co.kr/article/view/sentv202611270112",
+"go": "https://booking.naver.com/"
 }
 ]
