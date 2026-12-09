@@ -923,5 +923,49 @@
 "where": "주요 여행 플랫폼",
 "link": "https://biz.heraldcorp.com/article/10962474",
 "go": "https://www.kumhoresort.co.kr/"
+},
+{
+"brand": "공차 · 신한카드",
+"cat": "카페",
+"title": "음료 17종 30% 할인",
+"desc": "신한카드 탑스클럽 회원, 즉시할인 쿠폰 행사기간 1인 2회",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "공차 매장",
+"link": "https://www.newsprime.co.kr/news/article/?no=757118",
+"go": "https://www.gong-cha.co.kr/"
+},
+{
+"brand": "공차 · 현대카드",
+"cat": "카페",
+"title": "전 메뉴 20% M포인트 적립",
+"desc": "현대카드 결제 시 결제액 20% M포인트 적립, 횟수 제한 없음",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "공차 매장",
+"link": "https://www.newsprime.co.kr/news/article/?no=757118",
+"go": "https://www.gong-cha.co.kr/"
+},
+{
+"brand": "공차 · 삼성카드",
+"cat": "카페",
+"title": "7천원 이상 10% 할인",
+"desc": "모니모 앱에서 LINK 후 매장 결제, 1인 1회·최대 1,500원",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "공차 매장",
+"link": "https://www.newsprime.co.kr/news/article/?no=757118",
+"go": "https://www.gong-cha.co.kr/"
+},
+{
+"brand": "쿠팡이츠 · 공차",
+"cat": "배달",
+"title": "최대 6,000원 할인",
+"desc": "18,000원 이상 주문 시 3,000~6,000원 할인",
+"start": "2026-12-07",
+"until": "2026-12-13",
+"where": "쿠팡이츠 앱",
+"link": "https://www.newsprime.co.kr/news/article/?no=757118",
+"go": "https://www.coupangeats.com/"
 }
 ]
