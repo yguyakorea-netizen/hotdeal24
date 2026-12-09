@@ -218,3 +218,24 @@ button{cursor:pointer}
 @media(min-width:1200px){.sp span:nth-child(3){display:block}}
 .drop{font-size:12px;font-weight:800;color:#0a5bd8;background:#e8f1ff;border-radius:6px;padding:1px 7px;white-space:nowrap;align-self:center}
 @media(prefers-color-scheme:dark){.drop{background:#132845;color:#7db4ff}}
+
+/* 가격 그래프 */
+:root{--up:light-dark(#16a34a,#4ade80)}
+@supports not (color:light-dark(#000,#fff)){:root{--up:#16a34a}}
+.pg{border:0;border-radius:20px;padding:20px;width:min(440px,calc(100vw - 32px));background:var(--card);color:var(--ink)}
+.pg::backdrop{background:rgba(0,0,0,.45)}
+.pgh{display:flex;justify-content:space-between;align-items:center;font-size:20px}
+.pgh .btn{padding:0 12px}
+.pgt{font-weight:700;margin-top:10px;line-height:1.4}
+.pgm{color:var(--mute);font-size:13px;margin-top:4px}
+.pgsvg{width:100%;height:auto;margin-top:14px;display:block}
+.pgx{display:flex;justify-content:space-between;color:var(--mute);font-size:13px;margin-top:4px}
+.pgs{border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin-top:14px;display:grid;gap:8px}
+.pgs div{display:flex;justify-content:space-between;font-size:15px}
+.pgs b{font-size:18px;font-weight:900}
+.pgup{color:var(--up)}.pglo{color:var(--red)}
+.pgf{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:14px}
+.pgf small{display:block;color:var(--mute);font-size:13px}
+.pgf b{font-size:20px;font-weight:900}
+.pgf .btn.go{min-height:48px;padding:0 22px;font-size:16px}
+.pgn{color:var(--mute);font-size:12px;margin:12px 0 0}
