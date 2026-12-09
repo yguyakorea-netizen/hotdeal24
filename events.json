@@ -274,5 +274,16 @@
 "where": "iM뱅크 앱",
 "link": "https://www.newspim.com/news/view/20261208000440",
 "go": "https://www.imbank.co.kr/"
+},
+{
+"brand": "bhc",
+"cat": "출석",
+"title": "7일 출석하면 5천원 쿠폰 + 선물 36명 추첨",
+"desc": "bhc앱 쿠폰박스 출석: 7일(2만원↑) 5천원·15일 7천원·25일 1만원 할인쿠폰, 7일 출석+쿠폰 1회 사용 시 호텔식사권 등 응모",
+"start": "2026-12-01",
+"until": "2026-12-25",
+"where": "bhc 앱",
+"link": "https://www.insight.co.kr/news/585381",
+"go": "https://www.bhc.co.kr/"
 }
 ]
