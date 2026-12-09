@@ -1,5 +1,16 @@
 [
 {
+"brand": "네네치킨",
+"cat": "치킨",
+"title": "월·수 치킨 주문 시 후라이드 반마리 추가",
+"desc": "12월 매주 월·수요일 네네치킨 앱에서 당일 쿠폰 받아 치킨 메뉴 주문 시 후라이드 반마리 증정, 하루 1회",
+"start": "2026-12-14",
+"until": "2026-12-30",
+"where": "네네치킨 앱",
+"link": "https://www.gpkorea.com/news/articleView.html?idxno=149402",
+"go": "https://nenechicken.com/"
+},
+{
 "brand": "롯데마트",
 "cat": "마트",
 "title": "국산 딸기 팩당 3,000원 할인",
