@@ -967,5 +967,27 @@
 "where": "쿠팡이츠 앱",
 "link": "https://www.newsprime.co.kr/news/article/?no=757118",
 "go": "https://www.coupangeats.com/"
+},
+{
+"brand": "KT멤버십 · 파리바게뜨·뚜레쥬르",
+"cat": "베이커리",
+"title": "빵 1만원 사면 4,000원 할인",
+"desc": "KT 멤버십 '달달혜택', 두 브랜드 중 1곳 선택, 1만원 이상 구매 시 4,000원 할인(주말 포함)",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "파리바게뜨·뚜레쥬르 매장 (KT 멤버십 앱)",
+"link": "https://www.dailian.co.kr/news/view/1721113",
+"go": "https://membership.kt.com/"
+},
+{
+"brand": "KT멤버십 · 스타벅스",
+"cat": "카페",
+"title": "아메리카노 1+1",
+"desc": "KT 멤버십 앱 '달달혜택' 스타벅스 아메리카노 1+1 쿠폰, 선착순 10만 장",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "스타벅스 매장 (KT 멤버십 앱 쿠폰)",
+"link": "https://www.dailian.co.kr/news/view/1721113",
+"go": "https://www.starbucks.co.kr/"
 }
 ]
