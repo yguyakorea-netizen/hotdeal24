@@ -1066,5 +1066,27 @@
 "where": "세븐일레븐 매장",
 "link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=259796",
 "go": "https://www.7-eleven.co.kr/"
+},
+{
+"brand": "굽네몰",
+"cat": "치킨",
+"title": "닭가슴살·간편식 최대 69% 할인",
+"desc": "연말 결산 특가 10종, 치킨큐브 990원 선착순, 구매 금액별 사은품",
+"start": "2026-12-05",
+"until": "2026-12-15",
+"where": "굽네몰 자사몰",
+"link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091388",
+"go": "https://www.goobnemall.com/"
+},
+{
+"brand": "지그재그",
+"cat": "기타",
+"title": "직잭 어워즈 최대 30% 쿠폰",
+"desc": "카테고리별 최대 30% 쿠폰, 첫 구매 고객은 최대 50% 쿠폰",
+"start": "2026-12-07",
+"until": "2026-12-13",
+"where": "지그재그 앱",
+"link": "https://www.seoulfn.com/news/articleView.html?idxno=645116",
+"go": "https://zigzag.kr/"
 }
 ]
