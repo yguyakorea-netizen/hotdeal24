@@ -1023,5 +1023,49 @@
 "where": "네이버 예약 · 나폴레옹베이커리 매장 픽업",
 "link": "https://www.ibabynews.com/news/articleView.html?idxno=157677",
 "go": "https://www.napoleonbakery.co.kr/"
+},
+{
+"brand": "롯데마트",
+"cat": "마트",
+"title": "뚱띠 방어회 30% 할인 + 김밥 증정",
+"desc": "행사카드 결제 시 30% 할인, 구매 고객에 소금김밥 증정 (점포별 상이)",
+"start": "2026-12-10",
+"until": "2026-12-16",
+"where": "롯데마트 매장",
+"link": "https://daily.hankooki.com/news/articleView.html?idxno=1433638",
+"go": "https://www.lottemart.com/"
+},
+{
+"brand": "신세계몰",
+"cat": "기타",
+"title": "앱 전용 10% 쿠폰 (최대 5만원)",
+"desc": "'웰컴 릴레이' 앱 로그인 고객 7만원 이상 구매 시 10% 할인, 매일 10시 타임딜 최대 50%",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "신세계몰 앱",
+"link": "https://daily.hankooki.com/news/articleView.html?idxno=1431219",
+"go": "https://shinsegaemall.ssg.com/"
+},
+{
+"brand": "GS25",
+"cat": "편의점",
+"title": "배달 주문 10%·신선식품 20% 할인",
+"desc": "퀵커머스(배달) 주문 시 약 1,000종 10%·신선식품 20% 할인, 치킨25·고피자 목~일 최대 3,000원 할인",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "GS25 배달 주문(우리동네GS 등)",
+"link": "https://daily.hankooki.com/news/articleView.html?idxno=1431219",
+"go": "https://gs25.gsretail.com/"
+},
+{
+"brand": "배민 · 파리바게뜨·뚜레쥬르·배스킨라빈스·파스쿠찌",
+"cat": "베이커리",
+"title": "크리스마스 케이크 예약 최대 13,000원 할인",
+"desc": "배민 픽업탭 케이크 79종 사전예약 시 선착순 할인쿠폰, 21~25일 매장 픽업",
+"start": "2026-12-01",
+"until": "2026-12-18",
+"where": "배달의민족 앱 픽업탭",
+"link": "https://www.ceoscoredaily.com/page/view/2026120109294025742",
+"go": "https://www.baemin.com/"
 }
 ]
