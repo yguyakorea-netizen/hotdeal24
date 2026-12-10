@@ -1,5 +1,65 @@
 [
 {
+"brand": "크리스피크림",
+"cat": "베이커리",
+"title": "홀리데이 도넛 케이크 예약 최대 20% 할인",
+"desc": "롯데잇츠 사전예약 시 19,000원→17,000원, 캔들·한정 박스 증정(소진 시 종료), 12/21~27 매장 픽업",
+"start": "2026-11-25",
+"until": "2026-12-13",
+"where": "롯데잇츠 앱·크리스피크림 매장",
+"link": "https://www.lotteeatz.com/event/main/selectEvent/18484",
+"go": "https://www.lotteeatz.com/",
+"img": "https://img.lotteeatz.com/upload/event/CONTENT_IMG/2026/11/23/20261123140406545_2.jpg"
+},
+{
+"brand": "크리스피크림",
+"cat": "베이커리",
+"title": "하프더즌 사면 파우치 키링 6,500원",
+"desc": "하프더즌 또는 도넛 케이크 구매 시 홀리데이 프렌즈 키링 8,500원→6,500원",
+"start": "2026-12-09",
+"until": "2026-12-31",
+"where": "크리스피크림 매장",
+"link": "https://www.lotteeatz.com/event/main/selectEvent/18585",
+"go": "https://www.lotteeatz.com/",
+"img": "https://img.lotteeatz.com/upload/event/CONTENT_IMG/2026/12/08/20261208111441309_1.jpg"
+},
+{
+"brand": "엔제리너스",
+"cat": "카페",
+"title": "뱅쇼+아메리카노 10,500원",
+"desc": "오!잇츠데이 쿠폰: 윈터애플시나몬뱅쇼 R+아메리카노 R 11,800원→10,500원, 12/31까지 사용",
+"start": "2026-12-05",
+"until": "2026-12-31",
+"where": "롯데잇츠 앱·엔제리너스 매장",
+"link": "https://www.lotteeatz.com/event/main/selectEvent/18571",
+"go": "https://www.lotteeatz.com/",
+"img": "https://img.lotteeatz.com/upload/event/CONTENT_IMG/2026/12/02/20261202144433790_9.jpg"
+},
+{
+"brand": "엔제리너스",
+"cat": "카페",
+"title": "크럼블토피넛라떼+아메리카노 10,500원",
+"desc": "오!잇츠데이 쿠폰 12/15~24 다운로드, 11,600원→10,500원, 12/31까지 사용(일부 특수매장 제외)",
+"start": "2026-12-15",
+"until": "2026-12-24",
+"where": "롯데잇츠 앱·엔제리너스 매장",
+"link": "https://www.lotteeatz.com/event/main/selectEvent/18571",
+"go": "https://www.lotteeatz.com/",
+"img": "https://img.lotteeatz.com/upload/event/CONTENT_IMG/2026/12/02/20261202144433790_9.jpg"
+},
+{
+"brand": "크리스피크림",
+"cat": "베이커리",
+"title": "어쏘티드 하프더즌 9,500원",
+"desc": "오!잇츠데이 하루 한정 쿠폰 구매, 12,600원→9,500원, 1/13까지 사용",
+"start": "2026-12-15",
+"until": "2026-12-15",
+"where": "롯데잇츠 앱·크리스피크림 매장",
+"link": "https://www.lotteeatz.com/event/main/selectEvent/18571",
+"go": "https://www.lotteeatz.com/",
+"img": "https://img.lotteeatz.com/upload/event/CONTENT_IMG/2026/12/02/20261202144433790_9.jpg"
+},
+{
 "brand": "카카오톡 선물하기",
 "cat": "기타",
 "title": "나에게 선물 2,000원 쿠폰",
