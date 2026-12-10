@@ -1199,5 +1199,38 @@
 "where": "롯데백화점 대전점 매장",
 "link": "https://www.news1.kr/local/daejeon-chungnam/6382873",
 "go": "https://www.lotteshopping.com/"
+},
+{
+"brand": "배민 · 한솥도시락",
+"cat": "배달",
+"title": "한솥 도시락 3,000원 할인",
+"desc": "배달의민족에서 한솥도시락 전 가맹점 주문 시 결제 단계에서 3,000원 쿠폰 적용",
+"start": "2026-12-10",
+"until": "2027-01-03",
+"where": "배달의민족 앱",
+"link": "https://www.ibabynews.com/news/articleView.html?idxno=158048",
+"go": "https://www.baemin.com/"
+},
+{
+"brand": "네이버 · 필립스",
+"cat": "기타",
+"title": "필립스 최대 63% 할인",
+"desc": "네이버 홀리데이+세일, 네이버플러스 멤버십은 최대 7만원 쿠폰(선착순)·슈퍼적립 10%",
+"start": "2026-12-10",
+"until": "2026-12-24",
+"where": "네이버플러스 스토어",
+"link": "https://www.ibabynews.com/news/articleView.html?idxno=158048",
+"go": "https://shopping.naver.com/"
+},
+{
+"brand": "네이버 · 소노시즌",
+"cat": "기타",
+"title": "침구 최대 66% 할인",
+"desc": "네이버 홀리데이+세일, 12/11부터 35% 할인 상품 등 품목별 30~66%",
+"start": "2026-12-10",
+"until": "2026-12-24",
+"where": "네이버플러스 스토어",
+"link": "https://www.ibabynews.com/news/articleView.html?idxno=158048",
+"go": "https://shopping.naver.com/"
 }
 ]
