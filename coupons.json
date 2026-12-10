@@ -1155,5 +1155,27 @@
 "where": "쿠팡이츠 앱 장보기·쇼핑",
 "link": "https://byline.network/2026/12/02_4918273/",
 "go": "https://www.coupangeats.com/"
+},
+{
+"brand": "롯데마트",
+"cat": "마트",
+"title": "세계맥주 10캔 19,800원",
+"desc": "골라담기 10캔 기준, 윈터 페스타 행사",
+"start": "2026-12-10",
+"until": "2026-12-16",
+"where": "롯데마트 매장",
+"link": "https://www.wikitree.co.kr/articles/1181583",
+"go": "https://www.lottemart.com/"
+},
+{
+"brand": "롯데마트",
+"cat": "마트",
+"title": "요리하다 간편식 2개 이상 30% 할인",
+"desc": "스타셰프에디션 23종 대상, 2개 이상 구매 시",
+"start": "2026-12-10",
+"until": "2026-12-16",
+"where": "롯데마트 매장",
+"link": "https://www.wikitree.co.kr/articles/1181583",
+"go": "https://www.lottemart.com/"
 }
 ]
