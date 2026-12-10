@@ -1,0 +1,30 @@
+name: 검색용 페이지 만들기
+on:
+  push:
+    branches: [main]
+    paths: ['deals.json', 'scripts/build_pages.py']
+  schedule:
+    - cron: '50 */6 * * *'   # 6시간마다 가격 기록 표 갱신
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: build-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: 페이지 만들기
+        run: python3 scripts/build_pages.py
+      - name: 저장
+        run: |
+          git config user.name yguyakorea-netizen
+          git config user.email yguyakorea-netizen@users.noreply.github.com
+          git add -A d c sitemap.xml
+          git diff --cached --quiet && exit 0
+          git commit -m "검색용 페이지 갱신"
+          for i in 1 2 3; do git push && exit 0; git pull --rebase origin main; done
+          exit 1
