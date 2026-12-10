@@ -1177,5 +1177,27 @@
 "where": "롯데마트 매장",
 "link": "https://www.wikitree.co.kr/articles/1181583",
 "go": "https://www.lottemart.com/"
+},
+{
+"brand": "하프클럽",
+"cat": "기타",
+"title": "25주년 매일 특가 2만5천원",
+"desc": "창립 25주년 24H 릴레이 특가, 추첨 25명 전 카테고리 90% 쿠폰",
+"start": "2026-12-10",
+"until": "2026-12-18",
+"where": "하프클럽 온라인몰·앱",
+"link": "https://www.news1.kr/industry/distribution/6382015",
+"go": "https://www.halfclub.com/"
+},
+{
+"brand": "롯데백화점 대전점",
+"cat": "기타",
+"title": "겨울 패딩 최대 80% 할인",
+"desc": "아웃도어 아우터 페스타(K2·블랙야크 등), 지하 1층 행사장",
+"start": "2026-12-11",
+"until": "2026-12-17",
+"where": "롯데백화점 대전점 매장",
+"link": "https://www.news1.kr/local/daejeon-chungnam/6382873",
+"go": "https://www.lotteshopping.com/"
 }
 ]
