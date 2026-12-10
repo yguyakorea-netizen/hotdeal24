@@ -1292,5 +1292,17 @@
 "where": "네이버플러스 스토어",
 "link": "https://www.ibabynews.com/news/articleView.html?idxno=158048",
 "go": "https://shopping.naver.com/"
+},
+{
+"brand": "롯데리아",
+"cat": "버거",
+"title": "더블데리버거 콤보 5,500원",
+"desc": "롯데잇츠 앱 오!잇츠데이 쿠폰(정가 7,300원, VVIP는 4,500원), 일부 특수매장 제외",
+"start": "2026-12-05",
+"until": "2026-12-31",
+"where": "롯데잇츠 앱, 롯데리아 매장",
+"link": "https://www.lotteeatz.com/event/main/selectEvent/18571",
+"go": "https://www.lotteeatz.com/",
+"img": "https://img.lotteeatz.com/upload/event/CONTENT_IMG/2026/12/02/20261202144433790_9.jpg"
 }
 ]

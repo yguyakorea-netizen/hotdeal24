@@ -331,5 +331,17 @@
 "where": "롯데하이마트 유튜브",
 "link": "https://www.newspim.com/news/view/20261210000064",
 "go": "https://www.e-himart.co.kr/"
+},
+{
+"brand": "롯데리아 × 무신사",
+"cat": "응모",
+"title": "무진장 버거 세트 사면 무신사 행운권",
+"desc": "롯데잇츠 배달·매장·포장 구매 후 행운권 번호 받아 무신사 이벤트 페이지에서 혜택 확인, 주문당 1회·ID당 하루 10회",
+"start": "2026-12-03",
+"until": "2026-12-31",
+"where": "롯데잇츠 앱, 무신사 앱",
+"link": "https://www.lotteeatz.com/event/main/selectEvent/18541",
+"go": "https://www.lotteeatz.com/",
+"img": "https://img.lotteeatz.com/upload/event/CONTENT_IMG/2026/12/03/20261203094157394_1.jpg"
 }
 ]
