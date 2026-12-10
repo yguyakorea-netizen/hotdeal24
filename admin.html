@@ -9,6 +9,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="stylesheet" href="style.css?v=20261208y">
+<style>#coupangResultRow[hidden]{display:none} #coupangForm{margin-top:12px}</style>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -26,6 +27,16 @@
   </form>
 
   <section id="admin" hidden>
+    <details class="panel" id="coupangTool">
+      <summary><b>쿠팡파트너스 링크 만들기</b></summary>
+      <form id="coupangForm">
+        <p>쿠팡 상품 주소를 넣으면 내 제휴 링크를 만들어요. 딜은 자동으로 등록되지 않아요.</p>
+        <label class="f">쿠팡 상품 주소<input id="coupangUrl" type="url" placeholder="https://www.coupang.com/vp/products/…" maxlength="2048" required></label>
+        <button class="ok" id="coupangButton" type="submit">제휴 링크 미리보기</button>
+        <p id="coupangStatus" role="status"></p>
+        <label class="f" id="coupangResultRow" hidden>생성된 제휴 링크<input id="coupangResult" type="text" readonly aria-label="생성된 제휴 링크"></label>
+      </form>
+    </details>
     <form class="panel" id="form">
       <h2>새 핫딜 등록</h2>
       <label class="f">상품명<input id="fTitle" maxlength="120" placeholder="예: 주방세제 1L x 4개"></label>
@@ -103,6 +114,30 @@ $('login').addEventListener('submit',async e=>{
 });
 $('logout').addEventListener('click',async()=>{await sb.auth.signOut();show()});
 
+$('coupangForm').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const button=$('coupangButton'),status=$('coupangStatus'),out=$('coupangResult'),row=$('coupangResultRow');
+  if(button.disabled)return;
+  button.disabled=true;row.hidden=true;out.value='';status.textContent='링크를 생성하는 중이에요.';
+  try{
+    const {data,error}=await sb.functions.invoke('coupang-link-preview',{body:{url:$('coupangUrl').value.trim()}});
+    if(error){
+      let code='';try{code=(await error.context?.json())?.error||''}catch{}
+      const messages={
+        invalid_product_url:'쿠팡 상품 상세 주소를 넣어주세요. 공유용 단축 주소는 사용할 수 없어요.',
+        keys_not_configured:'Supabase에 쿠팡파트너스 키 두 개가 저장되었는지 확인해 주세요.',
+        owner_only:'지정된 운영자 계정만 링크를 만들 수 있어요.',
+        login_required:'운영자 계정으로 다시 로그인해 주세요.',
+        coupang_rate_limit:'쿠팡 호출 한도에 도달했어요. 잠시 후 다시 시도해 주세요.'
+      };
+      status.textContent=messages[code]||'쿠팡파트너스 링크를 만들지 못했어요. 상품 주소와 API 상태를 확인해 주세요.';return;
+    }
+    const u=new URL(data?.link);
+    if(u.protocol!=='https:'||!['link.coupang.com','coupa.ng'].includes(u.hostname)||u.username||u.password)throw Error('invalid link');
+    out.value=u.href;row.hidden=false;status.textContent='링크를 만들었어요. 상품은 아직 게시되지 않았어요.';
+  }catch{status.textContent='링크를 만들지 못했어요. 잠시 후 다시 시도해 주세요.'}
+  finally{button.disabled=false}
+});
 $('form').addEventListener('submit',async e=>{
   e.preventDefault();
   const d={title:$('fTitle').value.trim(),mall:$('fMall').value.trim(),cat:$('fCat').value,price:num($('fPrice').value),orig:num($('fOrig').value)||null,link:$('fLink').value.trim()};
