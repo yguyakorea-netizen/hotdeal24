@@ -28,6 +28,36 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
 <link rel="stylesheet" href="style.css?v=20261210g">
+<style>
+/* Home controls stay in view at the top of the page without covering results. */
+.home-controls{padding-top:12px;padding-bottom:8px}
+.home-controls>.row{margin:0}
+.home-controls #q{min-width:0;min-height:44px}
+.home-controls #sort{min-height:44px}
+.home-modes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:8px}
+.home-modes button{min-height:44px;padding:4px 6px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink,#242424);font:inherit;font-size:14px;font-weight:750;cursor:pointer}
+.home-modes button[aria-pressed=true]{background:#18583b;border-color:#18583b;color:#fff}
+.home-modes button:focus-visible,.home-controls input:focus-visible,.home-controls select:focus-visible{outline:2px solid #398969;outline-offset:2px}
+.cat-controls{position:static}
+.deal-photo-label{display:block;padding:5px;line-height:1.25;text-align:center;font-size:11px;color:var(--mute)}
+.deal-photo-label[hidden]{display:none}
+.deal-thumb img{object-fit:contain}
+.deal-terms{margin-top:4px;color:var(--mute);font-size:12px;line-height:1.45;overflow-wrap:anywhere}
+.home-shops{padding-bottom:12px}
+@media(max-width:959px){
+  .home-controls #sort{max-width:37%;padding-inline:6px}
+  .home-quick{display:flex;overflow-x:auto;gap:5px;padding-top:4px}
+  .home-quick .qk{flex:0 0 auto;padding:6px 8px;min-height:44px;white-space:nowrap}
+  .home-quick .qk i{display:none}
+  .home-hero .slide{min-height:90px;padding:10px 14px}
+  .home-hero .st u{display:none}
+  .home-hero .sp span{width:48px;height:48px}
+}
+@media(min-width:960px){
+  .home-controls{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,38%);gap:12px;align-items:center}
+  .home-modes{margin:0}
+}
+</style>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -42,27 +72,32 @@
   <button class="x" id="installX" aria-label="닫기">✕</button>
 </div></div>
 
-<section class="wrap hero" id="hero" aria-label="오늘의 기획전" hidden></section>
-
-<nav class="wrap quick" id="quick" aria-label="모아보기"></nav>
-
-<section class="wrap shops" id="shops" aria-label="인기 쇼핑몰" hidden></section>
-
-<section class="wrap ctrl">
-  <div class="tabs" id="tabs" role="toolbar" aria-label="카테고리"></div>
-  <div class="row">
-    <input id="q" type="search" placeholder="상품명, 쇼핑몰 검색" aria-label="검색">
+<section class="wrap home-controls" aria-label="핫딜 검색 및 정렬">
+  <div class="row" role="search">
+    <input id="q" type="search" placeholder="상품명, 쇼핑몰 검색" aria-label="상품명, 쇼핑몰 검색">
     <select id="sort" aria-label="정렬">
       <option value="new">최신순</option>
+      <option value="drop">가격 내림만</option>
       <option value="low">가격 낮은순</option>
       <option value="hot">추천순</option>
       <option value="off">할인율순</option>
       <option value="end">마감임박순</option>
     </select>
   </div>
+  <div class="home-modes" id="homeModes" role="group" aria-label="핫딜 빠른 필터">
+    <button type="button" data-mode="new" aria-pressed="false">최신 핫딜</button>
+    <button type="button" data-mode="drop" aria-pressed="false">가격 내림</button>
+    <button type="button" data-mode="end" aria-pressed="false">마감임박</button>
+  </div>
 </section>
 
-<main class="wrap"><h2 class="sec" id="dealsHead" hidden>🔥 방금 올라온 핫딜</h2><div class="list" id="list"><div class="empty">핫딜을 불러오는 중이에요…</div></div></main>
+<nav class="wrap quick home-quick" id="quick" aria-label="모아보기"></nav>
+<section class="wrap ctrl cat-controls"><div class="tabs" id="tabs" role="toolbar" aria-label="카테고리"></div></section>
+<section class="wrap hero home-hero" id="hero" aria-label="오늘의 기획전" hidden></section>
+
+<main class="wrap"><h2 class="sec" id="dealsHead" hidden>🔥 최신 핫딜</h2><div class="list" id="list"><div class="empty">핫딜을 불러오는 중이에요…</div></div></main>
+
+<section class="wrap shops home-shops" id="shops" aria-label="인기 쇼핑몰" hidden></section>
 
 <footer class="wrap foot">
   가격·재고·배송비는 판매처 사정으로 바뀔 수 있으니 구매 전 꼭 확인해주세요.<br>
@@ -153,6 +188,10 @@ function renderCoupons(src=coupons,emptyMsg='지금 진행 중인 할인/쿠폰�
   $('list').innerHTML=H||`<div class="empty">${emptyMsg}</div>`;
 }
 function render(){
+  for(const b of $('homeModes').querySelectorAll('button')){
+    const mode=b.dataset.mode;
+    b.setAttribute('aria-pressed',String(mode==='end'?cat==='마감':cat==='전체'&&sort===mode));
+  }
   renderHome();
   if(cat==='쿠폰')return renderCoupons();
   if(cat==='이벤트')return renderCoupons(events,'이벤트·앱테크 소식을 모으는 중이에요. 곧 채워져요!');
@@ -160,16 +199,17 @@ function render(){
   let L=deals.filter(d=>inCat(d)&&(!q||(d.title+d.mall).toLowerCase().includes(q)));
   L.forEach(d=>{if(d.until&&dleft(d.until)<0)d.ended=true});L=L.filter(d=>!d.ended);
   L.sort(cat==='인기'?(a,b)=>(Number(b.up)||0)-(Number(a.up)||0)||new Date(b.created_at)-new Date(a.created_at):sort==='end'?(a,b)=>(dleft(a.until)??999)-(dleft(b.until)??999):sort==='low'?(a,b)=>((Number(a.price)||1e12)-(Number(b.price)||1e12)):sort==='hot'?(a,b)=>b.up-a.up:sort==='off'?(a,b)=>pct(b)-pct(a):(a,b)=>new Date(b.created_at)-new Date(a.created_at));
-  if(sort==='drop')L.sort((a,b)=>(drop(b)?1:0)-(drop(a)?1:0));
+  if(sort==='drop')L=L.filter(d=>drop(d));
   L.sort((a,b)=>(a.ended?1:0)-(b.ended?1:0));
   $('list').innerHTML=L.length?L.map(d=>{const p=pct(d);return `
   <article class="card${d.ended?' end':''}">
-    <div class="thumb">${esc(String(d.cat).slice(0,2))}${IM(d.img)?`<img src="${esc(IM(d.img))}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="imgFb(this)">`:''}${p?`<span class="off">${p}%</span>`:''}</div>
+    <div class="thumb deal-thumb"><span class="deal-photo-label">사진 없음</span>${IM(d.img)?`<img src="${esc(IM(d.img))}" alt="${esc(d.title)}" loading="lazy" referrerpolicy="no-referrer" onload="this.previousElementSibling.hidden=true" onerror="imgFb(this)">`:''}${p?`<span class="off">${p}%</span>`:''}</div>
     <div>
       <div class="meta"><span class="mall">${esc(d.mall)}</span>${/토스/.test(d.mall)?'<span class="tossb">최저가 보상</span>':''}<span>${esc(d.cat)}</span>${agoTag(d.created_at)}${d.ended?'':ddayTag(d.until)}</div>
       <div class="title">${esc(d.title)}</div>
       ${isCP(d.link)?'<div class="cpn">'+CPNOTE+'</div>':''}${isTS(d.link)?'<div class="cpn">'+TSNOTE+'</div>':''}
       <div class="price"><strong>${d.price>0?won(d.price):'가격은 링크에서 확인'}</strong>${p?`<s>${won(d.orig)}</s>`:''}${(()=>{const r=drop(d);return r?`<span class="drop" title="핫딜24가 기록한 이전 최저가 ${won(r.low)}">${r.t}</span>`:''})()}</div>
+      <div class="deal-terms">배송비·쿠폰 조건은 판매처에서 확인</div>
       <div class="acts">
         ${typeof d.id==='number'?`<button class="btn" data-up="${d.id}" aria-pressed="${!!voted[d.id]}" ${voted[d.id]||d.ended?'disabled':''}>👍 추천 ${Number(d.up)}</button>`:''}
         ${(priceBy[linkKey(d.link)]?.h?.length||0)>=2?`<button class="btn" data-graph="${esc(linkKey(d.link))}" data-cur="${Number(d.price)||0}">📈 가격 그래프</button>`:''}
@@ -177,7 +217,7 @@ function render(){
         ${d.ended?'<span class="btn dim">종료된 딜</span>':`<a class="btn go" href="${esc(safe(d.link))}" target="_blank" rel="noopener sponsored"${isCP(d.link)?' referrerpolicy="unsafe-url"':''}>구매하기</a>`}
       </div>
     </div>
-  </article>`}).join(''):cat==='토스'?'<div class="empty">토스쇼핑 최저가 보상 딜을 준비 중이에요.<br>곧 올라와요!</div>':cat==='직구'?'<div class="empty">해외직구 딜을 모으는 중이에요.<br>알리익스프레스 특가가 곧 올라와요!</div>':cat==='1만원'?'<div class="empty">지금은 1만원 이하 딜이 없어요.<br>잠시 후 다시 확인해보세요.</div>':cat==='찜'?'<div class="empty">아직 찜한 딜이 없어요.<br>마음에 드는 딜의 ♡ 찜 버튼을 눌러 저장해보세요.</div>':'<div class="empty">조건에 맞는 딜이 없어요.<br>다른 카테고리를 확인해보세요.</div>';
+  </article>`}).join(''):sort==='drop'?'<div class="empty">이전 기록보다 가격이 내린 딜이 없어요.</div>':cat==='토스'?'<div class="empty">토스쇼핑 최저가 보상 딜을 준비 중이에요.<br>곧 올라와요!</div>':cat==='직구'?'<div class="empty">해외직구 딜을 모으는 중이에요.<br>알리익스프레스 특가가 곧 올라와요!</div>':cat==='1만원'?'<div class="empty">지금은 1만원 이하 딜이 없어요.<br>잠시 후 다시 확인해보세요.</div>':cat==='찜'?'<div class="empty">아직 찜한 딜이 없어요.<br>마음에 드는 딜의 ♡ 찜 버튼을 눌러 저장해보세요.</div>':'<div class="empty">조건에 맞는 딜이 없어요.<br>다른 카테고리를 확인해보세요.</div>';
   if(cat==='토스'&&L.length)$('list').insertAdjacentHTML('afterbegin','<div class="mallnote">토스쇼핑 최저가 보상 대상 상품을 모았어요. 보상 조건과 신청 방법은 토스 앱 안내를 꼭 확인하세요.</div>');
   if(cat==='마감'){const ch=renderCoupons(coupons.concat(events).filter(soon),'',true);if(!L.length)$('list').innerHTML=ch||'<div class="empty">3일 안에 마감되는 딜이 없어요.</div>';else $('list').innerHTML+=ch;}
 }
@@ -188,13 +228,22 @@ $('list').addEventListener('click',e=>{
   store.set('hd24_saved',saved);tabs();render();
 });
 
-const onTab=e=>{const b=e.target.closest('[data-c]');if(!b)return;cat=b.dataset.c;history.replaceState(null,'',cat==='전체'?location.pathname:'#'+(cat==='쿠폰'?'coupon':cat==='제휴몰'?'mall':({'인기':'top','토스':'toss','마감':'deadline','1만원':'under10k','직구':'global','이벤트':'event'})[cat]||cat));tabs();render()};
+const selectCat=c=>{cat=c;history.replaceState(null,'',cat==='전체'?location.pathname:'#'+(cat==='쿠폰'?'coupon':cat==='제휴몰'?'mall':({'인기':'top','토스':'toss','마감':'deadline','1만원':'under10k','직구':'global','이벤트':'event'})[cat]||cat));tabs();render()};
+const setSort=value=>{sort=value;$('sort').value=value};
+const onTab=e=>{const b=e.target.closest('[data-c]');if(!b)return;if(sort==='drop'||sort==='end')setSort('new');selectCat(b.dataset.c)};
+$('homeModes').addEventListener('click',e=>{
+  const b=e.target.closest('[data-mode]');if(!b)return;
+  const mode=b.dataset.mode;setSort(mode);selectCat(mode==='end'?'마감':'전체');
+});
 $('tabs').addEventListener('click',onTab);$('quick').addEventListener('click',e=>{onTab(e);window.scrollTo({top:0})});
-window.addEventListener('hashchange',()=>{cat=catFromHash();tabs();render()});
+window.addEventListener('hashchange',()=>{cat=catFromHash();if(sort==='drop'||sort==='end')setSort('new');tabs();render()});
 $('q').addEventListener('input',e=>{q=e.target.value.trim().toLowerCase();render()});
 $('sort').addEventListener('change',e=>{sort=e.target.value;render()});
 function renderHome(){
-  const on=cat==='전체'&&!q;$('hero').hidden=$('shops').hidden=$('dealsHead').hidden=!on;if(!on)return;
+  const on=cat==='전체'&&!q&&sort==='new';
+  $('hero').hidden=$('shops').hidden=!on;
+  const label=cat==='마감'?'⏰ 마감임박':sort==='drop'?'📉 가격 내린 핫딜':on?'🔥 최신 핫딜':'';
+  $('dealsHead').textContent=label;$('dealsHead').hidden=!label;if(!on)return;
   const live=deals.filter(d=>!d.ended&&!(d.until&&dleft(d.until)<0));
   const pick=f=>live.filter(f).sort((a,b)=>new Date(b.created_at)-new Date(a.created_at));
   const fresh=pick(d=>Date.now()-new Date(d.created_at)<864e5),under=pick(d=>d.price>0&&d.price<=10000),glob=pick(d=>OVERSEAS.test(d.mall+' '+d.title)),end=pick(soon);
@@ -214,7 +263,7 @@ setInterval(()=>{const el=$('slides');if(!el||heroHold||$('hero').hidden)return;
 $('hero').addEventListener('mouseenter',()=>heroHold=true);$('hero').addEventListener('mouseleave',()=>heroHold=false);
 $('hero').addEventListener('scroll',()=>{const el=$('slides');if(!el)return;const i=Math.round(el.scrollLeft/(el.children[0]?.clientWidth||1));heroI=i;$('hero').querySelectorAll('.dots i').forEach((d,j)=>d.classList.toggle('on',j===i))},true);
 $('hero').addEventListener('click',e=>{const d=e.target.closest('.dots i');if(d){const el=$('slides');heroI=+d.dataset.i;el.scrollTo({left:el.children[heroI].offsetLeft-el.offsetLeft,behavior:'smooth'});return}
-  const g=e.target.closest('[data-go]');if(g){sort=g.dataset.go;$('sort').value=sort==='drop'?'new':sort;render();const h=$('dealsHead');window.scrollTo({top:Math.max(0,h.getBoundingClientRect().top+window.scrollY-130),behavior:'smooth'});return}
+  const g=e.target.closest('[data-go]');if(g){setSort(g.dataset.go);selectCat('전체');const h=$('dealsHead');window.scrollTo({top:Math.max(0,h.getBoundingClientRect().top+window.scrollY-130),behavior:'smooth'});return}
   onTab(e);window.scrollTo({top:0})});
 $('shops').addEventListener('click',e=>{if(e.target.closest('.more')){onTab(e);window.scrollTo({top:0})}});
 
