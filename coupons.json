@@ -1100,5 +1100,16 @@
 "where": "네이버 예약",
 "link": "https://www.sentv.co.kr/article/view/sentv202611270112",
 "go": "https://booking.naver.com/"
+},
+{
+"brand": "쿠팡이츠 · 모던하우스",
+"cat": "배달",
+"title": "모던하우스 주말 20% 즉시할인",
+"desc": "매주 금~일, 쿠팡이츠 장보기·쇼핑에서 모던하우스 상품 3만원 이상 주문 시 20% 즉시할인 (쿠폰 중복 가능)",
+"start": "2026-12-02",
+"until": "2026-12-31",
+"where": "쿠팡이츠 앱 장보기·쇼핑",
+"link": "https://byline.network/2026/12/02_4918273/",
+"go": "https://www.coupangeats.com/"
 }
 ]
