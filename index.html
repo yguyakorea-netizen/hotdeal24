@@ -77,6 +77,8 @@
 const C=window.HD_CONFIG||{};
 const CATS=['전체','인기','찜','쿠폰','토스','마감','1만원','직구','이벤트','제휴몰','살림','생활','육아','뷰티','패션','반려','디지털','가전','식품','건강','여행','캠핑·스포츠'];
 const $=id=>document.getElementById(id);
+const IM=u=>{u=String(u||'').trim();if(/^\/\//.test(u))u='https:'+u;u=u.replace(/^http:\/\//i,'https://');return /^https:\/\//i.test(u)?u:''};
+window.imgFb=function(el,rm){if(!el.dataset.fb&&!/wsrv\.nl/.test(el.src)){el.dataset.fb=1;el.src='https://wsrv.nl/?url='+encodeURIComponent(el.src)+'&w=300&output=jpg'}else (rm?el.parentNode:el).remove()};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const won=n=>Number(n).toLocaleString('ko-KR')+'원';
 const ago=t=>{const m=Math.floor((Date.now()-new Date(t))/6e4);return m<1?'방금':m<60?m+'분 전':m<1440?Math.floor(m/60)+'시간 전':Math.floor(m/1440)+'일 전'};
@@ -130,7 +132,7 @@ const BRANDS=[[/배민|배달의민족/,'배달의민족','#2ac1bc','#fff','http
 const cpBrand=c=>{const parts=String(c.brand||'').split(/\s*·\s*/);const main=parts[0]||'';const hit=BRANDS.find(b=>b[0].test(main))||BRANDS.find(b=>b[0].test(c.brand+' '+(c.where||'')));const sub=parts.slice(1).join(' · ');return hit?{name:hit[1],bg:hit[2],fg:hit[3],icon:hit[4]||'',sub}:{name:main||'할인',bg:'var(--red)',fg:'#fff',sub}};
 const cpBadge=c=>{const m=String(c.title||'').match(/\d\+\d|반값|무료|최대\s?\d+%|\d+%|[\d,]+원/);return m?m[0].replace(/\s/g,''):''};
 const cpThumb=c=>{const b=cpBrand(c),bd=cpBadge(c),n=b.name.length;const fs=n<=2?34:n<=3?27:n<=4?21:n<=5?17:n<=6?14:12;
-  const src=/^https:\/\//i.test(c.img||'')?c.img:b.icon;const img=src?`<img src="${esc(src)}" alt="${esc(b.name)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:'';
+  const src=IM(c.img)||b.icon;const img=src?`<img src="${esc(src)}" alt="${esc(b.name)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:'';
   return `<div class="thumb cpt" style="--bb:${b.bg};--bf:${b.fg}"><span class="cptx"><b style="font-size:calc(var(--tw) * ${fs/100})">${esc(b.name)}</b>${b.sub?`<small>${esc(b.sub)}</small>`:''}</span>${img}${bd?`<span class="off">${esc(bd)}</span>`:''}</div>`};
 function renderCoupons(src=coupons,emptyMsg='지금 진행 중인 할인/쿠폰이 없어요.',only=false){
   const L=src.filter(c=>{const n=dleft(c.until);return n===null||n>=0}).filter(c=>!q||(c.brand+c.title+c.desc).toLowerCase().includes(q))
@@ -161,7 +163,7 @@ function render(){
   L.sort((a,b)=>(a.ended?1:0)-(b.ended?1:0));
   $('list').innerHTML=L.length?L.map(d=>{const p=pct(d);return `
   <article class="card${d.ended?' end':''}">
-    <div class="thumb">${esc(String(d.cat).slice(0,2))}${/^https:\/\//i.test(d.img||'')?`<img src="${esc(d.img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:''}${p?`<span class="off">${p}%</span>`:''}</div>
+    <div class="thumb">${esc(String(d.cat).slice(0,2))}${IM(d.img)?`<img src="${esc(IM(d.img))}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="imgFb(this)">`:''}${p?`<span class="off">${p}%</span>`:''}</div>
     <div>
       <div class="meta"><span class="mall">${esc(d.mall)}</span>${/토스/.test(d.mall)?'<span class="tossb">최저가 보상</span>':''}<span>${esc(d.cat)}</span>${agoTag(d.created_at)}${d.ended?'':ddayTag(d.until)}</div>
       <div class="title">${esc(d.title)}</div>
@@ -202,7 +204,7 @@ function renderHome(){
     {c:'직구',k:'🌏',t:'해외직구 특가',s:`알리익스프레스 등 ${glob.length}개 · 무료배송 많아요`,L:glob,bg:'linear-gradient(120deg,#5b2be0,#a05cff)'},
     {c:'마감',k:'⏰',t:'곧 끝나는 딜',s:`3일 안에 마감 ${end.length}개`,L:end,bg:'linear-gradient(120deg,#1d2230,#4a5068)'}
   ].filter(x=>x.L.length);
-  $('hero').innerHTML=`<div class="slides" id="slides">${S.map(x=>`<button class="slide" data-c="${x.c}"${x.g?` data-go="${x.g}"`:''} style="background:${x.bg}"><span class="st"><em>${x.k}</em><b>${esc(x.t)}</b><span>${esc(x.s)}</span><u>바로 보기 →</u></span><span class="sp">${x.L.filter(d=>/^https:\/\//i.test(d.img||'')).slice(0,3).map(d=>`<span><img src="${esc(d.img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"><i>${d.price>0?won(d.price):''}</i></span>`).join('')}</span></button>`).join('')}</div><div class="dots">${S.map((_,i)=>`<i data-i="${i}"${i?'':' class="on"'}></i>`).join('')}</div>`;
+  $('hero').innerHTML=`<div class="slides" id="slides">${S.map(x=>`<button class="slide" data-c="${x.c}"${x.g?` data-go="${x.g}"`:''} style="background:${x.bg}"><span class="st"><em>${x.k}</em><b>${esc(x.t)}</b><span>${esc(x.s)}</span><u>바로 보기 →</u></span><span class="sp">${x.L.filter(d=>IM(d.img)).slice(0,3).map(d=>`<span><img src="${esc(IM(d.img))}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="imgFb(this,1)"><i>${d.price>0?won(d.price):''}</i></span>`).join('')}</span></button>`).join('')}</div><div class="dots">${S.map((_,i)=>`<i data-i="${i}"${i?'':' class="on"'}></i>`).join('')}</div>`;
   const M=malls.filter(m=>/^https:\/\//i.test(m.link||''));
   $('shops').innerHTML=M.length?`<div class="sh"><h2>🛍 인기 쇼핑몰</h2><button class="more" data-c="제휴몰">전체보기 →</button></div><div class="shopgrid">${M.map(m=>`<a class="shop" href="${esc(m.link)}" target="_blank" rel="noopener sponsored"${isCP(m.link)?' referrerpolicy="unsafe-url"':''}><span class="lg" style="background:${esc(m.bg||'#e5251c')}">${esc(String(m.name).slice(0,2))}${/^https:\/\//i.test(m.icon||'')?`<img src="${esc(m.icon)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:''}</span><b>${esc(m.name)}</b><small>${esc(String(m.desc||'').split('·')[0].trim())}</small></a>`).join('')}</div>${M.some(m=>isCP(m.link))?'<p class="cpn">'+CPNOTE+'</p>':''}`:'';
 }
@@ -229,7 +231,7 @@ function merge(json,db){
   const fromJson=new Set();
   for(const d of json){const k=linkKey(d.link),ex=seen.get(k);
     if(ex&&fromJson.has(k)){if(new Date(d.created_at)>new Date(ex.created_at))seen.set(k,d);continue}
-    if(ex){ex.ended=ex.ended||d.ended;if(!ex.img&&d.img)ex.img=d.img;continue}
+    if(ex){ex.ended=ex.ended||d.ended;if(IM(d.img)&&!/^https:/i.test(ex.img||''))ex.img=d.img;continue}
     seen.set(k,d);fromJson.add(k)}
   return [...seen.values()];
 }
