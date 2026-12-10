@@ -1,5 +1,49 @@
 [
 {
+"brand": "카카오톡 선물하기",
+"cat": "기타",
+"title": "나에게 선물 2,000원 쿠폰",
+"desc": "위시에 상품 5개 이상 담으면 쿠폰 지급, 2만원 이상 배송상품 '나에게 선물' 구매 시 사용",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "카카오톡 선물하기",
+"link": "https://www.etnews.com/20261203000088",
+"go": "https://gift.kakao.com/"
+},
+{
+"brand": "네이버 · 엠마",
+"cat": "기타",
+"title": "매트리스 최대 55% 할인",
+"desc": "네이버 홀리데이+ 세일, 네이버 쿠폰 적용 시 매트리스 최대 55%·베개 세트 최대 41%",
+"start": "2026-12-10",
+"until": "2026-12-24",
+"where": "엠마 네이버 브랜드스토어",
+"link": "https://www.segye.com/newsView/20261209512695",
+"go": "https://shopping.naver.com/"
+},
+{
+"brand": "네이버 · 로보락",
+"cat": "기타",
+"title": "무선청소기 최대 46% 할인",
+"desc": "네이버 홀리데이+세일, 금액별 데일리 쿠폰(최대 7만원)·하루 3번 선착순 쿠폰",
+"start": "2026-12-10",
+"until": "2026-12-24",
+"where": "로보락 네이버 스토어",
+"link": "https://daily.hankooki.com/news/articleView.html?idxno=1434108",
+"go": "https://shopping.naver.com/"
+},
+{
+"brand": "네이버 · 담을수록",
+"cat": "기타",
+"title": "건강식품 전 품목 최대 61% 할인",
+"desc": "네이버 홀리데이+세일, 10%·7%·5% 쿠폰 + 멤버십 10% 추가 적립",
+"start": "2026-12-10",
+"until": "2026-12-24",
+"where": "담을수록 네이버 스마트스토어",
+"link": "https://www.enetnews.co.kr/news/articleView.html?idxno=57318",
+"go": "https://shopping.naver.com/"
+},
+{
 "brand": "네네치킨",
 "cat": "치킨",
 "title": "월·수 치킨 주문 시 후라이드 반마리 추가",
