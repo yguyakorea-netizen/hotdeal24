@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>hotdeal24 구조 그래프</title>
+<script src="https://unpkg.com/vis-network@9.1.9/standalone/umd/vis-network.min.js"></script>
+<style>
+html,body{margin:0;height:100%;font-family:system-ui,sans-serif;background:#0f1117;color:#e6e8ef}
+#g{position:absolute;inset:0}
+#legend{position:absolute;left:12px;top:12px;background:#1a1d27cc;padding:10px 14px;border-radius:10px;font-size:13px;line-height:1.7}
+#legend b{display:block;margin-bottom:4px;font-size:15px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
+</style></head><body>
+<div id="g"></div>
+<div id="legend"><b>hotdeal24 구조</b>
+<span class="dot" style="background:#ff8a3d"></span>자동 작업 (GitHub Actions)<br>
+<span class="dot" style="background:#ffd166"></span>파이썬 스크립트<br>
+<span class="dot" style="background:#4cc9f0"></span>데이터 (JSON)<br>
+<span class="dot" style="background:#90e0a0"></span>페이지 (HTML)<br>
+<span class="dot" style="background:#c9a0ff"></span>외부 서비스<br>
+<span class="dot" style="background:#9aa3b5"></span>설정·자원<br>
+<small>노드를 끌어 옮길 수 있어요</small></div>
+<script>
+const C={wf:'#ff8a3d',py:'#ffd166',data:'#4cc9f0',page:'#90e0a0',ext:'#c9a0ff',cfg:'#9aa3b5'};
+const N=[
+ ['wf_cp','쿠팡 가격 기록\n(매시 23분)','wf','box'],
+ ['wf_bp','검색용 페이지 만들기\n(6시간마다)','wf','box'],
+ ['py_cp','coupang_prices.py','py','box'],
+ ['py_pr','prices.py','py','box'],
+ ['py_bp','build_pages.py','py','box'],
+ ['prices','prices.json','data'],['drops','coupang_drops.json','data'],['deals','deals.json','data'],
+ ['coupons','coupons.json','data'],['events','events.json','data'],['malls','malls.json','data'],
+ ['index','index.html\n(메인)','page','box'],['admin','admin.html\n(관리자)','page','box'],
+ ['dpages','d/*.html\n(딜 상세 356개)','page','box'],['cpages','c/*.html\n(카테고리 12개)','page','box'],
+ ['sitemap','sitemap.xml','page'],['sw','sw.js\n(PWA)','cfg'],['manifest','manifest.webmanifest','cfg'],
+ ['config','config.js','cfg'],['css','style.css','cfg'],['icons','icons/','cfg'],
+ ['coupang','쿠팡 파트너스 API','ext','ellipse'],['supa','Supabase\n(deals 테이블)','ext','ellipse'],
+ ['cdn','jsDelivr CDN\n(Pretendard, supabase-js)','ext','ellipse'],['users','방문자','ext','ellipse'],
+];
+const E=[
+ ['wf_cp','py_cp','실행'],['wf_bp','py_bp','실행'],
+ ['coupang','py_cp','가격 조회'],['py_cp','py_pr','기록 함수'],['py_pr','prices','쓰기'],['py_cp','drops','하락 상품'],
+ ['deals','py_bp','읽기'],['prices','py_bp','읽기'],['py_bp','dpages','생성'],['py_bp','cpages','생성'],['py_bp','sitemap','생성'],
+ ['deals','index','fetch'],['prices','index','fetch'],['coupons','index','fetch'],['events','index','fetch'],['malls','index','fetch'],
+ ['supa','index','deals 조회'],['admin','supa','등록·수정·삭제'],['config','index',''],['config','admin',''],
+ ['css','index',''],['css','admin',''],['cdn','index',''],['cdn','admin',''],['icons','index',''],['manifest','index',''],
+ ['sw','index','캐시'],['index','cpages','링크'],['cpages','dpages','링크'],['users','index','방문'],['sitemap','users','검색 노출'],
+];
+const nodes=new vis.DataSet(N.map(([id,label,g,shape])=>({id,label,shape:shape||'dot',size:14,
+ color:{background:C[g],border:C[g]},font:{color:shape==='box'?'#111':'#e6e8ef',size:14,multi:true},margin:8})));
+const edges=new vis.DataSet(E.map(([from,to,label])=>({from,to,label,arrows:'to',font:{color:'#aab',size:11,strokeWidth:0},
+ color:{color:'#556',highlight:'#fff'},smooth:{type:'dynamic'}})));
+new vis.Network(document.getElementById('g'),{nodes,edges},{physics:{solver:'forceAtlas2Based',
+ forceAtlas2Based:{gravitationalConstant:-90,springLength:140},stabilization:{iterations:300}},interaction:{hover:true}});
+</script></body></html>
