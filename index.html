@@ -155,7 +155,7 @@ const ddayTag=s=>{const n=dleft(s);if(n===null||n<0)return '';return `<span clas
 let malls=[];
 const isCP=u=>/^https:\/\/link\.coupang\.com\//i.test(u||'');
 const CPNOTE='이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.';
-const isTS=u=>/^https:\/\/toss\.shopping\//i.test(u||'');
+const isTS=u=>/^https:\/\/toss\.(?:shopping|im(?=\/_m\/))\//i.test(u||'');
 const TSNOTE='이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.';
 function renderMalls(){
   const L=malls.filter(m=>/^https:\/\//i.test(m.link||'')&&(!q||(m.name+m.desc).toLowerCase().includes(q)));

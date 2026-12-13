@@ -140,14 +140,14 @@ $('coupangForm').addEventListener('submit',async e=>{
   finally{button.disabled=false}
 });
 function tossMall(row){
-  if(/^https:\/\/toss\.shopping\/_m\/[a-z0-9_-]+(?:[?#/]|$)/i.test(row.link))row.mall='토스쇼핑';
-  return !/^토스(?:쇼핑)?$/.test(row.mall.replace(/\s/g,''))||/^https:\/\/toss\.shopping\/.+/i.test(row.link);
+  if(/^https:\/\/toss\.(?:shopping|im(?=\/_m\/))\/_m\/[a-z0-9_-]+(?:[?#/]|$)/i.test(row.link))row.mall='토스쇼핑';
+  return !/^토스(?:쇼핑)?$/.test(row.mall.replace(/\s/g,''))||/^https:\/\/toss\.(?:shopping|im(?=\/_m\/))\/.+/i.test(row.link);
 }
 $('fLink').addEventListener('input',()=>{
   const field=$('fMall'), row={mall:'',link:$('fLink').value.trim()};
   tossMall(row);
   if(row.mall)field.value=row.mall;
-  else if(field.value==='토스쇼핑'&&!/^https:\/\/toss\.shopping\//i.test(row.link))field.value='';
+  else if(field.value==='토스쇼핑'&&!/^https:\/\/toss\.(?:shopping|im(?=\/_m\/))\//i.test(row.link))field.value='';
 });
 $('form').addEventListener('submit',async e=>{
   e.preventDefault();
