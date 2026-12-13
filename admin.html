@@ -41,7 +41,7 @@
       <h2>새 핫딜 등록</h2>
       <label class="f">상품명<input id="fTitle" maxlength="120" placeholder="예: 주방세제 1L x 4개"></label>
       <div class="two">
-        <label class="f">쇼핑몰<input id="fMall" maxlength="30" placeholder="예: 쿠팡"></label>
+        <label class="f">쇼핑몰<input id="fMall" maxlength="30" placeholder="예: 쿠팡, 토스쇼핑"></label>
         <label class="f">카테고리<select id="fCat"></select></label>
       </div>
       <div class="two">
@@ -49,6 +49,7 @@
         <label class="f">정가 (원)<input id="fOrig" inputmode="numeric" placeholder="선택"></label>
       </div>
       <label class="f">제휴 링크<input id="fLink" type="url" placeholder="https://link.coupang.com/..."></label>
+      <small><a href="https://sharelink.toss.im/" target="_blank" rel="noopener noreferrer">토스쇼핑 쉐어링크 만들기 ↗</a> · 본인 계정에서 발급한 상품 링크를 붙여넣으세요. 일반 공유 링크는 수익이 보장되지 않아요.</small>
       <p class="hint">쿠팡 파트너스·애드픽에서 만든 본인 제휴 링크를 넣어주세요.</p>
       <p class="err" id="fErr"></p>
       <button class="ok" type="submit">등록하기</button>
@@ -138,10 +139,21 @@ $('coupangForm').addEventListener('submit',async e=>{
   }catch{status.textContent='링크를 만들지 못했어요. 잠시 후 다시 시도해 주세요.'}
   finally{button.disabled=false}
 });
+function tossMall(row){
+  if(/^https:\/\/toss\.shopping\/_m\/[a-z0-9_-]+(?:[?#/]|$)/i.test(row.link))row.mall='토스쇼핑';
+  return !/^토스(?:쇼핑)?$/.test(row.mall.replace(/\s/g,''))||/^https:\/\/toss\.shopping\/.+/i.test(row.link);
+}
+$('fLink').addEventListener('input',()=>{
+  const field=$('fMall'), row={mall:'',link:$('fLink').value.trim()};
+  tossMall(row);
+  if(row.mall)field.value=row.mall;
+  else if(field.value==='토스쇼핑'&&!/^https:\/\/toss\.shopping\//i.test(row.link))field.value='';
+});
 $('form').addEventListener('submit',async e=>{
   e.preventDefault();
   const d={title:$('fTitle').value.trim(),mall:$('fMall').value.trim(),cat:$('fCat').value,price:num($('fPrice').value),orig:num($('fOrig').value)||null,link:$('fLink').value.trim()};
   const err=m=>$('fErr').textContent=m;
+  if(!tossMall(d))return err('토스쇼핑 상품 링크를 확인해주세요.');
   if(!d.title)return err('상품명을 입력해주세요.');
   if(!d.mall)return err('쇼핑몰을 입력해주세요.');
   if(!d.price)return err('할인가를 숫자로 입력해주세요.');
@@ -160,7 +172,7 @@ $('bulk').addEventListener('submit',async e=>{
   lines.forEach((l,i)=>{
     const p=l.split('|').map(s=>s.trim());
     const r={title:p[0],mall:p[1],cat:p[2],price:num(p[3]),orig:num(p[4])||null,link:p[5]};
-    if(p.length<6||!r.title||!r.mall||!CATS.includes(r.cat)||!r.price||!/^https?:\/\//i.test(r.link||''))bad.push(i+1);
+    if(!tossMall(r)||p.length<6||!r.title||!r.mall||!CATS.includes(r.cat)||!r.price||!/^https?:\/\//i.test(r.link||''))bad.push(i+1);
     else rows.push(r);
   });
   if(bad.length)return msg(bad.join(', ')+'번째 줄 형식을 확인해주세요. (카테고리: '+CATS.join('·')+')');
