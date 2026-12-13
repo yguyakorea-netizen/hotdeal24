@@ -63,11 +63,14 @@
   .home-controls{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,38%);gap:12px;align-items:center}
   .home-modes{margin:0}
 }
-.toss-promo{margin-block:14px;padding-block:14px;border-block:1px solid #dce5f5}
-.toss-promo-title{margin:0 0 4px;font-weight:800}
-.toss-promo-note{margin:0 0 10px;font-size:.82rem}
-.toss-promo-links{display:flex;flex-wrap:wrap;gap:8px}
-.toss-promo-links a{padding:7px 12px;border-radius:8px;background:#175ad7;color:#fff;font-weight:700;text-decoration:none}
+.toss-promo{margin-block:14px}
+.toss-promo-note{margin:0 0 8px;font-size:.82rem}
+.toss-promo-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:10px}
+.toss-promo-links a{display:grid;gap:5px;padding:16px 18px;border:1px solid #c9ddff;border-radius:12px;background:#ebf3ff;color:#152b50;text-decoration:none}
+.toss-promo-links a+a{background:#f3f6fc;border-color:#d5e0f0}
+.toss-promo-links a:hover strong,.toss-promo-links a:focus-visible strong{text-decoration:underline}
+.toss-promo-links a span{color:#274b80;font-size:.86rem}
+.toss-promo-links a strong{font-size:1.15rem}
 </style>
 </head>
 <body>
@@ -84,11 +87,10 @@
 </div></div>
 
 <section class="wrap toss-promo" aria-label="토스쇼핑 제휴 배너">
-  <p class="toss-promo-title">가격은 낮게 기준은 높게, 믿음직한 토스쇼핑</p>
   <p class="toss-promo-note">이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
   <div class="toss-promo-links">
-    <a href="https://toss.shopping/_m/xT7fFiZ7" target="_blank" rel="sponsored noopener">토스쇼핑 링크 1</a>
-    <a href="https://toss.shopping/_m/ZVVbQMiy" target="_blank" rel="sponsored noopener">토스쇼핑 링크 2</a>
+    <a href="https://toss.shopping/_m/xT7fFiZ7" target="_blank" rel="sponsored noopener"><span>토스쇼핑</span><strong>가격은 낮게, 기준은 높게</strong></a>
+    <a href="https://toss.shopping/_m/ZVVbQMiy" target="_blank" rel="sponsored noopener"><span>토스쇼핑</span><strong>믿음직한 토스쇼핑</strong></a>
   </div>
 </section>
 
