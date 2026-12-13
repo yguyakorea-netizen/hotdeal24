@@ -63,6 +63,11 @@
   .home-controls{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,38%);gap:12px;align-items:center}
   .home-modes{margin:0}
 }
+.toss-promo{margin-block:14px;padding-block:14px;border-block:1px solid #dce5f5}
+.toss-promo-title{margin:0 0 4px;font-weight:800}
+.toss-promo-note{margin:0 0 10px;font-size:.82rem}
+.toss-promo-links{display:flex;flex-wrap:wrap;gap:8px}
+.toss-promo-links a{padding:7px 12px;border-radius:8px;background:#175ad7;color:#fff;font-weight:700;text-decoration:none}
 </style>
 </head>
 <body>
@@ -77,6 +82,15 @@
   <button class="btn go" id="installBtn">설치</button>
   <button class="x" id="installX" aria-label="닫기">✕</button>
 </div></div>
+
+<section class="wrap toss-promo" aria-label="토스쇼핑 제휴 배너">
+  <p class="toss-promo-title">가격은 낮게 기준은 높게, 믿음직한 토스쇼핑</p>
+  <p class="toss-promo-note">이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+  <div class="toss-promo-links">
+    <a href="https://toss.shopping/_m/xT7fFiZ7" target="_blank" rel="sponsored noopener">토스쇼핑 링크 1</a>
+    <a href="https://toss.shopping/_m/ZVVbQMiy" target="_blank" rel="sponsored noopener">토스쇼핑 링크 2</a>
+  </div>
+</section>
 
 <section class="wrap home-controls" aria-label="핫딜 검색 및 정렬">
   <div class="row" role="search">
@@ -122,7 +136,7 @@
 const C=window.HD_CONFIG||{};
 const CATS=['전체','인기','찜','쿠폰','토스','마감','1만원','직구','이벤트','제휴몰','살림','생활','육아','뷰티','패션','반려','디지털','가전','식품','건강','여행','캠핑·스포츠'];
 const $=id=>document.getElementById(id);
-const IM=u=>{u=String(u||'').trim();if(/^\/\//.test(u))u='https:'+u;u=u.replace(/^http:\/\//i,'https://');return /^https:\/\//i.test(u)?u:''};
+const IM=u=>{u=String(u||'').trim();if(/^\/\//.test(u))u='https:'+u;u=u.replace(/^http:\/\//i,'https://');return /^https:\/\//i.test(u)||/^data:image\/webp;base64,[A-Za-z0-9+/]+={0,2}$/.test(u)?u:''};
 window.imgFb=function(el,rm){if(!el.dataset.fb&&!/wsrv\.nl/.test(el.src)){el.dataset.fb=1;el.src='https://wsrv.nl/?url='+encodeURIComponent(el.src)+'&w=300&output=jpg'}else (rm?el.parentNode:el).remove()};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const won=n=>Number(n).toLocaleString('ko-KR')+'원';
