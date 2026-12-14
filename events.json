@@ -55,28 +55,6 @@
 "go": "https://www.goodprice.go.kr/"
 },
 {
-"brand": "보건복지부",
-"cat": "응모",
-"title": "영상 보고 카톡 상품권 5만원 추첨",
-"desc": "인스타 @staywithus_kr 팔로우 후 생명문화 영상 4편 시청·댓글 → 5만원 5명, GS25 5,000원 20명",
-"start": "2026-11-25",
-"until": "2026-12-10",
-"where": "인스타그램 @staywithus_kr",
-"link": "https://mw.go.kr/gallery.es?act=view&bid=0015&list_no=380697&mid=a10314000000&tag=",
-"go": "https://www.mohw.go.kr/"
-},
-{
-"brand": "한국중앙자원봉사센터",
-"cat": "응모",
-"title": "전광판 인증샷 모바일상품권 1만원",
-"desc": "KTX·강남역·명동 등 전광판 자원봉사 영상 촬영 후 해시태그 인스타 게시, 10명 추첨",
-"start": "2026-12-02",
-"until": "2026-12-11",
-"where": "인스타그램 @kvc1365",
-"link": "https://www.v1365.or.kr/news/events/read/201",
-"go": "https://www.1365.go.kr/"
-},
-{
 "brand": "서울 서초구",
 "cat": "응모",
 "title": "새해 소원 남기고 상품권 2만원 27명 추첨",
@@ -121,17 +99,6 @@
 "go": "https://www.frankburger.co.kr/"
 },
 {
-"brand": "신한은행",
-"cat": "응모",
-"title": "매일 응모로 치킨·피자 기프티콘 랜덤",
-"desc": "신한 SOL 앱 · 만 14세 이상 · 하루 1회 응모(BBQ·도미노·배라·투썸·GS25 등) + 마이신한포인트 최대 2,026P 랜덤",
-"start": "2026-11-24",
-"until": "2026-12-13",
-"where": "신한 슈퍼SOL 앱",
-"link": "https://www.newstnt.com/news/articleView.html?idxno=730280",
-"go": "https://www.shinhan.com/"
-},
-{
 "brand": "쿠팡 · KB국민카드",
 "cat": "응모",
 "title": "와우카드 결제하면 매주 쿠팡캐시 추첨",
@@ -163,17 +130,6 @@
 "where": "JDC 인스타그램",
 "link": "https://www.instagram.com/p/DgY3Lfnvq_k/",
 "go": "https://www.jdcenter.com/"
-},
-{
-"brand": "국립나주병원",
-"cat": "응모",
-"title": "설문하고 배달상품권 5만원 등 55명 추첨",
-"desc": "국민생각함 '대국민 인식도 조사' 참여, 치킨·커피 기프티콘 포함 55명, 12/24 발표",
-"start": "2026-11-30",
-"until": "2026-12-11",
-"where": "국민생각함(epeople.go.kr)",
-"link": "https://tech-log.co.kr/gov-survey-gifticon-events/",
-"go": "https://www.epeople.go.kr/"
 },
 {
 "brand": "외교부",
@@ -221,17 +177,6 @@
 "go": "https://www.thefaceshop.com/"
 },
 {
-"brand": "메가MGC커피",
-"cat": "무료",
-"title": "투표 14번에 아메리카노 무료",
-"desc": "공식 앱 '최애' 투표 참여, 1회 100원·3회 300원 할인, 14회 핫 아메리카노 쿠폰",
-"start": "2026-11-30",
-"until": "2026-12-13",
-"where": "메가MGC커피 앱",
-"link": "https://www.newsprime.co.kr/news/article/?no=757118",
-"go": "https://www.mega-mgccoffee.com/"
-},
-{
 "brand": "서울시",
 "cat": "무료",
 "title": "스탬프 3개 모으면 문화상품권 5,000원",
@@ -274,30 +219,6 @@
 "where": "스테들러코리아 공식 인스타그램·페이스북",
 "link": "https://www.gokorea.kr/news/articleView.html?idxno=888667",
 "go": "https://www.staedtler.com/kr/ko/"
-},
-{
-"brand": "맘스터치 × 블루 아카이브",
-"cat": "응모",
-"title": "인증샷 올리면 싸이버거 2개 500명 추첨",
-"desc": "콜라보 세트 크리스마스 파티 인증샷 커뮤니티 이벤트, 500명 싸이버거 단품 교환권 2개",
-"start": "2026-12-01",
-"until": "2026-12-13",
-"where": "블루 아카이브 공식 커뮤니티",
-"link": "https://bluearchive.nexon.com/events/2026/12/momstouch",
-"go": "https://bluearchive.nexon.com/",
-"img": "https://nxm-clw-cdn.dn.nexoncdn.co.kr/ba/events/2026/12/momstouch_rcq6wt9x/meta.png"
-},
-{
-"brand": "CJ ONE · CGV",
-"cat": "응모",
-"title": "어벤져스: 둠스데이 VIP 시사회 2,000명 추첨",
-"desc": "CJ ONE VIP 회원 1,000명(동반 1인) 추첨, 12/17 19시 CGV 9개관 상영, 앱에서 극장 선택 후 응모",
-"start": "2026-11-27",
-"until": "2026-12-10",
-"where": "CJ ONE 앱",
-"link": "https://cjnews.cj.net/?p=82986",
-"go": "https://www.cjone.com/",
-"img": "https://img.cjnews.cj.net/wp-content/uploads/2026/11/%EC%8D%B8%EB%84%A4%EC%9D%BC-CJ-ONE-%EC%96%B4%EB%B2%A4%EC%A0%B8%EC%8A%A4-%EB%91%A0%EC%8A%A4%EB%8D%B0%EC%9D%B4-%EA%B0%9C%EB%B4%89-%EA%B8%B0%EB%85%90-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EC%86%8C%EA%B0%9C-%EC%9D%B4%EB%AF%B8%EC%A7%80.png"
 },
 {
 "brand": "KT알파쇼핑",
@@ -343,5 +264,15 @@
 "link": "https://www.lotteeatz.com/event/main/selectEvent/18541",
 "go": "https://www.lotteeatz.com/",
 "img": "https://img.lotteeatz.com/upload/event/CONTENT_IMG/2026/12/03/20261203094157394_1.jpg"
+},
+{
+"brand": "럭키세븐기프트",
+"cat": "응모",
+"title": "파리바게뜨 1만원권 5명 추첨",
+"desc": "공식 인스타 팔로우·좋아요 후 '나에게 주고 싶은 선물' 댓글, 12/22 발표",
+"start": "2026-12-07",
+"until": "2026-12-20",
+"where": "인스타그램 @lucky7_gift",
+"go": "https://www.instagram.com/lucky7_gift/"
 }
 ]
