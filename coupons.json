@@ -1325,5 +1325,39 @@
 "where": "SSG닷컴 앱·웹",
 "link": "https://www.segye.com/newsView/20261212502102",
 "go": "https://www.ssg.com/"
+},
+{
+"brand": "맘스터치",
+"cat": "버거",
+"title": "싸이버거+불고기버거 6,900원",
+"desc": "두 버거 단품 동시 구매 시 2,500원 할인 · 매장·포장만(배달앱·자사앱·전화 제외) · 일부 매장 제외",
+"start": "2026-12-14",
+"until": "2026-12-18",
+"where": "맘스터치 매장",
+"link": "https://www.ggilbo.com/news/articleView.html?idxno=1199457",
+"go": "https://www.momstouch.co.kr/"
+},
+{
+"brand": "피자헛",
+"cat": "피자",
+"title": "L피자+사이드+콜라 세트 32,900원",
+"desc": "제우스 콜라보 세트 2종(안창 스테이크·콰트로 치즈) · 다른 할인 중복 불가 · 게임 쿠폰 증정, 소진 시 조기 종료",
+"start": "2026-12-02",
+"until": "2026-12-31",
+"where": "피자헛 앱·홈페이지, 배민·쿠팡이츠·요기요",
+"link": "https://www.specialtimes.co.kr/news/articleView.html?idxno=493003",
+"go": "https://www.pizzahut.co.kr/"
+},
+{
+"brand": "SKT T멤버십 · 투썸플레이스",
+"cat": "카페",
+"title": "투썸 케이크 1만원 할인",
+"desc": "baro 요금제로 T로밍 첫 이용 고객 대상 · 선착순 3만명",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "T멤버십 앱, 투썸플레이스",
+"link": "https://news.sktelecom.com/233398",
+"go": "https://sktmembership.tworld.co.kr/",
+"img": "https://news-static.sktelecom.com/wp-content/uploads/2026/11/SKT-%EB%89%B4%EC%8A%A4%EB%A3%B8_12%EC%9B%94-T-%EB%A9%A4%EB%B2%84%EC%8B%AD-%ED%98%9C%ED%83%9D_Thumb_FB.jpg"
 }
 ]
