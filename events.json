@@ -285,5 +285,49 @@
 "where": "이엠텍 공식 SNS",
 "link": "https://www.bodnara.co.kr/bbs/article.html?num=215801",
 "go": "https://www.emtek.co.kr/"
+},
+{
+"brand": "경기도",
+"cat": "무료",
+"title": "홈피 오류 찾으면 네이버페이 5,000점 777명",
+"desc": "경기도청 홈페이지 오류 제보, 선착순 777명 (12/18 18시까지)",
+"start": "2026-12-07",
+"until": "2026-12-18",
+"where": "경기도청 홈페이지",
+"link": "https://web1.gg.go.kr/contents/contents.do?ciIdx=987470&menuId=1534370",
+"go": "https://www.gg.go.kr/"
+},
+{
+"brand": "무역위원회",
+"cat": "응모",
+"title": "설문하고 모바일상품권 1만원 150명 추첨",
+"desc": "무역위원회 홈페이지 이용 경험 온라인 설문",
+"start": "2026-12-07",
+"until": "2026-12-18",
+"where": "무역위원회 홈페이지",
+"link": "https://www.ktc.go.kr/noticeView.do?bbsId=313&menuId=23",
+"go": "https://www.ktc.go.kr/"
+},
+{
+"brand": "문화체육관광부 · 문화포털",
+"cat": "응모",
+"title": "취향 등록하고 네이버페이 1만원 350명 추첨",
+"desc": "문화포털 로그인 후 문화 취향 정보 등록·응모 (비회원은 가입 필요)",
+"start": "2026-12-09",
+"until": "2026-12-22",
+"where": "문화포털",
+"link": "https://www.culture.go.kr/portal/main/main.do",
+"go": "https://www.culture.go.kr/"
+},
+{
+"brand": "전북특별자치도",
+"cat": "무료",
+"title": "전북사랑도민증 가입하면 문화상품권 5,000원",
+"desc": "전북 외 거주자 신규 가입 선착순 600명, 추천인 선착순 100명",
+"start": "2026-12-07",
+"until": "2026-12-16",
+"where": "전북사랑도민증 사이트",
+"link": "https://www.jeongeup.go.kr/board/view.jeongeup?boardId=BBS_0000012&dataSid=1423672&orderBy=REGISTER_DATE+DESC&paging=ok&startPage=1",
+"go": "https://lovecard.jb.go.kr/"
 }
 ]

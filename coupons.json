@@ -1359,5 +1359,51 @@
 "link": "https://news.sktelecom.com/233398",
 "go": "https://sktmembership.tworld.co.kr/",
 "img": "https://news-static.sktelecom.com/wp-content/uploads/2026/11/SKT-%EB%89%B4%EC%8A%A4%EB%A3%B8_12%EC%9B%94-T-%EB%A9%A4%EB%B2%84%EC%8B%AD-%ED%98%9C%ED%83%9D_Thumb_FB.jpg"
+},
+{
+"brand": "배민 · 피자나라치킨공주",
+"cat": "피자",
+"title": "피치세트 13,400원 (최대 7,500원 할인)",
+"desc": "배민 주문 한정, 고객별 적용 혜택에 따라 5,000~7,500원 할인",
+"start": "2026-12-14",
+"until": "2026-12-20",
+"where": "배달의민족 앱",
+"link": "https://www.enetnews.co.kr/news/articleView.html?idxno=57466",
+"go": "https://www.baemin.com/"
+},
+{
+"brand": "토스페이 · 클룩",
+"cat": "페이",
+"title": "클룩 3,000원 할인",
+"desc": "클룩에서 토스페이로 20만원 이상 결제 시",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "클룩 (토스페이 결제)",
+"link": "https://toss.im/tossfeed/article/tosspay-promotion",
+"go": "https://www.klook.com/ko/",
+"img": "https://static.toss.im/illusts/img-tosspay-tossfeed.jpg"
+},
+{
+"brand": "토스페이 · 지그재그·W컨셉",
+"cat": "페이",
+"title": "패션몰 1,000원 즉시할인",
+"desc": "토스페이 계좌·머니로 5만원 이상 결제 시",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "지그재그·W컨셉 (토스페이 결제)",
+"link": "https://toss.im/tossfeed/article/tosspay-promotion",
+"go": "https://toss.im/",
+"img": "https://static.toss.im/illusts/img-tosspay-tossfeed.jpg"
+},
+{
+"brand": "더콘란샵",
+"cat": "기타",
+"title": "가구·크리스마스 소품 최대 20% 할인",
+"desc": "본점에서 가구·인테리어 소품·크리스마스 기획 상품 할인",
+"start": "2026-12-12",
+"until": "2026-12-27",
+"where": "더콘란샵 본점",
+"link": "https://www.segye.com/newsView/20261212502102",
+"go": "https://www.theconranshop.co.kr/"
 }
 ]
