@@ -1,5 +1,16 @@
 [
 {
+"brand": "서울시교육청",
+"cat": "무료",
+"title": "캐릭터 이모티콘 선착순 2만5천명 무료",
+"desc": "'서울, 모두를 위한 기본교육' 온라인 캠페인(퀴즈·짝꿍 찾기), 소진되면 받을 수 없음",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "서울시교육청 캠페인 페이지",
+"link": "https://seoul.thesegye.com/news/view/1065565250989741",
+"go": "https://campaign.daum-kg.net/edu4all"
+},
+{
 "brand": "홈앤쇼핑",
 "cat": "출석",
 "title": "앱 출석체크 최대 5,000원 적립",

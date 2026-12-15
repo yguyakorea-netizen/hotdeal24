@@ -1,5 +1,38 @@
 [
 {
+"brand": "우체국쇼핑",
+"cat": "마트",
+"title": "인기상품 1만원 균일가",
+"desc": "40주년 '우쇼 만원딜', 주차별 인기상품 10개 안팎 대상",
+"start": "2026-12-07",
+"until": "2026-12-20",
+"where": "우체국쇼핑",
+"link": "https://www.ddaily.co.kr/page/view/2026120710253744178",
+"go": "https://mall.epost.go.kr/"
+},
+{
+"brand": "우체국쇼핑",
+"cat": "마트",
+"title": "매일 선착순 최대 40% 할인쿠폰",
+"desc": "40주년 행사, 퀴즈 정답자 추가 쿠폰·기획전 매장별 12% 쿠폰 별도",
+"start": "2026-12-07",
+"until": "2026-12-20",
+"where": "우체국쇼핑",
+"link": "https://www.ddaily.co.kr/page/view/2026120710253744178",
+"go": "https://mall.epost.go.kr/"
+},
+{
+"brand": "네이버 · 글라스락",
+"cat": "기타",
+"title": "글라스락 최대 56% 할인",
+"desc": "네이버 홀리데이+세일, 네이버플러스 멤버십은 앱 전용 5~10% 중복 쿠폰(매일 선착순)",
+"start": "2026-12-10",
+"until": "2026-12-24",
+"where": "글라스락 네이버 브랜드스토어",
+"link": "https://www.metroseoul.co.kr/article/20261211500394",
+"go": "https://shopping.naver.com/"
+},
+{
 "brand": "LG유플러스 · 스타벅스",
 "cat": "카페",
 "title": "아메리카노 1+1",
