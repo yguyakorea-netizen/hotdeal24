@@ -1998,5 +1998,17 @@
 "where": "창이공항 롯데면세점",
 "link": "https://www.koreanair.com/contents/promotion/list/2026/lottedutyfree",
 "go": "https://www.koreanair.com/"
+},
+{
+"brand": "롯데하이마트 · 카카오페이",
+"cat": "페이",
+"title": "카카오페이 결제 최대 15% 즉시할인",
+"desc": "1만원 이상 결제, 상품 페이지에 즉시할인이 표시된 상품만 (할인율·한도 상품별 상이), 엘포인트 중복 불가",
+"start": "2026-06-01",
+"until": "2026-12-31",
+"where": "롯데하이마트 온라인쇼핑몰",
+"link": "https://www.e-himart.co.kr/app/event/eventDetails?evtNo=17360&stonType=PC",
+"go": "https://www.e-himart.co.kr/",
+"img": "https://www.e-himart.co.kr/contents/content/upload/event/MC/ntvEventMcBnr_1779152306659.jpg"
 }
 ]
