@@ -467,5 +467,17 @@
 "where": "포켓CU 앱",
 "link": "https://www.viva100.com/article/20261214500025",
 "go": "https://pocketcu.co.kr/"
+},
+{
+"brand": "키위서베이",
+"cat": "출석",
+"title": "매일 출석 10P, 10일 연속이면 100P 추가",
+"desc": "회원 로그인 후 하루 1회 출석, 참여자 전원 즉시 적립, 포인트 유효기간 90일",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "키위서베이 홈페이지",
+"link": "https://kiwisurvey.kr/attendance",
+"go": "https://kiwisurvey.kr/",
+"img": "https://kiwisurvey.kr/resource/images/kakaotalk-sharing.png"
 }
 ]

@@ -1909,5 +1909,17 @@
 "where": "다이슨 공식몰",
 "link": "https://www.dyson.co.kr/promotions/deals",
 "go": "https://www.dyson.co.kr/"
+},
+{
+"brand": "스팀(Steam)",
+"cat": "기타",
+"title": "PC게임 겨울 할인 시작",
+"desc": "한국시간 12/18 새벽 3시 시작, 게임마다 할인율 다름, 1/5 새벽 3시 종료",
+"start": "2026-12-18",
+"until": "2027-01-04",
+"where": "스팀 앱·홈페이지",
+"link": "https://partner.steamgames.com/doc/marketing/upcoming_events/2026_winter_sale",
+"go": "https://store.steampowered.com/",
+"img": "https://shared.fastly.steamstatic.com/community_assets/images/steamworks_docs/english/winter_sale_doc_banner_26.jpg"
 }
 ]
