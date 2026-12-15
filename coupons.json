@@ -1429,5 +1429,72 @@
 "link": "https://www.shinsegaegroupnewsroom.com/e-mart-pre-orders-for-lunar-new-year-gift-sets/",
 "go": "https://www.ssg.com/",
 "img": "https://images.shinsegaegroupnewsroom.com/wp-content/uploads/2026/12/e-mart-pre-orders-for-lunar-new-year-gift-sets-thumbnail.jpg"
+},
+{
+"brand": "파파존스",
+"cat": "피자",
+"title": "필리치즈 스테이크 피자 최대 1만원 할인",
+"desc": "라지 7,000원·패밀리 8,000원·파티 1만원 할인, 다른 할인과 중복 불가, 일부 특수매장 제외",
+"start": "2026-12-14",
+"until": "2027-01-24",
+"where": "파파존스 앱·홈페이지·콜센터·매장",
+"link": "https://www.foodtoday.or.kr/news/article.html?no=210595",
+"go": "https://www.pji.co.kr/"
+},
+{
+"brand": "SKT T멤버십 · 매드포갈릭",
+"cat": "기타",
+"title": "매드포갈릭 최대 50% 할인",
+"desc": "VIP 50%(최대 5만원)·골드/실버 30%(최대 3만원), T멤버십 앱에서 18일까지 쿠폰 받고 20일까지 사용, 놀이동산 매장 제외",
+"start": "2026-12-14",
+"until": "2026-12-18",
+"where": "매드포갈릭 매장",
+"link": "https://www.ftoday.co.kr/news/articleView.html?idxno=371918",
+"go": "https://sktmembership.tworld.co.kr/"
+},
+{
+"brand": "무신사 뷰티",
+"cat": "기타",
+"title": "뷰티 어워즈 최대 80% 할인",
+"desc": "3,500·5,900·9,900원 온라인 특가는 선착순",
+"start": "2026-12-14",
+"until": "2026-12-24",
+"where": "무신사 앱·온라인",
+"link": "https://www.hankooki.com/news/articleView.html?idxno=350763",
+"go": "https://www.musinsa.com/"
+},
+{
+"brand": "신세계몰",
+"cat": "기타",
+"title": "뷰티 세일 10% 쿠폰 무제한",
+"desc": "신세계백화점몰 상품 3만원 이상 구매 시 사용, 바비브라운 아이크림 1+1 등",
+"start": "2026-12-14",
+"until": "2026-12-20",
+"where": "신세계몰",
+"link": "https://www.shinsegaegroupnewsroom.com/shinsegae-mall-unveils-2026-beauty-awards/",
+"go": "https://shinsegaemall.ssg.com/",
+"img": "https://images.shinsegaegroupnewsroom.com/wp-content/uploads/2026/12/NR_Press_List-60.png"
+},
+{
+"brand": "네이버 · 스킨푸드",
+"cat": "기타",
+"title": "전 제품 8,800원 균일가",
+"desc": "최대 84% 할인, 패드 리필·푸드 마스크 1+1, 2만원 이상 무료배송",
+"start": "2026-12-14",
+"until": "2026-12-18",
+"where": "네이버 스킨푸드 스토어",
+"link": "https://www.thepowernews.co.kr/view.php?ud=202612141008455707204ead0791_7",
+"go": "https://shopping.naver.com/"
+},
+{
+"brand": "오늘의집",
+"cat": "기타",
+"title": "연말 선물 3,000원 할인 쿠폰",
+"desc": "'오늘의고백' 기획전 상품 3만원 이상 구매 시 장바구니 쿠폰",
+"start": "2026-12-14",
+"until": "2026-12-27",
+"where": "오늘의집 앱",
+"link": "https://www.hankooki.com/news/articleView.html?idxno=350763",
+"go": "https://ohou.se/"
 }
 ]

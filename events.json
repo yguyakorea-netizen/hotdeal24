@@ -340,5 +340,40 @@
 "where": "칠성몰",
 "link": "https://www.newswhoplus.com/news/articleView.html?idxno=77065",
 "go": "https://mall.lottechilsung.co.kr/"
+},
+{
+"brand": "알라딘",
+"cat": "응모",
+"title": "올해 독서기록 공유하면 적립금 1,000원 1,500명 추첨",
+"desc": "SNS 공유 후 응모 1,000명 + 댓글 500명 추첨, 로그인 필요, 2027년 1월 19일 지급",
+"start": "2026-11-05",
+"until": "2026-12-31",
+"where": "알라딘",
+"link": "https://www.aladin.co.kr/events/wevent.aspx?EventId=316102",
+"go": "https://www.aladin.co.kr/",
+"img": "https://image.aladin.co.kr/img/bn/book/2026/04/m_2026_yourbook_p.jpg"
+},
+{
+"brand": "알라딘",
+"cat": "무료",
+"title": "한국문학 투표하면 적립금 500원 즉시 지급",
+"desc": "본인 인증 회원, 소설·시·희곡 전용 적립금, 국내도서 1만원 이상 구매 시 사용",
+"start": "2026-12-10",
+"until": "2026-12-28",
+"where": "알라딘",
+"link": "https://www.aladin.co.kr/events/wevent.aspx?EventId=318889",
+"go": "https://www.aladin.co.kr/",
+"img": "https://image.aladin.co.kr/img/bn/book/2026/04/m_261210_kliter2026_p.jpg"
+},
+{
+"brand": "서울 도봉구",
+"cat": "응모",
+"title": "탄소공감마일리지 인증하고 상품권 5,000원 500명 추첨",
+"desc": "도봉구민·생활권자 인증회원 대상, 앱 설치 후 인증 신청·승인 필요",
+"start": "2026-11-30",
+"until": "2026-12-20",
+"where": "탄소공감마일리지 앱",
+"link": "https://www.careyounews.org/news/articleView.html?idxno=13020",
+"go": "https://www.dobong.go.kr/"
 }
 ]
