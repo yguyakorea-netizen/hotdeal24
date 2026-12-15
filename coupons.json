@@ -760,17 +760,6 @@
 "go": "https://www.baskinrobbins.co.kr/"
 },
 {
-"brand": "쿠팡",
-"cat": "마트",
-"title": "펫페어 6만4천여 개 특가",
-"desc": "반려동물 용품 95개 브랜드 특가전",
-"start": "2026-12-05",
-"until": "2026-12-14",
-"where": "쿠팡 앱·웹",
-"link": "https://www.segye.com/newsView/20261205502326",
-"go": "https://www.coupang.com/"
-},
-{
 "brand": "카페스토리웨이",
 "cat": "카페",
 "title": "기차역 아메리카노 2,000원",
@@ -846,17 +835,6 @@
 "where": "요기요 앱",
 "link": "https://byline.network/2026/12/01_yogiyo/",
 "go": "https://www.yogiyo.co.kr/"
-},
-{
-"brand": "영덕 강구항",
-"cat": "기타",
-"title": "수산물 최대 1만원 할인",
-"desc": "현장 쿠폰 부스서 신분증 제시 후 5천원 쿠폰 2장 수령, 2만5천원↑ 5천원·5만원↑ 1만원 할인, 참여 74개 점포, 소진 시 조기종료",
-"start": "2026-12-11",
-"until": "2026-12-14",
-"where": "영덕 강구항·동광어시장",
-"link": "https://www.signalnews.co.kr/2558456",
-"go": "https://www.yd.go.kr/"
 },
 {
 "brand": "롯데리아",
@@ -1405,5 +1383,51 @@
 "where": "더콘란샵 본점",
 "link": "https://www.segye.com/newsView/20261212502102",
 "go": "https://www.theconranshop.co.kr/"
+},
+{
+"brand": "버거킹",
+"cat": "버거",
+"title": "와퍼·불고기와퍼 4,900원",
+"desc": "치즈와퍼는 5,900원, 1인 최대 5개, 딜리버리·예약 주문 제외, 다른 쿠폰 중복 불가, 일부 매장 제외·조기 종료 가능",
+"start": "2026-12-14",
+"until": "2026-12-20",
+"where": "버거킹 매장",
+"link": "https://www.ggilbo.com/news/articleView.html?idxno=1199458",
+"go": "https://www.burgerking.co.kr/"
+},
+{
+"brand": "이마트",
+"cat": "마트",
+"title": "설 선물세트 사전예약 최대 50% 할인",
+"desc": "행사카드 결제 시 상품별 할인, 구매 금액대별 신세계상품권 최대 600만원 (1/15까지 사면 최대 12%로 가장 큼)",
+"start": "2026-12-17",
+"until": "2027-01-27",
+"where": "이마트 매장",
+"link": "https://www.shinsegaegroupnewsroom.com/e-mart-pre-orders-for-lunar-new-year-gift-sets/",
+"go": "https://emart.ssg.com/",
+"img": "https://images.shinsegaegroupnewsroom.com/wp-content/uploads/2026/12/e-mart-pre-orders-for-lunar-new-year-gift-sets-thumbnail.jpg"
+},
+{
+"brand": "롯데마트",
+"cat": "마트",
+"title": "설 선물세트 사전예약 최대 50% 할인",
+"desc": "행사카드로 일정 금액 이상 구매 시 상품권 또는 즉시할인 최대 1,200만원 상당(1/15까지), 3만원 이상 전국 무료배송",
+"start": "2026-12-17",
+"until": "2027-01-27",
+"where": "롯데마트 매장",
+"link": "https://www.ajunews.com/view/20261215100349200",
+"go": "https://www.lottemart.com/"
+},
+{
+"brand": "SSG닷컴",
+"cat": "마트",
+"title": "설 선물세트 최대 50% 할인 + SSG머니",
+"desc": "행사카드 결제 시 상품별 할인, 구매 금액대별 SSG머니 최대 120만원 적립",
+"start": "2026-12-17",
+"until": "2027-01-27",
+"where": "SSG닷컴",
+"link": "https://www.shinsegaegroupnewsroom.com/e-mart-pre-orders-for-lunar-new-year-gift-sets/",
+"go": "https://www.ssg.com/",
+"img": "https://images.shinsegaegroupnewsroom.com/wp-content/uploads/2026/12/e-mart-pre-orders-for-lunar-new-year-gift-sets-thumbnail.jpg"
 }
 ]
