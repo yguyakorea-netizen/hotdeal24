@@ -1932,5 +1932,38 @@
 "where": "본오더 앱",
 "link": "https://www.newstap.co.kr/news/articleView.html?idxno=339904",
 "go": "https://www.bonif.co.kr/"
+},
+{
+"brand": "진에어",
+"cat": "기타",
+"title": "국제선 수하물·좌석·기내식 할인쿠폰 5종",
+"desc": "국제선 이용객 대상. 좌석·초과 수하물은 출발 4시간 전, 기내식은 48시간 전까지 구매, 적용 노선은 예약 화면 확인",
+"start": "2026-12-01",
+"until": "2026-12-27",
+"where": "진에어 홈페이지·앱",
+"link": "https://www.slist.kr/news/articleView.html?idxno=786179",
+"go": "https://www.jinair.com/"
+},
+{
+"brand": "다이슨",
+"cat": "기타",
+"title": "에어랩·청소기 카드 결제 최대 15% 즉시할인",
+"desc": "하나·삼성·롯데·현대·신한·국민카드, 대상 제품 단품 구매 시. 제품별 할인율 다름, 조기 종료 가능",
+"start": "2026-12-09",
+"until": "2026-12-23",
+"where": "다이슨 공식몰",
+"link": "https://www.dyson.co.kr/promotions/new-airwrap-2x",
+"go": "https://www.dyson.co.kr/"
+},
+{
+"brand": "대한항공 · 롯데면세점",
+"cat": "기타",
+"title": "싱가포르 창이공항 면세점 SGD 25 할인",
+"desc": "싱가포르 출발·도착 당일 대한항공 탑승객, SGD 150 이상 구매 시 1인 1회. 탑승권 제시, 일부 품목 제외",
+"start": "2026-08-01",
+"until": "2026-12-31",
+"where": "창이공항 롯데면세점",
+"link": "https://www.koreanair.com/contents/promotion/list/2026/lottedutyfree",
+"go": "https://www.koreanair.com/"
 }
 ]

@@ -490,5 +490,28 @@
 "where": "티스캐너 앱·홈페이지",
 "link": "https://www.gukjenews.com/news/articleView.html?idxno=3775933",
 "go": "https://www.teescanner.com/"
+},
+{
+"brand": "SK브로드밴드",
+"cat": "응모",
+"title": "맥북 에어·에어랩·배민 3만원권 등 106명 추첨",
+"desc": "만 14세 이상, 가입 여부 무관. B world AI 검색창에 'B월드 리뉴얼이 궁금해요' 입력 후 응모 링크에서 신청",
+"start": "2026-12-03",
+"until": "2026-12-31",
+"where": "B world 홈페이지",
+"link": "https://www.insight.co.kr/news/585170",
+"go": "https://www.bworld.co.kr/"
+},
+{
+"brand": "넥슨 마비노기 영웅전",
+"cat": "응모",
+"title": "크리스마스 카드 쓰면 넥슨캐시 2,000원 500명 추첨",
+"desc": "게임 캐릭터를 보유한 넥슨ID로 PC 웹에서 댓글 작성, 동일 명의 1회. 12월 31일 오전 9시 마감",
+"start": "2026-11-26",
+"until": "2026-12-31",
+"where": "마비노기 영웅전 이벤트 페이지",
+"link": "https://heroes.nexon.com/promotion/2026/1126/winter",
+"go": "https://heroes.nexon.com/",
+"img": "https://lwi.nexon.com/heroes/2026/1223_winter_BEBD0EE458280FCD/meta_822338be3f94244c.jpg"
 }
 ]
