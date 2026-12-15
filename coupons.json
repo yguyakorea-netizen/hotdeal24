@@ -1774,5 +1774,60 @@
 "where": "홈앤쇼핑",
 "link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=260152",
 "go": "https://www.hnsmall.com/"
+},
+{
+"brand": "설빙 · 네이버페이",
+"cat": "페이",
+"title": "설빙 결제액 50% 적립",
+"desc": "네이버페이 포인트·머니로 9,900원 이상 매장 결제 시, 1인 최대 3만원. 네이버페이 연결 카드 결제와 백화점·휴게소 등 특수매장 제외",
+"start": "2026-12-16",
+"until": "2026-12-20",
+"where": "설빙 매장",
+"link": "https://www.ggilbo.com/news/articleView.html?idxno=1199459",
+"go": "https://sulbing.com/"
+},
+{
+"brand": "공차 · LG유플러스",
+"cat": "카페",
+"title": "공차 최대 5,000원 할인",
+"desc": "LG U+ VIP·VVIP 고객, 1만원 이상 결제 시 등급별 30~50% 할인, U+one 앱 쿠폰 1인 1회",
+"start": "2026-12-22",
+"until": "2026-12-31",
+"where": "공차 매장",
+"link": "https://www.insight.co.kr/news/585988",
+"go": "https://www.gong-cha.co.kr/"
+},
+{
+"brand": "무신사 뷰티",
+"cat": "기타",
+"title": "올리브영 등급 인증하면 최대 51,000원 쿠폰팩",
+"desc": "무신사 앱 '갈아타영', 올리브영 멤버십 등급 인증 고객 대상, 무신사머니 5,000원 교환권은 선착순",
+"start": "2026-12-14",
+"until": "2026-12-24",
+"where": "무신사 앱",
+"link": "https://daily.hankooki.com/news/articleView.html?idxno=1435059",
+"go": "https://www.musinsa.com/"
+},
+{
+"brand": "쿠팡 · 마녀공장",
+"cat": "기타",
+"title": "마녀공장 최대 65% 할인",
+"desc": "쿠팡 메가뷰티쇼 행사, 미백 에센스·클렌징밤 등 일부 제품 1+1",
+"start": "2026-12-01",
+"until": "2026-12-20",
+"where": "쿠팡 앱·웹",
+"link": "https://daily.hankooki.com/news/articleView.html?idxno=1435059",
+"go": "https://www.coupang.com/"
+},
+{
+"brand": "네이버 · 마녀공장",
+"cat": "기타",
+"title": "마녀공장 최대 74% 할인",
+"desc": "네이버 홀리데이 세일 행사, 대표 라인 대상",
+"start": "2026-12-10",
+"until": "2026-12-24",
+"where": "네이버 마녀공장 스토어",
+"link": "https://daily.hankooki.com/news/articleView.html?idxno=1435059",
+"go": "https://shopping.naver.com/"
 }
 ]
