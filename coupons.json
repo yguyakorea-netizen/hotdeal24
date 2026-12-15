@@ -1697,5 +1697,82 @@
 "link": "https://www.e-himart.co.kr/app/event/eventDetails?evtNo=14176&stonType=PC",
 "go": "https://www.e-himart.co.kr/",
 "img": "https://www.e-himart.co.kr/contents/content/upload/event/MC/ntvEventMcBnr_1745801910119.jpg"
+},
+{
+"brand": "쿠팡이츠 · 프랭크버거",
+"cat": "버거",
+"title": "전 메뉴 최대 4,500원 할인",
+"desc": "와우회원, 배달 1만8천원 이상, 앱에서 쿠폰 받아 결제 (쿠폰 없으면 2,000원 할인), 횟수 제한 없음",
+"start": "2026-12-14",
+"until": "2026-12-20",
+"where": "쿠팡이츠 앱",
+"link": "https://www.thepublic.kr/news/articleView.html?idxno=331431",
+"go": "https://www.coupangeats.com/"
+},
+{
+"brand": "컴포즈커피",
+"cat": "카페",
+"title": "티라미수+음료 세트 할인",
+"desc": "뱅쇼·토피넛라떼·토피넛카페라떼·카페라떼 중 1잔 + 티라미수 레이어박스, 매장·키오스크·앱오더 주문",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "컴포즈커피 매장·앱",
+"link": "https://www.joongangenews.com/news/articleView.html?idxno=570573",
+"go": "https://composecoffee.com/"
+},
+{
+"brand": "CGV",
+"cat": "영화",
+"title": "영화 보면 30주년 배지 랜덤 증정",
+"desc": "이벤트 대상 극장에서 당일 관람한 고객, 배지 9종 중 1종 랜덤",
+"start": "2026-12-19",
+"until": "2026-12-20",
+"where": "CGV 일부 극장",
+"link": "https://www.slist.kr/news/articleView.html?idxno=789834",
+"go": "https://www.cgv.co.kr/"
+},
+{
+"brand": "롯데마트 보틀벙커",
+"cat": "마트",
+"title": "10만원 이상 사면 와인잔 클리너 증정",
+"desc": "앱 쿠폰 제시 고객 선착순 555명, 전 매장",
+"start": "2026-12-17",
+"until": "2026-12-23",
+"where": "보틀벙커 매장",
+"link": "https://view.asiae.co.kr/article/2026121416294416790",
+"go": "https://www.lottemart.com/"
+},
+{
+"brand": "홈앤쇼핑",
+"cat": "기타",
+"title": "첫 구매 2030 반값 쿠폰",
+"desc": "홈앤쇼핑 첫 구매 20~30대, 기획전 상품 전용 50% 쿠폰, 선착순 3만장",
+"start": "2026-12-21",
+"until": "2026-12-31",
+"where": "홈앤쇼핑",
+"link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=260152",
+"go": "https://www.hnsmall.com/"
+},
+{
+"brand": "홈앤쇼핑",
+"cat": "기타",
+"title": "방송 상품 사면 5,000원·1만원 적립",
+"desc": "방송 중 지정 상품 구매 시 주문 건당 적립금 지급",
+"start": "2026-12-14",
+"until": "2026-12-27",
+"where": "홈앤쇼핑",
+"link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=260152",
+"go": "https://www.hnsmall.com/"
+},
+{
+"brand": "홈앤쇼핑",
+"cat": "기타",
+"title": "빅 적립데이 최대 15% 추가 적립",
+"desc": "하루만 진행, 대상 상품 구매 고객",
+"start": "2026-12-17",
+"until": "2026-12-17",
+"where": "홈앤쇼핑",
+"link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=260152",
+"go": "https://www.hnsmall.com/"
 }
 ]
