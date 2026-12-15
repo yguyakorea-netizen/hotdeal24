@@ -156,18 +156,6 @@
 "img": "https://img.lotteeatz.com/upload/event/CONTENT_IMG/2026/12/02/20261202144433790_9.jpg"
 },
 {
-"brand": "크리스피크림",
-"cat": "베이커리",
-"title": "어쏘티드 하프더즌 9,500원",
-"desc": "오!잇츠데이 하루 한정 쿠폰 구매, 12,600원→9,500원, 1/13까지 사용",
-"start": "2026-12-15",
-"until": "2026-12-15",
-"where": "롯데잇츠 앱·크리스피크림 매장",
-"link": "https://www.lotteeatz.com/event/main/selectEvent/18571",
-"go": "https://www.lotteeatz.com/",
-"img": "https://img.lotteeatz.com/upload/event/CONTENT_IMG/2026/12/02/20261202144433790_9.jpg"
-},
-{
 "brand": "카카오톡 선물하기",
 "cat": "기타",
 "title": "나에게 선물 2,000원 쿠폰",
@@ -439,17 +427,6 @@
 "go": "https://www.lottemart.com/"
 },
 {
-"brand": "GS25",
-"cat": "편의점",
-"title": "순우유케이크 18,800원 예약",
-"desc": "우리동네GS 앱 예약, 12/23~25 지정 매장 픽업",
-"start": "2026-12-05",
-"until": "2026-12-15",
-"where": "우리동네GS 앱",
-"link": "https://www.segye.com/newsView/20261205502326",
-"go": "https://gs25.gsretail.com/"
-},
-{
 "brand": "세븐일레븐",
 "cat": "편의점",
 "title": "치킨 당일픽업 2,000원 쿠폰",
@@ -650,17 +627,6 @@
 "go": "https://www.emart24.co.kr/"
 },
 {
-"brand": "에이블리",
-"cat": "기타",
-"title": "홀리데이 최대 90% 할인",
-"desc": "약 3,800개 마켓 참여 연말 할인전",
-"start": "2026-12-07",
-"until": "2026-12-15",
-"where": "에이블리 앱",
-"link": "https://www.newsian.co.kr/news/articleView.html?idxno=102749",
-"go": "https://m.a-bly.com/"
-},
-{
 "brand": "배달특급 · 7번가피자",
 "cat": "피자",
 "title": "피자 5,000원 할인",
@@ -747,17 +713,6 @@
 "where": "뚜레쥬르 앱·매장",
 "link": "https://www.segye.com/newsView/20261128502009",
 "go": "https://www.tlj.co.kr/"
-},
-{
-"brand": "배스킨라빈스",
-"cat": "기타",
-"title": "아이스크림 케이크 최대 30% 혜택",
-"desc": "크리스마스 아이스크림 케이크 12종 사전예약 고객 대상",
-"start": "2026-11-28",
-"until": "2026-12-15",
-"where": "배스킨라빈스 앱·매장",
-"link": "https://www.segye.com/newsView/20261128502009",
-"go": "https://www.baskinrobbins.co.kr/"
 },
 {
 "brand": "카페스토리웨이",
@@ -994,17 +949,6 @@
 "go": "https://www.7-eleven.co.kr/"
 },
 {
-"brand": "굽네몰",
-"cat": "치킨",
-"title": "닭가슴살·간편식 최대 69% 할인",
-"desc": "연말 결산 특가 10종, 치킨큐브 990원 선착순, 구매 금액별 사은품",
-"start": "2026-12-05",
-"until": "2026-12-15",
-"where": "굽네몰 자사몰",
-"link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091388",
-"go": "https://www.goobnemall.com/"
-},
-{
 "brand": "크리스피크림",
 "cat": "베이커리",
 "title": "오리지널 글레이즈드 하프더즌 1+1",
@@ -1049,17 +993,6 @@
 "where": "쿠팡 앱·웹",
 "link": "https://www.techsuda.com/coupang-mega-beauty-show-2026/",
 "go": "https://www.coupang.com/"
-},
-{
-"brand": "나폴레옹베이커리",
-"cat": "베이커리",
-"title": "크리스마스 케이크 사전예약 10% 할인",
-"desc": "네이버 사전예약 고객 10% 할인, 픽업 12/18~12/27",
-"start": "2026-12-08",
-"until": "2026-12-15",
-"where": "네이버 예약 · 나폴레옹베이커리 매장 픽업",
-"link": "https://www.ibabynews.com/news/articleView.html?idxno=157677",
-"go": "https://www.napoleonbakery.co.kr/"
 },
 {
 "brand": "롯데마트",
@@ -1829,5 +1762,63 @@
 "where": "네이버 마녀공장 스토어",
 "link": "https://daily.hankooki.com/news/articleView.html?idxno=1435059",
 "go": "https://shopping.naver.com/"
+},
+{
+"brand": "파파존스",
+"cat": "피자",
+"title": "파파스데이 라지 피자 30% 할인",
+"desc": "12월 18일 하루, 로그인 후 온라인 주문으로 라지 이상 피자 선택하고 결제 때 파파스데이 쿠폰 적용",
+"start": "2026-12-18",
+"until": "2026-12-18",
+"where": "파파존스 앱·홈페이지",
+"link": "https://pji.co.kr/event/ongoing/9648",
+"go": "https://www.pji.co.kr/",
+"img": "https://imgcdn4.pji.co.kr/pc/img/event/papasday/261218.jpg"
+},
+{
+"brand": "파파존스",
+"cat": "피자",
+"title": "크루아상 크러스트 피자 1만원 할인",
+"desc": "크루아상 크러스트 피자 대상, 사이즈 등 세부 조건은 공식 이벤트 페이지 확인",
+"start": "2026-03-30",
+"until": "2026-12-31",
+"where": "파파존스 앱·홈페이지",
+"link": "https://pji.co.kr/event/ongoing/9575",
+"go": "https://www.pji.co.kr/",
+"img": "https://imgcdn4.pji.co.kr/pc/img/event/261201_croissant.jpg"
+},
+{
+"brand": "파파존스",
+"cat": "피자",
+"title": "메가 초코칩 쿠키 무료 증정",
+"desc": "이벤트 상품 주문 시 선착순 증정, 대상 상품은 공식 이벤트 페이지 확인",
+"start": "2026-12-10",
+"until": "2026-12-20",
+"where": "파파존스 앱·홈페이지",
+"link": "https://pji.co.kr/event/ongoing/9654",
+"go": "https://www.pji.co.kr/",
+"img": "https://imgcdn4.pji.co.kr/pc/img/event/261209_hgd_megachocochip_free.jpg"
+},
+{
+"brand": "에어프레미아",
+"cat": "기타",
+"title": "미주·아시아 항공권 최대 25% 할인",
+"desc": "이코노미 코드 XMASEY25 최대 25%, 와이드 프리미엄 코드 XMASWP20 최대 20%, 탑승기간은 노선별 상이",
+"start": "2026-12-07",
+"until": "2026-12-20",
+"where": "에어프레미아 홈페이지·앱",
+"link": "https://www.sentv.co.kr/article/view/sentv202612040035",
+"go": "https://www.airpremia.com/"
+},
+{
+"brand": "파라타항공",
+"cat": "기타",
+"title": "양양~상하이 항공권 5만원 할인",
+"desc": "공식 홈페이지·모바일 웹에서 할인코드 입력 시, 탑승 12/21~2027/2/8",
+"start": "2026-12-08",
+"until": "2026-12-18",
+"where": "파라타항공 홈페이지·모바일 웹",
+"link": "https://www.sentv.co.kr/article/view/sentv202612070106",
+"go": "https://www.parataair.com/"
 }
 ]
