@@ -1607,5 +1607,95 @@
 "where": "롯데하이마트 매장",
 "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2396991",
 "go": "https://www.e-himart.co.kr/"
+},
+{
+"brand": "알리익스프레스",
+"cat": "기타",
+"title": "메리 윈터 최대 60% 할인",
+"desc": "결제 금액별 프로모션 코드로 최대 1만5,000원 추가 할인, 아웃도어 인기 상품 하루 3개씩 약 12% 추가 할인",
+"start": "2026-12-15",
+"until": "2026-12-18",
+"where": "알리익스프레스 앱·사이트",
+"link": "https://view.asiae.co.kr/article/2026121509281942050",
+"go": "https://ko.aliexpress.com/"
+},
+{
+"brand": "홈플러스 익스프레스",
+"cat": "마트",
+"title": "딸기 2개 사면 2,000원 할인",
+"desc": "딸기 전 품목 대상, 점포별 취급 상품이 다르고 조기 품절 가능",
+"start": "2026-12-10",
+"until": "2026-12-16",
+"where": "홈플러스 익스프레스 매장",
+"link": "https://www.polinews.co.kr/news/articleView.html?idxno=750754",
+"go": "https://www.homeplus.co.kr/"
+},
+{
+"brand": "홈플러스 익스프레스",
+"cat": "마트",
+"title": "두부·돈카츠·파스타소스 1+1",
+"desc": "팽이버섯은 마이홈플러스 회원 50% 할인 990원, 점포별 취급 상품이 다르고 조기 품절 가능",
+"start": "2026-12-10",
+"until": "2026-12-16",
+"where": "홈플러스 익스프레스 매장",
+"link": "https://www.polinews.co.kr/news/articleView.html?idxno=750754",
+"go": "https://www.homeplus.co.kr/"
+},
+{
+"brand": "아모레몰",
+"cat": "기타",
+"title": "아세페 첫 구매 5,000포인트 + 단독 세트 84종",
+"desc": "신규 첫 구매 고객 뷰티포인트 5,000점, 4만원 이상 구매 시 뷰티 툴 홀더 선착순 증정, IBK카드 추가 할인 쿠폰",
+"start": "2026-12-07",
+"until": "2026-12-22",
+"where": "아모레몰 앱·사이트",
+"link": "https://stories.amorepacific.com/%EC%95%84%EB%AA%A8%EB%A0%88%ED%8D%BC%EC%8B%9C%ED%94%BD-%EC%95%84%EB%AA%A8%EB%A0%88%EB%AA%B0-2026-winter-%EC%95%84%EB%AA%A8%EB%A0%88-%EC%84%B8%EC%9D%BC-%ED%8E%98%EC%8A%A4%ED%83%80-%EA%B0%9C%EC%B5%9C/",
+"go": "https://www.amoremall.com/",
+"img": "https://stories.amorepacific.com/wp-content/uploads/2026/12/20261207_press2_THUM-500X329-2026-2.jpg"
+},
+{
+"brand": "네이버 · 남양유업",
+"cat": "마트",
+"title": "분유·커피·단백질음료 최대 66% 할인",
+"desc": "네이버 홀리데이+세일, 신생아용 첫 100일 분유 최대 33%·프렌치카페 믹스 30%대 할인, 구매확정·포토리뷰 최대 1,000포인트",
+"start": "2026-12-10",
+"until": "2026-12-24",
+"where": "네이버 남양유업 브랜드스토어",
+"link": "https://www.ibabynews.com/news/articleView.html?idxno=157744",
+"go": "https://shopping.naver.com/"
+},
+{
+"brand": "씰리침대",
+"cat": "기타",
+"title": "매트리스 12% 쿠폰 + 방수커버 증정",
+"desc": "12/14~20 베루스, 12/21~31 에드가 II 선착순 12% 쿠폰, 매트리스+프레임 세트는 10%(최대 30만원) 할인",
+"start": "2026-12-14",
+"until": "2026-12-31",
+"where": "씰리침대 공식 온라인스토어",
+"link": "https://www.consumerwide.com/news/articleView.html?idxno=67604",
+"go": "https://www.sealy.co.kr/"
+},
+{
+"brand": "정관장",
+"cat": "기타",
+"title": "이너제틱 전 제품 15% 할인",
+"desc": "정관장 멤버스 신규 가입 고객은 제품 2포 추가 증정",
+"start": "2026-12-11",
+"until": "2027-01-16",
+"where": "정관장",
+"link": "https://www.e-science.co.kr/news/articleView.html?idxno=142101",
+"go": "https://www.kgcshop.co.kr/"
+},
+{
+"brand": "롯데하이마트 · 네이버페이",
+"cat": "페이",
+"title": "네이버페이 결제 최대 15% 즉시할인",
+"desc": "1만원 이상 결제, 주문 페이지에서 즉시할인 직접 선택, 상품별 할인율·한도 다름, L.POINT·적립금 사용 시 제외",
+"start": "2025-04-01",
+"until": "2026-12-31",
+"where": "롯데하이마트 온라인쇼핑몰",
+"link": "https://www.e-himart.co.kr/app/event/eventDetails?evtNo=14176&stonType=PC",
+"go": "https://www.e-himart.co.kr/",
+"img": "https://www.e-himart.co.kr/contents/content/upload/event/MC/ntvEventMcBnr_1745801910119.jpg"
 }
 ]
