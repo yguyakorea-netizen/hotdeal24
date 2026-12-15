@@ -536,5 +536,39 @@
 "link": "https://ai4all.go.kr/page/press/experience",
 "go": "https://ai4all.go.kr/",
 "img": "https://ai4all.go.kr/assets/img/og-v2.jpg"
+},
+{
+"brand": "오븐마루치킨",
+"cat": "응모",
+"title": "숨은 골뱅이 찾으면 통골뱅이탕 쿠폰 10명 추첨",
+"desc": "19,900원 상당. 공식 인스타그램 기대평 댓글과 구글폼 정답 제출 둘 다 필요, 12월 21일 발표",
+"start": "2026-12-07",
+"until": "2026-12-20",
+"where": "오븐마루치킨 공식 인스타그램",
+"link": "https://www.ovenmaru.com/board/index.php?board=notice_01&page=1&type=view&select=&search=&idx=524",
+"go": "https://www.ovenmaru.com/",
+"img": "https://www.ovenmaru.com/upload/notice_01/2026_12_07/admin_jZeEN_2026_12_07_14_49_12.jpg"
+},
+{
+"brand": "카페인24",
+"cat": "응모",
+"title": "컵 QR 찍으면 최대 5만 포인트 룰렛",
+"desc": "음료 구매 후 컵 QR 스티커 스캔, 1등 5만~5등 500포인트·텀블러 등. 매장별 스티커 소진 시 종료",
+"start": "2026-12-18",
+"until": "2026-12-27",
+"where": "카페인24 전국 매장",
+"link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283741",
+"go": "https://cafein24.co.kr/home"
+},
+{
+"brand": "이마트",
+"cat": "응모",
+"title": "3만원 이상 사면 이마티콘 3,333명 추첨",
+"desc": "창립 33주년 행사 기간 3만원 이상 구매 후 이마트 앱에서 응모, 1등 100명은 5만원권",
+"start": "2026-12-17",
+"until": "2026-12-23",
+"where": "이마트 앱",
+"link": "https://zdnet.co.kr/view/?no=20261215174355",
+"go": "https://emart.ssg.com/"
 }
 ]

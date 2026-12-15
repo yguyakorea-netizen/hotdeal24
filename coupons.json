@@ -2010,5 +2010,118 @@
 "link": "https://www.e-himart.co.kr/app/event/eventDetails?evtNo=17360&stonType=PC",
 "go": "https://www.e-himart.co.kr/",
 "img": "https://www.e-himart.co.kr/contents/content/upload/event/MC/ntvEventMcBnr_1779152306659.jpg"
+},
+{
+"brand": "이마트",
+"cat": "마트",
+"title": "국산 방어회 반값 19,900원",
+"desc": "창립 33주년 행사, 240g 1팩, 신세계포인트 적립 시 (정상가 39,800원)",
+"start": "2026-12-17",
+"until": "2026-12-20",
+"where": "이마트 매장",
+"link": "https://zdnet.co.kr/view/?no=20261215174355",
+"go": "https://emart.ssg.com/"
+},
+{
+"brand": "이마트",
+"cat": "마트",
+"title": "삼겹살·목심·횡성한우 40% 할인",
+"desc": "창립 33주년 행사, 신세계포인트 적립 시. 브랜드 삼겹살·목심과 횡성축협 한우 대상",
+"start": "2026-12-17",
+"until": "2026-12-23",
+"where": "이마트 매장",
+"link": "https://zdnet.co.kr/view/?no=20261215174355",
+"go": "https://emart.ssg.com/"
+},
+{
+"brand": "이마트",
+"cat": "마트",
+"title": "세제·생리대 등 40여종 3,300원부터",
+"desc": "3,300·6,600·9,900원 균일가로 최소 52% 할인, 신세계포인트 적립 시",
+"start": "2026-12-17",
+"until": "2026-12-23",
+"where": "이마트 매장",
+"link": "https://zdnet.co.kr/view/?no=20261215174355",
+"go": "https://emart.ssg.com/"
+},
+{
+"brand": "이마트",
+"cat": "마트",
+"title": "양배추 3통 3,480원·계란 30구 5,980원",
+"desc": "창립 33주년 행사, 당도선별 감귤 3kg 8,980원·딸기 20% 할인도 함께 진행",
+"start": "2026-12-17",
+"until": "2026-12-23",
+"where": "이마트 매장",
+"link": "https://zdnet.co.kr/view/?no=20261215174355",
+"go": "https://emart.ssg.com/"
+},
+{
+"brand": "이마트",
+"cat": "마트",
+"title": "크리스마스 용품 최대 60% 할인",
+"desc": "행사카드로 결제할 때 적용, 대상 카드는 매장에서 확인",
+"start": "2026-12-17",
+"until": "2026-12-23",
+"where": "이마트 매장",
+"link": "https://www.mydaily.co.kr/page/view/2026121517193177805",
+"go": "https://emart.ssg.com/"
+},
+{
+"brand": "이마트",
+"cat": "마트",
+"title": "올리브유·아보카도유 2개 사면 반값",
+"desc": "직수입 상품 2개 이상 구매 시 50% 할인, e머니 10% 추가 적립",
+"start": "2026-12-17",
+"until": "2026-12-23",
+"where": "이마트 매장",
+"link": "https://www.mydaily.co.kr/page/view/2026121517193177805",
+"go": "https://emart.ssg.com/"
+},
+{
+"brand": "이마트",
+"cat": "마트",
+"title": "순살치킨 파티팩 14,980원·피자 12,980원",
+"desc": "33 순살치킨 파티팩과 미트&스위트 피자(38cm), 신세계포인트 적립 시",
+"start": "2026-12-17",
+"until": "2026-12-23",
+"where": "이마트 매장",
+"link": "https://www.mydaily.co.kr/page/view/2026121517193177805",
+"go": "https://emart.ssg.com/"
+},
+{
+"brand": "배민 · 오븐마루치킨",
+"cat": "치킨",
+"title": "오븐마루 최대 8,000원 할인",
+"desc": "최소 주문 금액과 할인 조건은 앱별로 다름",
+"start": "2026-11-30",
+"until": "2026-12-20",
+"where": "배달의민족 앱",
+"link": "https://www.ovenmaru.com/board/index.php?board=notice_01&page=1&type=view&select=&search=&idx=523",
+"go": "https://www.baemin.com/",
+"img": "https://www.ovenmaru.com/upload/notice_01/2026_11_30/admin_Jbcqy_2026_11_30_11_47_38.jpg"
+},
+{
+"brand": "쿠팡이츠·땡겨요 · 오븐마루치킨",
+"cat": "치킨",
+"title": "오븐마루 최대 4,000원 할인",
+"desc": "최소 주문 금액과 할인 조건은 앱별로 다름",
+"start": "2026-12-01",
+"until": "2026-12-20",
+"where": "쿠팡이츠 앱, 땡겨요 앱",
+"link": "https://www.ovenmaru.com/board/index.php?board=notice_01&page=1&type=view&select=&search=&idx=523",
+"go": "https://www.coupangeats.com/",
+"img": "https://www.ovenmaru.com/upload/notice_01/2026_11_30/admin_Jbcqy_2026_11_30_11_47_38.jpg"
+},
+{
+"brand": "요기요 · 오븐마루치킨",
+"cat": "치킨",
+"title": "오븐마루 최대 4,000원 할인",
+"desc": "최소 주문 금액과 할인 조건은 앱별로 다름",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "요기요 앱",
+"link": "https://www.ovenmaru.com/board/index.php?board=notice_01&page=1&type=view&select=&search=&idx=523",
+"go": "https://www.yogiyo.co.kr/",
+"img": "https://www.ovenmaru.com/upload/notice_01/2026_11_30/admin_Jbcqy_2026_11_30_11_47_38.jpg"
 }
 ]
