@@ -1551,5 +1551,61 @@
 "where": "쿠팡이츠 앱",
 "link": "https://www.techsuda.com/coupangeats-super-eats-festival-wow-members-discount/",
 "go": "https://www.coupangeats.com/"
+},
+{
+"brand": "KFC",
+"cat": "버거",
+"title": "징거버거 3,900원",
+"desc": "정가 5,900원, 1회 2개까지, 다른 쿠폰·제휴 할인 중복 불가, 일부 매장 제외",
+"start": "2026-12-15",
+"until": "2026-12-21",
+"where": "KFC 매장·앱 징거벨오더",
+"link": "https://www.ggilbo.com/news/articleView.html?idxno=1199737",
+"go": "https://www.kfckorea.com/"
+},
+{
+"brand": "이케아",
+"cat": "기타",
+"title": "겨울 세일 최대 80% 할인",
+"desc": "가구·생활용품 약 460개 대상, 할인 태그 상품 한정, 재고 소진 시 조기 종료",
+"start": "2026-11-26",
+"until": "2026-12-22",
+"where": "이케아 매장·온라인몰·앱",
+"link": "https://www.ikea.com/kr/ko/campaigns/winter-sale-pubd9dd51f0/",
+"go": "https://www.ikea.com/kr/ko/",
+"img": "https://www.ikea.com/images/80-11-26-12-22-ekorre-69-900-49-900-c5167f9767b4a005d1081574df3c7eb0.jpg?f=xl"
+},
+{
+"brand": "코지마",
+"cat": "기타",
+"title": "리퍼브 안마의자 최대 85% 할인",
+"desc": "공식 자사몰, 칼더 익스트림·포베오·우디 A급 리퍼브 한정 수량",
+"start": "2026-12-16",
+"until": "2026-12-30",
+"where": "코지마 공식몰",
+"link": "https://view.asiae.co.kr/article/2026121509430678338",
+"go": "https://www.cozyma.com/"
+},
+{
+"brand": "창고43",
+"cat": "기타",
+"title": "인기 와인 2종 약 22% 할인",
+"desc": "매장 식사 고객, 몬테스 알파 6만2천원·엔젤스 쉐어 쉬라즈 7만원",
+"start": "2026-11-01",
+"until": "2026-12-31",
+"where": "창고43 전 매장",
+"link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512120",
+"go": "https://www.changgo43.co.kr/"
+},
+{
+"brand": "롯데하이마트",
+"cat": "기타",
+"title": "LG 대형가전 최대 600만원 할인",
+"desc": "12월 한 달, LG 행사 가전 여러 품목 동시 구매 시, 품목별 할인액 다름",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "롯데하이마트 매장",
+"link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2396991",
+"go": "https://www.e-himart.co.kr/"
 }
 ]
