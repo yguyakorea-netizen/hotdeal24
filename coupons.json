@@ -1496,5 +1496,60 @@
 "where": "오늘의집 앱",
 "link": "https://www.hankooki.com/news/articleView.html?idxno=350763",
 "go": "https://ohou.se/"
+},
+{
+"brand": "공차",
+"cat": "카페",
+"title": "공차데이 토핑 1개 무료",
+"desc": "하루만, 행사 음료 20종 구매 시 펄·알로에·치즈폼 등 7종 중 1개 선택",
+"start": "2026-12-16",
+"until": "2026-12-16",
+"where": "공차 매장",
+"link": "https://www.newstap.co.kr/news/articleView.html?idxno=339920",
+"go": "https://www.gong-cha.co.kr/"
+},
+{
+"brand": "공차 · 카카오페이",
+"cat": "카페",
+"title": "공차 전 메뉴 15% 즉시할인",
+"desc": "카카오페이 굿딜로 결제 시, 횟수·금액 제한 없음",
+"start": "2026-12-22",
+"until": "2026-12-24",
+"where": "공차 매장",
+"link": "https://www.newstap.co.kr/news/articleView.html?idxno=339920",
+"go": "https://www.gong-cha.co.kr/"
+},
+{
+"brand": "본죽 · 카카오톡 선물하기",
+"cat": "기타",
+"title": "동지팥죽 등 모바일 상품권 최대 20% 할인",
+"desc": "동지팥죽·단팥죽·쇠고기듬뿍야채죽·트러플전복죽 4종, 한정 수량 소진 시 종료",
+"start": "2026-12-07",
+"until": "2026-12-27",
+"where": "카카오톡 선물하기",
+"link": "https://www.newstap.co.kr/news/articleView.html?idxno=339904",
+"go": "https://gift.kakao.com/"
+},
+{
+"brand": "쿠팡이츠 · 본죽",
+"cat": "배달",
+"title": "본죽 전 메뉴 3,000원 할인",
+"desc": "본죽·본죽&비빔밥, 선착순 쿠폰 소진 시 종료",
+"start": "2026-12-19",
+"until": "2026-12-20",
+"where": "쿠팡이츠 앱",
+"link": "https://www.newstap.co.kr/news/articleView.html?idxno=339904",
+"go": "https://www.coupangeats.com/"
+},
+{
+"brand": "쿠팡이츠 · 배스킨라빈스",
+"cat": "배달",
+"title": "아이스크림 케이크 20종 특가",
+"desc": "연말맞이 아이스크림 기획전, 할인 금액은 앱에서 확인",
+"start": "2026-12-14",
+"until": "2026-12-20",
+"where": "쿠팡이츠 앱",
+"link": "https://www.techsuda.com/coupangeats-super-eats-festival-wow-members-discount/",
+"go": "https://www.coupangeats.com/"
 }
 ]

@@ -375,5 +375,52 @@
 "where": "탄소공감마일리지 앱",
 "link": "https://www.careyounews.org/news/articleView.html?idxno=13020",
 "go": "https://www.dobong.go.kr/"
+},
+{
+"brand": "알라딘",
+"cat": "무료",
+"title": "퀴즈 참여하면 적립금 1,000원 즉시 지급",
+"desc": "본인 인증 회원 1회, 발급 당일 1만원 이상 도서 구매 시 사용, 마감 변동 가능",
+"start": "2026-12-14",
+"until": "2026-12-31",
+"where": "알라딘",
+"link": "https://www.aladin.co.kr/events/wevent.aspx?EventId=318614",
+"go": "https://www.aladin.co.kr/"
+},
+{
+"brand": "알라딘",
+"cat": "앱테크",
+"title": "앱 접속하면 적립금 1,000원",
+"desc": "광고 푸시 수신 회원 1회, 발급 당일 1만원 이상 구매 시 사용, 마감 변동 가능",
+"start": "2026-11-30",
+"until": "2026-12-31",
+"where": "알라딘 앱",
+"link": "https://www.aladin.co.kr/events/wevent.aspx?EventId=138792",
+"go": "https://www.aladin.co.kr/",
+"img": "https://image.aladin.co.kr/img/events/book/2024/01/savemoney_1000.jpg"
+},
+{
+"brand": "알라딘",
+"cat": "무료",
+"title": "전자책 책장 만들면 적립금 500원 + 1,000명 추첨",
+"desc": "본인 인증 회원, 전자책 전용(5,000원 이상 주문·당일 사용), SNS 공유 시 1,000원 추첨",
+"start": "2026-11-11",
+"until": "2026-12-31",
+"where": "알라딘",
+"link": "https://www.aladin.co.kr/events/wevent.aspx?EventId=316469",
+"go": "https://www.aladin.co.kr/",
+"img": "https://image.aladin.co.kr/img/bn/book/2026/04/m_261111_50days_p.jpg"
+},
+{
+"brand": "알라딘 · 문학동네·난다",
+"cat": "무료",
+"title": "책장 만들어 공유하면 적립금 1,000원 선착순 300명",
+"desc": "가상 책장을 SNS에 올리고 링크 제출, 2027년 2월 10일 지급",
+"start": "2026-12-08",
+"until": "2027-01-31",
+"where": "알라딘",
+"link": "https://www.aladin.co.kr/events/wevent.aspx?EventId=319070",
+"go": "https://www.aladin.co.kr/",
+"img": "https://image.aladin.co.kr/img/bn/book/2026/04/m_261207_mundong_p.jpg"
 }
 ]
