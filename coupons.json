@@ -2717,5 +2717,63 @@
 "where": "배달의민족 앱",
 "link": "https://www.econonews.co.kr/news/articleView.html?idxno=448642",
 "go": "https://www.baemin.com/"
+},
+{
+"brand": "이마트",
+"cat": "마트",
+"title": "라면 최대 33% 할인",
+"desc": "창립 33주년 라면축제, 5개 테마관별 할인율 다름. 인기라면·갓생산라면 테마관은 20일까지",
+"start": "2026-12-17",
+"until": "2026-12-23",
+"where": "이마트 매장",
+"link": "https://www.shinsegaegroupnewsroom.com/e-mart-33rd-anniversary-appreciation-event/",
+"go": "https://emart.ssg.com/",
+"img": "https://images.shinsegaegroupnewsroom.com/wp-content/uploads/2026/12/e-mart-33rd-anniversary-appreciation-event-thumbnail.jpg"
+},
+{
+"brand": "브랜든",
+"cat": "기타",
+"title": "압축 파우치·여행가방 최대 64% 할인",
+"desc": "공식몰 회원 15% 쿠폰(일부 파우치 단품 제외), 여행 파우치 세트·세이프 가방 2개 이상 사면 5% 추가",
+"start": "2026-12-14",
+"until": "2026-12-28",
+"where": "브랜든 공식몰",
+"link": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02706006645678520",
+"go": "https://branden.shop/"
+},
+{
+"brand": "네이버 · 동아제약",
+"cat": "기타",
+"title": "오쏘몰·미니막스 등 최대 76% 할인",
+"desc": "헬시스토어 최대 76%, 검가드·가그린·템포 등 생활용품은 최대 67%. 상품별 할인율 다름",
+"start": "2026-12-10",
+"until": "2026-12-24",
+"where": "네이버 동아제약 브랜드스토어",
+"link": "https://www.thepowernews.co.kr/view.php?ud=202612101031458893de3f0aa1be_7",
+"go": "https://shopping.naver.com/"
+},
+{
+"brand": "토스페이 · KB국민카드",
+"cat": "페이",
+"title": "페이스페이 첫 결제하면 5,000포인트",
+"desc": "KB할인팩 신청 후 KB국민카드로 페이스페이 생애 첫 결제 시",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "토스 앱",
+"link": "https://toss.im/tossfeed/article/tosspay-promotion",
+"go": "https://toss.im/",
+"img": "https://static.toss.im/illusts/img-tosspay-tossfeed.jpg"
+},
+{
+"brand": "토스페이 · 뤼튼",
+"cat": "페이",
+"title": "뤼튼 1,000원 할인",
+"desc": "뤼튼에서 토스페이로 5만원 이상 결제 시",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "뤼튼",
+"link": "https://toss.im/tossfeed/article/tosspay-promotion",
+"go": "https://wrtn.ai/",
+"img": "https://static.toss.im/illusts/img-tosspay-tossfeed.jpg"
 }
 ]
