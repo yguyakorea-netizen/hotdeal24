@@ -2616,5 +2616,61 @@
 "where": "여기어때",
 "link": "https://daily.hankooki.com/news/articleView.html?idxno=1435059",
 "go": "https://www.yeogi.com/"
+},
+{
+"brand": "스타벅스 · 네이버페이",
+"cat": "페이",
+"title": "QR 결제하면 20% 적립 (최대 2,000원)",
+"desc": "매장에서 Npay 머니·포인트로 8,000원 이상 QR 결제 시, 기간 중 1인 1회",
+"start": "2026-12-11",
+"until": "2026-12-31",
+"where": "스타벅스 매장 (네이버페이 QR)",
+"link": "https://www.segye.com/newsView/20261213504690",
+"go": "https://www.starbucks.co.kr/"
+},
+{
+"brand": "스타벅스 · 네이버페이",
+"cat": "카페",
+"title": "제조 음료 20% 할인쿠폰",
+"desc": "네이버페이 앱 현장결제 쿠폰함에서 다운로드, 1인 1회·한정 수량",
+"start": "2026-12-11",
+"until": "2026-12-31",
+"where": "스타벅스 매장 (네이버페이 앱 쿠폰)",
+"link": "https://www.segye.com/newsView/20261213504690",
+"go": "https://www.starbucks.co.kr/"
+},
+{
+"brand": "네이버플러스 스토어 · 스타벅스",
+"cat": "카페",
+"title": "모바일 상품권 최대 10% 할인 + 아메리카노 1+1 쿠폰",
+"desc": "행사 대상 스타벅스 모바일 상품권 구매 고객, 선착순",
+"start": "2026-12-11",
+"until": "2026-12-25",
+"where": "네이버플러스 스토어",
+"link": "https://www.segye.com/newsView/20261213504690",
+"go": "https://shopping.naver.com/"
+},
+{
+"brand": "네이버플러스 스토어 · 스타벅스",
+"cat": "카페",
+"title": "각인 텀블러 사면 음료쿠폰 2장",
+"desc": "네이버 단독 각인 텀블러 구매 시 에코 텀블러 음료쿠폰 2매+쇼핑백 증정",
+"start": "2026-12-11",
+"until": "2026-12-31",
+"where": "네이버플러스 스토어",
+"link": "https://www.segye.com/newsView/20261213504690",
+"go": "https://shopping.naver.com/"
+},
+{
+"brand": "공영쇼핑",
+"cat": "기타",
+"title": "첫 구매 10% 웰컴쿠폰 2장 (최대 1만원)",
+"desc": "온라인몰 구매 이력 없는 고객, 앱에서 발급·3만원 이상 단일 상품, 조기종료 가능",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "공영쇼핑 앱·온라인몰",
+"link": "https://www.gongyoungshop.kr/event/selectEventDetail.do?eventNo=2032",
+"go": "https://www.gongyoungshop.kr/",
+"img": "https://img.publichs.com/ECMCFO/img/fo/event/2026/1201002/visual.jpg"
 }
 ]
