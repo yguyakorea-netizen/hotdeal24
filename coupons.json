@@ -2322,5 +2322,60 @@
 "where": "G마켓·옥션",
 "link": "https://www.newstap.co.kr/news/articleView.html?idxno=340122",
 "go": "https://www.gmarket.co.kr/"
+},
+{
+"brand": "세븐일레븐",
+"cat": "편의점",
+"title": "와인·위스키 173종 최대 40% 할인",
+"desc": "글렌모렌지 12년 등 2종은 토스페이·네이버페이·삼성·하나·우리·농협카드 결제 시 40%, 나머지 171종은 20~30%",
+"start": "2026-12-16",
+"until": "2026-12-31",
+"where": "세븐일레븐 매장",
+"link": "https://view.asiae.co.kr/article/2026121608125735821",
+"go": "https://www.7-eleven.co.kr/"
+},
+{
+"brand": "KFC",
+"cat": "치킨",
+"title": "핫윙 6조각 5,900원",
+"desc": "한 조각 약 990원, 매장·앱 징거벨 주문, 인천공항T1·에버랜드·코엑스몰·인스파이어점 제외",
+"start": "2026-12-08",
+"until": "2027-01-04",
+"where": "KFC 매장·앱",
+"link": "https://www.newstap.co.kr/news/articleView.html?idxno=339297",
+"go": "https://www.kfckorea.com/"
+},
+{
+"brand": "크린랩몰",
+"cat": "마트",
+"title": "주방·생활용품 150여종 최대 70% 할인",
+"desc": "크린장갑·지퍼백·물티슈 등, 카카오톡 플러스친구는 10% 쿠폰 추가",
+"start": "2026-12-16",
+"until": "2026-12-31",
+"where": "크린랩몰",
+"link": "https://www.newstap.co.kr/news/articleView.html?idxno=340194",
+"go": "https://m.cleanlabmall.co.kr/"
+},
+{
+"brand": "시디즈",
+"cat": "기타",
+"title": "날마다 바뀌는 의자 할인쿠폰 (일부 40%)",
+"desc": "공식몰 어드벤트 캘린더, 로그인 회원 대상, 쿠폰은 받은 당일만 사용, 스테포·펑거스 40% 쿠폰",
+"start": "2026-12-15",
+"until": "2026-12-25",
+"where": "시디즈 공식몰",
+"link": "https://www.newstap.co.kr/news/articleView.html?idxno=340042",
+"go": "https://www.sidiz.com/"
+},
+{
+"brand": "11번가 · 하나투어",
+"cat": "기타",
+"title": "해외 패키지 10% 할인 (최대 3만원)",
+"desc": "KB카드 결제 10%(최대 3만원) 또는 카카오페이 5%(최대 20만원), 나트랑 5일 29만원대부터",
+"start": "2026-12-15",
+"until": "2026-12-17",
+"where": "11번가",
+"link": "https://www.hankooki.com/news/articleView.html?idxno=350865",
+"go": "https://www.11st.co.kr/"
 }
 ]

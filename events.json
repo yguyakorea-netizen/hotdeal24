@@ -640,5 +640,40 @@
 "where": "베베숲 공식 홈페이지",
 "link": "https://www.dailian.co.kr/news/view/1726244/%EB%B2%A0%EB%B2%A0%EC%88%B2-%EA%B3%B5%EC%8B%9D-%EC%84%9C%ED%8F%AC%ED%84%B0%EC%A6%88-%EC%83%88%EB%8B%A8%EC%9E%A52027%EB%85%84-2026",
 "go": "https://m.gmarket.co.kr/n/brandshop/bebesup"
+},
+{
+"brand": "국민연금공단",
+"cat": "응모",
+"title": "초성 퀴즈 맞히면 커피 기프티콘 15명 추첨",
+"desc": "웹진 206호 초성 퀴즈, 발표 12월 31일, 웹진 이벤트끼리 중복 당첨 불가",
+"start": "2026-11-09",
+"until": "2026-12-25",
+"where": "국민연금 웹진",
+"link": "https://www.npswebzine.kr/html/vol206/event-02.php",
+"go": "https://www.npswebzine.kr/"
+},
+{
+"brand": "크린랩몰",
+"cat": "출석",
+"title": "출석체크하면 최대 2,000포인트",
+"desc": "행사 기간 출석일수에 따라 차등 지급",
+"start": "2026-12-16",
+"until": "2026-12-31",
+"where": "크린랩몰",
+"link": "https://www.newstap.co.kr/news/articleView.html?idxno=340194",
+"go": "https://m.cleanlabmall.co.kr/ASP/Event/Attend.asp",
+"img": "https://m.cleanlabmall.co.kr/Upload/Attend/01_MobileImage_23.jpg"
+},
+{
+"brand": "레고랜드",
+"cat": "응모",
+"title": "선착순 1,000명 추첨권 (연간이용권·레고)",
+"desc": "주말·공휴일 입장객 선착순 1,000명, 입장권 별도 구매",
+"start": "2026-11-20",
+"until": "2026-12-27",
+"where": "레고랜드 코리아(춘천)",
+"link": "https://www.legoland.kr/en/things-to-do/seasonal-event/christmas-at-legoland/",
+"go": "https://www.legoland.kr/",
+"img": "https://www.legoland.kr/media/po3c0144/img_2606.jpg?format=jpg"
 }
 ]
