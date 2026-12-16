@@ -64,7 +64,7 @@ def page(title, desc, path, body, og_img='', ld=None):
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css"><style>{CSS}</style>{lds}</head>
 <body><header class="top"><div class="wrap"><a href="/">핫딜다모아<span>24</span></a></div></header>
 <main class="wrap">{body}
-<p class="note">가격·재고·배송비는 판매처 사정으로 바뀔 수 있으니 구매 전 꼭 확인해주세요. 이 사이트의 구매 링크는 쿠팡 파트너스·애드픽 등 제휴 링크로, 구매 시 운영자가 수수료를 받을 수 있어요. 이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+<p class="note">가격·재고·배송비는 판매처 사정으로 바뀔 수 있으니 구매 전 꼭 확인해주세요. 이 사이트의 구매 링크는 쿠팡 파트너스·애드픽 등 제휴 링크로, 구매 시 운영자가 수수료를 받을 수 있어요. 이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. <a href="/privacy.html">개인정보처리방침</a></p>
 </main></body></html>
 """
 
@@ -106,6 +106,7 @@ def main():
         os.makedirs(folder)
 
     urls = [(f'{SITE}/', today, '1.0')]
+    urls.append((f'{SITE}/privacy.html', today, '0.3'))
     for k, d in items:
         price, orig = int(d.get('price') or 0), d.get('orig')
         h = history(d, by_link)
