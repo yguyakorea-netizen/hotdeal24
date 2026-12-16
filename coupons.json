@@ -2506,5 +2506,115 @@
 "where": "CGV 매점",
 "link": "https://www.ytn.co.kr/_ln/0106_202612151010598721",
 "go": "https://www.cgv.co.kr/"
+},
+{
+"brand": "쿠쿠",
+"cat": "기타",
+"title": "밥솥·인덕션·청소기 최대 73% 할인",
+"desc": "쿠쿠몰 연말감사제, 단독 특가 5% 쿠폰·앱 설치 2만 포인트 별도",
+"start": "2026-12-11",
+"until": "2026-12-30",
+"where": "쿠쿠몰",
+"link": "https://www.newstap.co.kr/news/articleView.html?idxno=339803",
+"go": "https://www.cuckoo.co.kr/"
+},
+{
+"brand": "11번가 · 할리스·파스쿠찌",
+"cat": "카페",
+"title": "할리스 22%·파스쿠찌 케이크 26% 할인",
+"desc": "E쿠폰 핫딜, 최대 할인율 기준이며 상품마다 다름",
+"start": "2026-12-11",
+"until": "2026-12-31",
+"where": "11번가",
+"link": "https://www.newspim.com/news/view/20261211000060",
+"go": "https://www.11st.co.kr/"
+},
+{
+"brand": "11번가 · 매드포갈릭·CJ푸드빌",
+"cat": "기타",
+"title": "매드포갈릭 세트 최대 20% 할인",
+"desc": "E쿠폰 핫딜, 파스타·피자 세트 대상. CJ푸드빌 기프트카드는 10% 할인",
+"start": "2026-12-11",
+"until": "2026-12-31",
+"where": "11번가",
+"link": "https://www.newspim.com/news/view/20261211000060",
+"go": "https://www.11st.co.kr/"
+},
+{
+"brand": "11번가 · 밀리의서재",
+"cat": "구독",
+"title": "밀리의서재 1년 구독권 30% 할인",
+"desc": "E쿠폰 핫딜, 전자책 12개월 구독권 대상",
+"start": "2026-12-11",
+"until": "2026-12-31",
+"where": "11번가",
+"link": "https://www.newspim.com/news/view/20261211000060",
+"go": "https://www.11st.co.kr/"
+},
+{
+"brand": "11번가 · 공항 라운지",
+"cat": "기타",
+"title": "공항 라운지 이용권 최대 47% 할인",
+"desc": "E쿠폰 핫딜, 인천·김포·김해 국제선 라운지 대상",
+"start": "2026-12-11",
+"until": "2026-12-31",
+"where": "11번가",
+"link": "https://www.newspim.com/news/view/20261211000060",
+"go": "https://www.11st.co.kr/"
+},
+{
+"brand": "더샘",
+"cat": "기타",
+"title": "샘데이 컨실러·크림 최대 50% 할인",
+"desc": "펜 컨실러·아이크림 기획세트 등 50%, 틴트·쿠션 30%, 품목별 10~50%",
+"start": "2026-12-16",
+"until": "2026-12-20",
+"where": "더샘 매장·공식몰",
+"link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322202",
+"go": "https://www.thesaemcosmetic.com/"
+},
+{
+"brand": "일룸",
+"cat": "기타",
+"title": "책상 '뉴트' 사면 최대 12% 적립",
+"desc": "150만원 이상 5%~300만원 이상 12% 포인트, 300만원 이상은 최대 105만원 상당 제품 사은품도 선택 가능, 통합회원 대상",
+"start": "2026-11-28",
+"until": "2027-01-25",
+"where": "일룸 오프라인 매장",
+"link": "https://www.insight.co.kr/news/583854",
+"go": "https://www.iloom.com/"
+},
+{
+"brand": "신세계V",
+"cat": "기타",
+"title": "뷰티 최대 55% 할인 + 10% 쿠폰",
+"desc": "뷰티 베스트 어워즈, 쿠폰·할인율은 브랜드별로 다름",
+"start": "2026-12-11",
+"until": "2026-12-31",
+"where": "신세계V",
+"link": "https://daily.hankooki.com/news/articleView.html?idxno=1434604",
+"go": "https://www.sivillage.com/"
+},
+{
+"brand": "오늘의집",
+"cat": "기타",
+"title": "선물하면 최대 12,000포인트 페이백",
+"desc": "선물하기로 2만원 이상 실결제 시, 선착순",
+"start": "2026-12-14",
+"until": "2026-12-30",
+"where": "오늘의집",
+"link": "https://daily.hankooki.com/news/articleView.html?idxno=1435059",
+"go": "https://ohou.se/"
+},
+{
+"brand": "여기어때 · 돗토리현",
+"cat": "기타",
+"title": "일본 돗토리 숙소 최대 10만원 할인",
+"desc": "숙소 1만5천~10만원·항공권 2만원 할인 쿠폰팩, 지역·금액별로 다름",
+"start": "2026-12-14",
+"until": "2027-03-31",
+"where": "여기어때",
+"link": "https://daily.hankooki.com/news/articleView.html?idxno=1435059",
+"go": "https://www.yeogi.com/"
 }
 ]
