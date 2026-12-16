@@ -594,5 +594,51 @@
 "link": "https://sktmembership.tworld.co.kr/mps/pc-bff/program/tday.do",
 "go": "https://sktmembership.tworld.co.kr/",
 "img": "https://cdn.sktmembership.co.kr/mps.app/tday/202611/1795342736800.jpg"
+},
+{
+"brand": "이마트",
+"cat": "무료",
+"title": "앱 룰렛 할인쿠폰 매일 선착순 2만명",
+"desc": "이마트 앱 룰렛 참여, 10만명에게는 3일간 쓸 수 있는 e머니 지급 (금액은 앱에서 확인)",
+"start": "2026-12-17",
+"until": "2026-12-23",
+"where": "이마트 앱",
+"link": "https://www.shinsegaegroupnewsroom.com/e-mart-33rd-anniversary-appreciation-event/",
+"go": "https://emart.ssg.com/",
+"img": "https://images.shinsegaegroupnewsroom.com/wp-content/uploads/2026/12/e-mart-33rd-anniversary-appreciation-event-thumbnail.jpg"
+},
+{
+"brand": "이마트",
+"cat": "응모",
+"title": "라면 사고 스탬프 모으면 이마티콘 7천여명 추첨",
+"desc": "라면축제 테마관 상품 구매 시 앱 스탬프 적립, 개수에 따라 e머니 1천점~이마티콘 1만원 추첨",
+"start": "2026-12-17",
+"until": "2026-12-23",
+"where": "이마트 매장·앱",
+"link": "https://www.shinsegaegroupnewsroom.com/e-mart-33rd-anniversary-appreciation-event/",
+"go": "https://emart.ssg.com/",
+"img": "https://images.shinsegaegroupnewsroom.com/wp-content/uploads/2026/12/e-mart-33rd-anniversary-appreciation-event-thumbnail.jpg"
+},
+{
+"brand": "그립",
+"cat": "출석",
+"title": "7일 연속 참여하면 1만원 상당 리워드",
+"desc": "온라인 트리 만들기 이벤트, 3일 이상 참여하면 추첨으로 3,000원 상당 리워드",
+"start": "2026-12-14",
+"until": "2027-01-03",
+"where": "그립 앱",
+"link": "https://www.newstap.co.kr/news/articleView.html?idxno=339935",
+"go": "https://www.grip.show/"
+},
+{
+"brand": "베베숲",
+"cat": "체험단",
+"title": "육아용품 받는 서포터즈 200명 모집",
+"desc": "양육자·임신 8개월 이상 예비맘 대상, 블로그 100명·인스타 100명, 내년 1~6월 매달 미션 제품 제공",
+"start": "2026-12-14",
+"until": "2026-12-20",
+"where": "베베숲 공식 홈페이지",
+"link": "https://www.dailian.co.kr/news/view/1726244/%EB%B2%A0%EB%B2%A0%EC%88%B2-%EA%B3%B5%EC%8B%9D-%EC%84%9C%ED%8F%AC%ED%84%B0%EC%A6%88-%EC%83%88%EB%8B%A8%EC%9E%A52027%EB%85%84-2026",
+"go": "https://m.gmarket.co.kr/n/brandshop/bebesup"
 }
 ]
