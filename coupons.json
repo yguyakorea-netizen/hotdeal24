@@ -1,5 +1,75 @@
 [
 {
+"brand": "배스킨라빈스",
+"cat": "기타",
+"title": "싱글레귤러 1+1 (오늘까지)",
+"desc": "길리안 헤이즐넛 프랄린 맛을 골라야 적용, 이 맛을 담은 파인트는 2,000원 할인, 다른 할인과 중복 불가",
+"start": "2026-12-07",
+"until": "2026-12-17",
+"where": "배스킨라빈스 매장",
+"link": "https://www.baskinrobbins.co.kr/play/event/view.php?seq=671&category=ALL",
+"go": "https://www.baskinrobbins.co.kr/",
+"img": "https://www.baskinrobbins.co.kr/upload/ckeditor/9243ccebe1ca56a805c5d23e42ac640a.png"
+},
+{
+"brand": "SKT T멤버십 · 배스킨라빈스",
+"cat": "기타",
+"title": "쿼터 아이스크림 7,000원 할인",
+"desc": "T멤버십 VIP 선착순 3만 명, 앱 VIP PICK에서 쿠폰 받아 매장 사용, 다른 할인과 중복 불가",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "배스킨라빈스 매장",
+"link": "https://www.baskinrobbins.co.kr/play/event/view.php?seq=661&category=ALL",
+"go": "https://www.baskinrobbins.co.kr/",
+"img": "https://www.baskinrobbins.co.kr/upload/ckeditor/0931962d8bf618f2e2bb4b07a2061a4f.jpg"
+},
+{
+"brand": "배스킨라빈스 · 삼성카드",
+"cat": "기타",
+"title": "18,500원 이상 2,000원 할인",
+"desc": "모니모 앱에서 LINK 연결 후 쿠폰 제시, 삼성 개인 신용카드 결제, 기간 내 1회",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "배스킨라빈스 매장",
+"link": "https://www.baskinrobbins.co.kr/play/event/view.php?seq=666&category=ALL",
+"go": "https://www.baskinrobbins.co.kr/",
+"img": "https://www.baskinrobbins.co.kr/upload/ckeditor/58449c7c1f55a8c306876e5a5bb6a818.png"
+},
+{
+"brand": "배스킨라빈스",
+"cat": "기타",
+"title": "600원 추가하면 더블주니어로 업그레이드",
+"desc": "이달의 맛을 고르고 싱글레귤러 주문 시, 일부 매장 제외",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "배스킨라빈스 매장",
+"link": "https://www.baskinrobbins.co.kr/play/event/view.php?seq=664&category=ALL",
+"go": "https://www.baskinrobbins.co.kr/",
+"img": "https://www.baskinrobbins.co.kr/upload/ckeditor/9a68697384f2cd8d508af3b0f491eda4.jpg"
+},
+{
+"brand": "11번가 · 구글플레이",
+"cat": "기타",
+"title": "구글플레이 기프트코드 8% 할인",
+"desc": "1만·3만·5만·10만원권 대상, 11번가 연말 E쿠폰 핫딜",
+"start": "2026-12-11",
+"until": "2026-12-31",
+"where": "11번가",
+"link": "https://www.slist.kr/news/articleView.html?idxno=788944",
+"go": "https://www.11st.co.kr/"
+},
+{
+"brand": "11번가 · 대한항공·진에어",
+"cat": "기타",
+"title": "기내면세점 상품권 최대 15% 할인",
+"desc": "항공사별 온라인 기내면세점 전용 모바일 상품권, 11번가 연말 E쿠폰 핫딜",
+"start": "2026-12-11",
+"until": "2026-12-31",
+"where": "11번가",
+"link": "https://www.slist.kr/news/articleView.html?idxno=788944",
+"go": "https://www.11st.co.kr/"
+},
+{
 "brand": "메가MGC커피",
 "cat": "카페",
 "title": "겨울 신메뉴 300원 할인",
