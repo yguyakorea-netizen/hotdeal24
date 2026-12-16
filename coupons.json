@@ -2853,5 +2853,38 @@
 "where": "롯데홈쇼핑 방송",
 "link": "https://hankyung.com/article/2026121627561",
 "go": "https://www.lotteimall.com/"
+},
+{
+"brand": "배민 · 또래오래",
+"cat": "치킨",
+"title": "추억의 통닭 반마리 900원",
+"desc": "단짠치킨·갈반핫반 주문할 때 추가 구매 가격, 참여 매장 한정·재고 따라 조기 종료",
+"start": "2026-12-14",
+"until": "2026-12-20",
+"where": "배달의민족 앱",
+"link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317853",
+"go": "https://www.baemin.com/"
+},
+{
+"brand": "인벤게임즈",
+"cat": "기타",
+"title": "PC게임 크리스마스 할인 + 쿠폰",
+"desc": "인기 게임 코드 할인, 게임마다 할인율·기간 다름",
+"start": "2026-12-17",
+"until": "2026-12-31",
+"where": "인벤게임즈",
+"link": "https://www.inven.co.kr/webzine/news/?news=324554",
+"go": "https://www.inven.co.kr/"
+},
+{
+"brand": "닌텐도 스위치 · CFK",
+"cat": "기타",
+"title": "스위치 게임 겨울 할인",
+"desc": "정령의 기사단·모노크롬 월드 등 CFK 게임 대상, 스팀판은 12/18~1/5 할인",
+"start": "2026-12-17",
+"until": "2027-01-11",
+"where": "닌텐도 e숍",
+"link": "https://www.inven.co.kr/webzine/news/?news=324609",
+"go": "https://www.cfk.kr/"
 }
 ]
