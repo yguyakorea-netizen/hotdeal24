@@ -1,5 +1,17 @@
 [
 {
+"brand": "삼성전자 갤럭시",
+"cat": "무료",
+"title": "매장 체험하면 올리브영 5,000원권",
+"desc": "숏폼 2편 보고 스마트 스위치 체험 후 응모 · 매일 선착순(월~목 500명, 금~일 1,000명) · 만 14세 이상 · 번호당 1회",
+"start": "2026-11-01",
+"until": "2026-12-31",
+"where": "삼성스토어 등 갤럭시 체험 매장",
+"link": "https://www.samsung.com/sec/event/galaxy-suneung-2026/promotion/",
+"go": "https://www.samsung.com/sec/",
+"img": "https://images.samsung.com/kdp/seo/312965/cd3abe48-654a-4647-a811-127b5b85490c.jpg"
+},
+{
 "brand": "함평군 · 함평 겨울빛축제",
 "cat": "응모",
 "title": "영수증 3만원 모으면 꽝 없는 뽑기 + 순금 추첨",

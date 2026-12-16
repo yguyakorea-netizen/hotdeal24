@@ -1,5 +1,50 @@
 [
 {
+"brand": "메가MGC커피",
+"cat": "카페",
+"title": "겨울 신메뉴 300원 할인",
+"desc": "24일부터 7일간 · 키오스크·메가오더로 겨울 신메뉴 단품 주문 시",
+"start": "2026-12-24",
+"until": "2026-12-30",
+"where": "메가MGC커피 매장 키오스크·앱 메가오더",
+"link": "https://cooknchefnews.com/news/view/1065576984451755",
+"go": "https://www.mega-mgccoffee.com/"
+},
+{
+"brand": "신라면세점 · 토스페이",
+"cat": "페이",
+"title": "토스페이 결제 최대 3만원 즉시할인",
+"desc": "20만원 이상 1만5천원, 40만원 이상 3만원 · ID당 1회 · 예산 소진 시 조기 종료",
+"start": "2026-12-16",
+"until": "2026-12-28",
+"where": "신라인터넷면세점",
+"link": "https://m.shilladfs.com/estore/kr/ko/event/eventView?affl_id=903165&XAREA=EC-KR-MO-MIN-TBBN&type=&nation=kr&base_store=kr&master_id=&_id=635",
+"go": "https://www.shilladfs.com/"
+},
+{
+"brand": "신라면세점 · 삼성카드",
+"cat": "페이",
+"title": "삼성카드 최대 4만원 할인",
+"desc": "토스페이에서 삼성 개인신용카드 선택 · 15만원 1만원~65만원 4만원 결제일 할인 · 1회 · 토스페이 할인과 중복 가능",
+"start": "2026-12-16",
+"until": "2026-12-21",
+"where": "신라인터넷면세점",
+"link": "https://m.shilladfs.com/estore/kr/ko/event/eventView?affl_id=903165&XAREA=EC-KR-MO-MIN-TBBN&type=&nation=kr&base_store=kr&master_id=&_id=635",
+"go": "https://www.shilladfs.com/"
+},
+{
+"brand": "삼성전자 · 수험생",
+"cat": "기타",
+"title": "갤럭시 버즈4 30% 할인쿠폰",
+"desc": "2006~2008년생이 Z폴드8·플립8·S26 등 대상 폰을 12월 31일까지 새로 구매·개통하면 1장 · 삼성닷컴 앱 신청",
+"start": "2026-11-01",
+"until": "2026-12-31",
+"where": "삼성닷컴 앱",
+"link": "https://www.samsung.com/sec/event/galaxy-suneung-2026/promotion/",
+"go": "https://www.samsung.com/sec/",
+"img": "https://images.samsung.com/kdp/seo/312965/cd3abe48-654a-4647-a811-127b5b85490c.jpg"
+},
+{
 "brand": "이마트24",
 "cat": "편의점",
 "title": "소주한잔 26도 2병 29,800원",
