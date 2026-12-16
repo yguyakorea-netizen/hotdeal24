@@ -697,5 +697,41 @@
 "where": "CGV 홈페이지·앱",
 "link": "https://www.slist.kr/news/articleView.html?idxno=789834",
 "go": "https://www.cgv.co.kr/"
+},
+{
+"brand": "하나은행",
+"cat": "무료",
+"title": "매주 뽑기로 투썸 떠먹는 스초생 300명",
+"desc": "꽝 없는 뽑기 주 1회·최대 3회, 랜덤 캐시·운세 쿠폰도, 만 14세 이상 하나원큐 놀이터 구독·돈통 보유 고객",
+"start": "2026-12-07",
+"until": "2026-12-27",
+"where": "하나원큐 앱",
+"link": "https://m.kebhana.com/cont/event/new/event01/1529591_152465.jsp",
+"go": "https://www.kebhana.com/",
+"img": "https://m.kebhana.com/cont/hidden/images/event/1529591_top.jpg"
+},
+{
+"brand": "하나은행",
+"cat": "출석",
+"title": "출석 도장 찍으면 이디야 씨앗호떡 750명 추첨",
+"desc": "도장이 많을수록 당첨 확률 상승, 만 14세 이상 하나원큐 놀이터 구독 고객",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "하나원큐 앱",
+"link": "https://m.kebhana.com/cont/event/new/event01/1529761_152465.jsp",
+"go": "https://www.kebhana.com/",
+"img": "https://m.kebhana.com/cont/hidden/images/event/1529761_img01.jpg"
+},
+{
+"brand": "하나은행",
+"cat": "앱테크",
+"title": "동전 찾으면 랜덤 캐시 2~10,000원",
+"desc": "1인 1회·선착순 30만 명(소진 시 미적립), CU 5,000원권 20명 추첨, 만 14세 이상 돈통 보유 고객",
+"start": "2026-11-27",
+"until": "2026-12-23",
+"where": "하나원큐 앱",
+"link": "https://m.kebhana.com/cont/event/new/event01/1529792_152465.jsp",
+"go": "https://www.kebhana.com/",
+"img": "https://m.kebhana.com/cont/hidden/images/event/1529792_top.jpg"
 }
 ]
