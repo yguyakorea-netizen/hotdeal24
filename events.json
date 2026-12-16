@@ -756,5 +756,27 @@
 "where": "버거킹 매장",
 "link": "https://www.slist.kr/news/articleView.html?idxno=790098",
 "go": "https://www.burgerking.co.kr/"
+},
+{
+"brand": "코웨이",
+"cat": "응모",
+"title": "제품 추천 설문하면 메가커피 2,026명 추첨",
+"desc": "설문으로 제품을 추천받은 회원 대상, 아메리카노 쿠폰 추첨",
+"start": "2026-12-07",
+"until": "2026-12-29",
+"where": "코웨이닷컴",
+"link": "https://www.nextdaily.co.kr/news/articleView.html?idxno=255754",
+"go": "https://www.coway.com/"
+},
+{
+"brand": "매일유업",
+"cat": "기타",
+"title": "하트밀 굿즈 인증하면 전원 기프티콘",
+"desc": "뜨개 키트(19,900원) 구매 후 개인 SNS에 인증사진, 수익금은 희귀질환 환아 지원",
+"start": "2026-12-02",
+"until": "2027-02-28",
+"where": "매일다이렉트, 네이버 직영스토어",
+"link": "https://www.insight.co.kr/news/584433",
+"go": "https://direct.maeil.com/"
 }
 ]

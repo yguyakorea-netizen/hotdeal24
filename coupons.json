@@ -2775,5 +2775,83 @@
 "link": "https://toss.im/tossfeed/article/tosspay-promotion",
 "go": "https://wrtn.ai/",
 "img": "https://static.toss.im/illusts/img-tosspay-tossfeed.jpg"
+},
+{
+"brand": "쓱7클럽 · 티빙",
+"cat": "구독",
+"title": "첫 달 3,900원 내면 티빙 2개월 무료",
+"desc": "티빙형 첫 유료가입 후 무료 혜택 신청, 4개월차부터 월 3,900원 자동결제",
+"start": "2026-12-07",
+"until": "2026-12-31",
+"where": "SSG닷컴",
+"link": "https://event.ssg.com/eventDetail.ssg?nevntId=1000000021654&domainSiteNo=6005",
+"go": "https://www.ssg.com/",
+"img": "https://sui.ssgcdn.com/ui/common/img/promotion/2026/260416_ssg7club_gate_tving/img01.jpg?t=12081436"
+},
+{
+"brand": "엘포인트 · 롯데백화점몰",
+"cat": "기타",
+"title": "엘포인트 앱 거쳐 사면 2% 적립",
+"desc": "행사 상품 대상, 앱에서 연결 후 30분 안에 결제. 첫 구매 5만원 이상이면 1,000포인트 추가",
+"start": "2026-12-07",
+"until": "2026-12-31",
+"where": "엘포인트 앱 롯데백화점 탭",
+"link": "https://www.newspim.com/news/view/20261207000070",
+"go": "https://www.lpoint.com/"
+},
+{
+"brand": "신세계몰",
+"cat": "기타",
+"title": "12월 구매액 5% 추가 적립 (최대 5만원)",
+"desc": "앱에서 혜택 알림 설정하고 적립 신청해야 적용",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "신세계몰 앱",
+"link": "https://www.hankooki.com/news/articleView.html?idxno=349891",
+"go": "https://shinsegaemall.ssg.com/"
+},
+{
+"brand": "코웨이",
+"cat": "기타",
+"title": "아이콘 프로·얼음정수기 렌탈료 최대 12개월 반값",
+"desc": "정수기 신규 렌탈 대상, 첫 이용 고객은 할인 3개월 추가",
+"start": "2026-12-07",
+"until": "2026-12-29",
+"where": "코웨이닷컴",
+"link": "https://view.asiae.co.kr/article/2026120709322053522",
+"go": "https://www.coway.com/"
+},
+{
+"brand": "코웨이",
+"cat": "기타",
+"title": "타사 정수기 쓰면 렌탈료 10% + 최대 24만원 할인",
+"desc": "타사 정수기 이용 고객이 신규 렌탈할 때, 추가 할인은 1년간 적용",
+"start": "2026-12-07",
+"until": "2026-12-29",
+"where": "코웨이닷컴",
+"link": "https://view.asiae.co.kr/article/2026120709322053522",
+"go": "https://www.coway.com/"
+},
+{
+"brand": "롯데마트 보틀벙커",
+"cat": "마트",
+"title": "와인 쿠폰 랜덤 지급, 최대 5만원 할인",
+"desc": "앱 고객 대상 6종 중 1종 무작위, 구매 금액대별 1,000원~5만원. 양주·맥주·전통주 제외",
+"start": "2026-12-23",
+"until": "2026-12-27",
+"where": "보틀벙커",
+"link": "https://view.asiae.co.kr/article/2026121416294416790",
+"go": "https://www.lottemart.com/"
+},
+{
+"brand": "롯데홈쇼핑",
+"cat": "기타",
+"title": "겨울 아우터·캐시미어 최대 50% 할인",
+"desc": "엘쇼 특집 방송, 19일 밤 10시 30분부터 180분간",
+"start": "2026-12-19",
+"until": "2026-12-19",
+"where": "롯데홈쇼핑 방송",
+"link": "https://hankyung.com/article/2026121627561",
+"go": "https://www.lotteimall.com/"
 }
 ]
