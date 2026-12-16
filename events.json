@@ -675,5 +675,27 @@
 "link": "https://www.legoland.kr/en/things-to-do/seasonal-event/christmas-at-legoland/",
 "go": "https://www.legoland.kr/",
 "img": "https://www.legoland.kr/media/po3c0144/img_2606.jpg?format=jpg"
+},
+{
+"brand": "CGV",
+"cat": "응모",
+"title": "극장 추억 사연 쓰면 씨네드쉐프 관람권 추첨",
+"desc": "30주년 사연 공모, 당첨 인원·응모 방법은 CGV 홈페이지·앱 확인",
+"start": "2026-12-15",
+"until": "2026-12-31",
+"where": "CGV 홈페이지·앱",
+"link": "https://www.slist.kr/news/articleView.html?idxno=789834",
+"go": "https://www.cgv.co.kr/"
+},
+{
+"brand": "CGV",
+"cat": "응모",
+"title": "30주년 한정판 티켓 굿즈(TTT) 추첨",
+"desc": "이벤트 응모 후 12월 20일에 영화를 본 고객 대상 추첨, 3,000장 한정 제작",
+"start": "2026-12-15",
+"until": "2026-12-20",
+"where": "CGV 홈페이지·앱",
+"link": "https://www.slist.kr/news/articleView.html?idxno=789834",
+"go": "https://www.cgv.co.kr/"
 }
 ]
