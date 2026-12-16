@@ -1,5 +1,65 @@
 [
 {
+"brand": "맘스터치 · 땡겨요",
+"cat": "버거",
+"title": "맘스터치 3,000원 할인",
+"desc": "땡겨요에서 18,400원 이상 주문 시",
+"start": "2026-12-14",
+"until": "2026-12-27",
+"where": "땡겨요 앱",
+"link": "https://xn--sy2bt91c.com/%EC%9D%B4%EB%B2%A4%ED%8A%B8/%EB%A7%98%EC%8A%A4%ED%84%B0%EC%B9%98/1151",
+"go": "https://www.ddangyo.com/",
+"img": "https://momstouch.co.kr/upload_file/promotion_info/1797295261-AJWPN.png"
+},
+{
+"brand": "SKT T멤버십 · 폴 바셋",
+"cat": "카페",
+"title": "딸기 라떼·시그니처 커피 50% 할인 (23일 하루)",
+"desc": "T멤버십 전 등급, 할인·적립 중 선택, 1회 최대 2잔, 오전 9시~밤 11시 59분 매직 바코드 사용",
+"start": "2026-12-23",
+"until": "2026-12-23",
+"where": "폴 바셋 매장",
+"link": "https://sktmembership.tworld.co.kr/mps/pc-bff/program/tday.do",
+"go": "https://sktmembership.tworld.co.kr/",
+"img": "https://cdn.sktmembership.co.kr/mps.app/tday/202611/1795754622558.jpg"
+},
+{
+"brand": "SKT T멤버십 · 파스쿠찌",
+"cat": "베이커리",
+"title": "VIP 홀케이크 40% 할인",
+"desc": "T멤버십 VIP 전용, 오후 5시~밤 12시, 세부 조건은 파스쿠찌 공지 확인",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "파스쿠찌 매장",
+"link": "https://xn--sy2bt91c.com/%EC%9D%B4%EB%B2%A4%ED%8A%B8/%ED%8C%8C%EC%8A%A4%EC%BF%A0%EC%B0%8C/1084",
+"go": "https://www.pascucci.co.kr/",
+"img": "https://www.pascucci.co.kr/upload/event/%EB%A6%AC%EC%8A%A4%ED%8A%B8%EB%B0%B0%EB%84%88%28640x295%29_9424.jpg"
+},
+{
+"brand": "파스쿠찌 · 카카오쇼핑라이브",
+"cat": "베이커리",
+"title": "크리스마스 케이크 최대 25% 할인",
+"desc": "카카오쇼핑라이브 구매 시, 제품별 할인율 다름",
+"start": "2026-12-14",
+"until": "2026-12-20",
+"where": "카카오쇼핑라이브",
+"link": "https://xn--sy2bt91c.com/%EC%9D%B4%EB%B2%A4%ED%8A%B8/%ED%8C%8C%EC%8A%A4%EC%BF%A0%EC%B0%8C/1150",
+"go": "https://www.pascucci.co.kr/",
+"img": "https://www.pascucci.co.kr/upload/event/%EC%B9%B4%EC%87%BC%EB%9D%BC-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EB%B0%B0%EB%84%88_174745.jpg"
+},
+{
+"brand": "이마트24",
+"cat": "편의점",
+"title": "진라면 사전예약 20% 쿠폰",
+"desc": "진라면 사전예약 시 쿠폰 할인, 세부 조건은 이마트24 공지 확인",
+"start": "2026-12-15",
+"until": "2026-12-22",
+"where": "이마트24",
+"link": "https://xn--sy2bt91c.com/%EC%9D%B4%EB%B2%A4%ED%8A%B8/%EC%9D%B4%EB%A7%88%ED%8A%B824/1157",
+"go": "https://emart24.co.kr/",
+"img": "https://emart24.co.kr/image/MjgxMzY5"
+},
+{
 "brand": "NOL(야놀자)",
 "cat": "기타",
 "title": "국내 숙소 미리 예약 최대 5만원 할인쿠폰 2장",
