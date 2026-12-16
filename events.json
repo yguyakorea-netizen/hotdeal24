@@ -1,5 +1,16 @@
 [
 {
+"brand": "함평군 · 함평 겨울빛축제",
+"cat": "응모",
+"title": "영수증 3만원 모으면 꽝 없는 뽑기 + 순금 추첨",
+"desc": "함평 상가·축제장 영수증 합산 3만원 이상 · 하루 1회 · 경품 1,000회분 소진 시 마감 · 21~23일 부스 휴무",
+"start": "2026-12-18",
+"until": "2026-12-27",
+"where": "함평엑스포공원 빛의 거리 부스",
+"link": "https://news.mtn.co.kr/article/2026121011294713671",
+"go": "https://www.hampyeong.go.kr/"
+},
+{
 "brand": "서울시교육청",
 "cat": "무료",
 "title": "캐릭터 이모티콘 선착순 2만5천명 무료",
@@ -53,17 +64,6 @@
 "where": "경기도 온라인 여론조사 사이트",
 "link": "https://survey.gg.go.kr/app/cscenter/view.do?bbsSn=12&bbscttSn=82116",
 "go": "https://survey.gg.go.kr/"
-},
-{
-"brand": "행정안전부 착한가격업소",
-"cat": "응모",
-"title": "설문하고 편의점 5,000원 100명 추첨",
-"desc": "착한가격업소 만족도 설문 참여자 중 추첨 (개인정보 수집 동의자만), 우수 의견 3명 아이스크림 1만원권",
-"start": "2026-11-19",
-"until": "2026-12-16",
-"where": "착한가격업소 사이트",
-"link": "https://www.goodprice.go.kr/cmnt/boardInfo.do?bbsId=BBSCTT_00101&bbscttSn=68",
-"go": "https://www.goodprice.go.kr/"
 },
 {
 "brand": "서울 서초구",
@@ -307,17 +307,6 @@
 "where": "문화포털",
 "link": "https://www.culture.go.kr/portal/main/main.do",
 "go": "https://www.culture.go.kr/"
-},
-{
-"brand": "전북특별자치도",
-"cat": "무료",
-"title": "전북사랑도민증 가입하면 문화상품권 5,000원",
-"desc": "전북 외 거주자 신규 가입 선착순 600명, 추천인 선착순 100명",
-"start": "2026-12-07",
-"until": "2026-12-16",
-"where": "전북사랑도민증 사이트",
-"link": "https://www.jeongeup.go.kr/board/view.jeongeup?boardId=BBS_0000012&dataSid=1423672&orderBy=REGISTER_DATE+DESC&paging=ok&startPage=1",
-"go": "https://lovecard.jb.go.kr/"
 },
 {
 "brand": "롯데칠성 칠성몰",

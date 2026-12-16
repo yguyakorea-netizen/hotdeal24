@@ -1,5 +1,39 @@
 [
 {
+"brand": "이마트24",
+"cat": "편의점",
+"title": "소주한잔 26도 2병 29,800원",
+"desc": "375ml 1병 16,800원짜리를 2병 사면 약 11% 할인 · 18일 판매 시작 · 19세 이상",
+"start": "2026-12-18",
+"until": "2026-12-31",
+"where": "이마트24 매장·앱 보틀오더",
+"link": "https://www.shinsegaegroupnewsroom.com/emart24-to-exclusively-sell-soju-hanjan-26/",
+"go": "https://www.emart24.co.kr/",
+"img": "https://images.shinsegaegroupnewsroom.com/wp-content/uploads/2026/12/emart24-to-exclusively-sell-soju-hanjan-26-thumbnail.jpg"
+},
+{
+"brand": "처갓집양념치킨",
+"cat": "치킨",
+"title": "페퍼크런치 3번 시키면 1만 포인트",
+"desc": "멤버십 앱으로 신메뉴 페퍼크런치 양념치킨 3회 주문 시 자동 적립 · 선착순 · 첫 주문 3,000원 쿠폰과 함께 사용 가능",
+"start": "2026-12-15",
+"until": "2027-01-20",
+"where": "처갓집 멤버십 앱",
+"link": "https://www.geconomy.co.kr/news/article.html?no=326957",
+"go": "https://www.cheogajip.co.kr/"
+},
+{
+"brand": "bhc",
+"cat": "치킨",
+"title": "앱 주문 3번에 최대 5,000원 쿠폰",
+"desc": "2만원 이상 주문 1회 3,000원·2회 4,000원·3회 5,000원 쿠폰 · 완주 고객 추첨 OTT 1개월 이용권",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "bhc 앱",
+"link": "https://www.specialtimes.co.kr/news/articleView.html?idxno=497364",
+"go": "https://www.bhc.co.kr/"
+},
+{
 "brand": "우체국쇼핑",
 "cat": "마트",
 "title": "인기상품 1만원 균일가",
@@ -244,28 +278,6 @@
 "go": "https://nenechicken.com/"
 },
 {
-"brand": "롯데마트",
-"cat": "마트",
-"title": "국산 딸기 팩당 3,000원 할인",
-"desc": "국산 팩 딸기 전 품목 2개 이상 구매 시 팩당 3,000원 할인",
-"start": "2026-12-10",
-"until": "2026-12-16",
-"where": "롯데마트 매장",
-"link": "https://newspim.com/news/view/20261209000071",
-"go": "https://www.lottemart.com/"
-},
-{
-"brand": "롯데마트",
-"cat": "마트",
-"title": "냉동 BBQ치킨·피자치즈·우동 1+1",
-"desc": "냉동 BBQ치킨 5종·피자 치즈·우동 1+1, 요리하다 간편식 23종 2개 이상 30% 할인",
-"start": "2026-12-10",
-"until": "2026-12-16",
-"where": "롯데마트 매장",
-"link": "https://newspim.com/news/view/20261209000071",
-"go": "https://www.lottemart.com/"
-},
-{
 "brand": "현대홈쇼핑 코아시스",
 "cat": "기타",
 "title": "뷰티 최대 80% 할인",
@@ -297,17 +309,6 @@
 "where": "디지털온누리 앱 · 전통시장 가맹점",
 "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261209010003375",
 "go": "https://www.mss.go.kr/"
-},
-{
-"brand": "롯데마트",
-"cat": "마트",
-"title": "연어회·소고기 최대 40% 할인",
-"desc": "'맛있는 우리 집' 홈파티 행사, K-연어회·방어회·블랙앵거스·두마리 치킨 등 특가, 파티 플래터는 제타 앱 예약",
-"start": "2026-12-10",
-"until": "2026-12-16",
-"where": "롯데마트 매장 · 롯데마트 제타 앱",
-"link": "https://www.smartbizn.com/news/articleView.html?idxno=161918",
-"go": "https://www.lottemart.com/"
 },
 {
 "brand": "배민 · 맥도날드·처갓집·노랑통닭·노모어피자",
@@ -557,17 +558,6 @@
 "where": "네이버플러스 스토어",
 "link": "https://www.greened.kr/news/articleView.html?idxno=356361",
 "go": "https://shopping.naver.com/"
-},
-{
-"brand": "롯데마트",
-"cat": "마트",
-"title": "크리스마스 케이크 예약 20% 할인",
-"desc": "사전 예약 고객 대상",
-"start": "2026-12-07",
-"until": "2026-12-16",
-"where": "롯데마트",
-"link": "https://biz.heraldcorp.com/article/10956033",
-"go": "https://www.lottemart.com/"
 },
 {
 "brand": "푸라닭",
@@ -982,18 +972,6 @@
 "go": "https://www.7-eleven.co.kr/"
 },
 {
-"brand": "크리스피크림",
-"cat": "베이커리",
-"title": "오리지널 글레이즈드 하프더즌 1+1",
-"desc": "매월 셋째 수요일 '달달한 수요일' · 롯데잇츠 회원 쿠폰 다운로드 후 사용",
-"start": "2026-12-16",
-"until": "2026-12-16",
-"where": "크리스피크림 도넛 매장",
-"link": "https://www.lotteeatz.com/event/main/selectEvent/6769",
-"go": "https://www.lotteeatz.com/",
-"img": "https://img.lotteeatz.com/upload/event/CONTENT_IMG/2026/01/05/20260105133833766_9.jpg"
-},
-{
 "brand": "7번가피자",
 "cat": "피자",
 "title": "L 피자 배달 6,000원 할인",
@@ -1026,17 +1004,6 @@
 "where": "쿠팡 앱·웹",
 "link": "https://www.techsuda.com/coupang-mega-beauty-show-2026/",
 "go": "https://www.coupang.com/"
-},
-{
-"brand": "롯데마트",
-"cat": "마트",
-"title": "뚱띠 방어회 30% 할인 + 김밥 증정",
-"desc": "행사카드 결제 시 30% 할인, 구매 고객에 소금김밥 증정 (점포별 상이)",
-"start": "2026-12-10",
-"until": "2026-12-16",
-"where": "롯데마트 매장",
-"link": "https://daily.hankooki.com/news/articleView.html?idxno=1433638",
-"go": "https://www.lottemart.com/"
 },
 {
 "brand": "신세계몰",
@@ -1114,28 +1081,6 @@
 "where": "쿠팡이츠 앱 장보기·쇼핑",
 "link": "https://byline.network/2026/12/02_4918273/",
 "go": "https://www.coupangeats.com/"
-},
-{
-"brand": "롯데마트",
-"cat": "마트",
-"title": "세계맥주 10캔 19,800원",
-"desc": "골라담기 10캔 기준, 윈터 페스타 행사",
-"start": "2026-12-10",
-"until": "2026-12-16",
-"where": "롯데마트 매장",
-"link": "https://www.wikitree.co.kr/articles/1181583",
-"go": "https://www.lottemart.com/"
-},
-{
-"brand": "롯데마트",
-"cat": "마트",
-"title": "요리하다 간편식 2개 이상 30% 할인",
-"desc": "스타셰프에디션 23종 대상, 2개 이상 구매 시",
-"start": "2026-12-10",
-"until": "2026-12-16",
-"where": "롯데마트 매장",
-"link": "https://www.wikitree.co.kr/articles/1181583",
-"go": "https://www.lottemart.com/"
 },
 {
 "brand": "하프클럽",
@@ -1238,17 +1183,6 @@
 "go": "https://www.kyochon.com/"
 },
 {
-"brand": "이마트",
-"cat": "마트",
-"title": "제주 특산물 10종 최대 30% 할인",
-"desc": "신세계포인트 적립 시, 감귤·한라봉·광어회·제주무 등",
-"start": "2026-12-12",
-"until": "2026-12-16",
-"where": "이마트 매장",
-"link": "https://www.segye.com/newsView/20261212502102",
-"go": "https://emart.ssg.com/"
-},
-{
 "brand": "11번가",
 "cat": "마트",
 "title": "대방어·굴·딸기 특가 + 3,000원 쿠폰",
@@ -1258,17 +1192,6 @@
 "where": "11번가 앱·웹",
 "link": "https://www.segye.com/newsView/20261212502102",
 "go": "https://www.11st.co.kr/"
-},
-{
-"brand": "SSG닷컴",
-"cat": "마트",
-"title": "홈파티 먹거리 최대 50% 할인",
-"desc": "BBQ 립 1+1 등 연말 홈파티 상품 특가",
-"start": "2026-12-12",
-"until": "2026-12-16",
-"where": "SSG닷컴 앱·웹",
-"link": "https://www.segye.com/newsView/20261212502102",
-"go": "https://www.ssg.com/"
 },
 {
 "brand": "맘스터치",
@@ -1464,17 +1387,6 @@
 "go": "https://ohou.se/"
 },
 {
-"brand": "공차",
-"cat": "카페",
-"title": "공차데이 토핑 1개 무료",
-"desc": "하루만, 행사 음료 20종 구매 시 펄·알로에·치즈폼 등 7종 중 1개 선택",
-"start": "2026-12-16",
-"until": "2026-12-16",
-"where": "공차 매장",
-"link": "https://www.newstap.co.kr/news/articleView.html?idxno=339920",
-"go": "https://www.gong-cha.co.kr/"
-},
-{
 "brand": "공차 · 카카오페이",
 "cat": "카페",
 "title": "공차 전 메뉴 15% 즉시할인",
@@ -1584,28 +1496,6 @@
 "where": "알리익스프레스 앱·사이트",
 "link": "https://view.asiae.co.kr/article/2026121509281942050",
 "go": "https://ko.aliexpress.com/"
-},
-{
-"brand": "홈플러스 익스프레스",
-"cat": "마트",
-"title": "딸기 2개 사면 2,000원 할인",
-"desc": "딸기 전 품목 대상, 점포별 취급 상품이 다르고 조기 품절 가능",
-"start": "2026-12-10",
-"until": "2026-12-16",
-"where": "홈플러스 익스프레스 매장",
-"link": "https://www.polinews.co.kr/news/articleView.html?idxno=750754",
-"go": "https://www.homeplus.co.kr/"
-},
-{
-"brand": "홈플러스 익스프레스",
-"cat": "마트",
-"title": "두부·돈카츠·파스타소스 1+1",
-"desc": "팽이버섯은 마이홈플러스 회원 50% 할인 990원, 점포별 취급 상품이 다르고 조기 품절 가능",
-"start": "2026-12-10",
-"until": "2026-12-16",
-"where": "홈플러스 익스프레스 매장",
-"link": "https://www.polinews.co.kr/news/articleView.html?idxno=750754",
-"go": "https://www.homeplus.co.kr/"
 },
 {
 "brand": "아모레몰",
