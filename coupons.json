@@ -2956,5 +2956,41 @@
 "link": "https://kr.trip.com/sale/w/thatmjkjur01u3bj/2026-winterbranding.html",
 "go": "https://kr.trip.com/",
 "img": "https://dimg04.tripcdn.com/images/0a12912000uldub8iA617.png?proc=resize/m_w,w_750,h_750,ED44"
+},
+{
+"brand": "파파존스",
+"cat": "피자",
+"title": "라지 4,000원~파티 7,000원 할인+아이브 포토카드",
+"desc": "라지 이상 주문 시 포토카드 8종 세트 증정, 배달앱·일부 매장 제외, 다른 쿠폰과 중복 불가, 소진 시 조기 종료",
+"start": "2026-11-03",
+"until": "2026-12-20",
+"where": "파파존스 홈페이지·앱·콜센터·매장",
+"link": "https://pji.co.kr/event/ongoing/9641",
+"go": "https://pji.co.kr/",
+"img": "https://imgcdn4.pji.co.kr/pc/img/event/261027_ive_photo_card.jpg"
+},
+{
+"brand": "파파존스 · 산리오",
+"cat": "피자",
+"title": "레귤러 피자+한교동 키링 바구니 29,900원",
+"desc": "키링 바구니 3종 중 1개 랜덤, 굿즈 소진 시 조기 종료",
+"start": "2026-11-16",
+"until": "2026-12-31",
+"where": "파파존스",
+"link": "https://pji.co.kr/event/ongoing/9645",
+"go": "https://pji.co.kr/",
+"img": "https://imgcdn4.pji.co.kr/pc/img/event/261201_hanhyodon.jpg"
+},
+{
+"brand": "맘스터치 · 블루 아카이브",
+"cat": "버거",
+"title": "콜라보 세트 사면 한정 굿즈+게임 쿠폰",
+"desc": "산타의 파티세트 22,900원·루돌프의 선물세트 19,800원·맘스피자 세트 24,500원, 일부 매장 제외, 소진 시 조기 종료",
+"start": "2026-12-01",
+"until": "2026-12-27",
+"where": "맘스터치·맘스피자 매장, 맘스터치 앱, 배달앱",
+"link": "https://bluearchive.nexon.com/events/2026/12/momstouch",
+"go": "https://www.momstouch.co.kr/",
+"img": "https://nxm-clw-cdn.dn.nexoncdn.co.kr/ba/events/2026/12/momstouch_rcq6wt9x/meta.png"
 }
 ]
