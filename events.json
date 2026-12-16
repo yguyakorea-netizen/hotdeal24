@@ -1,5 +1,41 @@
 [
 {
+"brand": "LG전자 엘지닷컴",
+"cat": "응모",
+"title": "앱 퀴즈 풀면 네이버페이 최대 50만P 추첨 (오늘까지)",
+"desc": "50만P 1명·2천P 4,000명 추첨, 하루 1회 최대 3회 응모, 앱 로그인·푸시 동의 필요",
+"start": "2026-12-01",
+"until": "2026-12-17",
+"where": "LG전자 LGE.COM 앱",
+"link": "https://www.lge.co.kr/benefits/exhibitions/detail-PE01056015",
+"go": "https://www.lge.co.kr/",
+"img": "https://www.lge.co.kr/kr/upload/admin/eventPlan/list_banner_656x469_261123_20261123_150449.png"
+},
+{
+"brand": "삼성전자 갤럭시",
+"cat": "기타",
+"title": "갤럭시 후기 쓰면 최대 3만 포인트 + 우수작 5만",
+"desc": "11~12월 대상 폰 구매·개통자, 개봉 후기 1만P·2주 사용 후기 2만P, 사진이나 영상 포함 100자 이상",
+"start": "2026-11-09",
+"until": "2027-01-31",
+"where": "삼성닷컴 앱",
+"link": "https://www.samsung.com/sec/event/galaxy-suneung-2026/promotion/",
+"go": "https://www.samsung.com/sec/",
+"img": "https://images.samsung.com/kdp/seo/312965/cd3abe48-654a-4647-a811-127b5b85490c.jpg"
+},
+{
+"brand": "삼성전자 · 수험생",
+"cat": "응모",
+"title": "갤럭시 굿즈 패키지 3,000명 추첨",
+"desc": "2006~2008년생 중 11~12월 대상 갤럭시 폰 구매·개통자, 약 10만원 상당, 발표 1월 13일",
+"start": "2026-11-19",
+"until": "2027-01-08",
+"where": "삼성닷컴 앱",
+"link": "https://www.samsung.com/sec/event/galaxy-suneung-2026/promotion/",
+"go": "https://www.samsung.com/sec/",
+"img": "https://images.samsung.com/kdp/seo/312965/cd3abe48-654a-4647-a811-127b5b85490c.jpg"
+},
+{
 "brand": "삼성전자 갤럭시",
 "cat": "무료",
 "title": "매장 체험하면 올리브영 5,000원권",

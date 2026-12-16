@@ -1,5 +1,77 @@
 [
 {
+"brand": "LG전자 엘지닷컴",
+"cat": "기타",
+"title": "앱 전용 쿠폰팩 총 100만원 (오늘까지)",
+"desc": "LGE.COM 앱 전용 쿠폰 6장, 제품당 1장 적용, 받은 쿠폰은 12월 31일까지 사용",
+"start": "2026-12-01",
+"until": "2026-12-17",
+"where": "LG전자 LGE.COM 앱",
+"link": "https://www.lge.co.kr/benefits/exhibitions/detail-PE01056015",
+"go": "https://www.lge.co.kr/",
+"img": "https://www.lge.co.kr/kr/upload/admin/eventPlan/list_banner_656x469_261123_20261123_150449.png"
+},
+{
+"brand": "LG전자 엘지닷컴",
+"cat": "구독",
+"title": "가전 구독료 3% 할인 쿠폰 (오늘까지)",
+"desc": "온라인 구독 신청 시 적용, 매달 구독료에서 할인",
+"start": "2026-12-01",
+"until": "2026-12-17",
+"where": "LG전자 LGE.COM",
+"link": "https://www.lge.co.kr/benefits/exhibitions/detail-PE01056015",
+"go": "https://www.lge.co.kr/",
+"img": "https://www.lge.co.kr/kr/upload/admin/eventPlan/list_banner_656x469_261123_20261123_150449.png"
+},
+{
+"brand": "LG전자 홈스타일",
+"cat": "기타",
+"title": "첫 구매 30% 쿠폰팩 (오늘까지)",
+"desc": "홈스타일 첫 구매 고객 대상, 쿠폰 사용은 12월 31일까지",
+"start": "2026-12-01",
+"until": "2026-12-17",
+"where": "LG전자 홈스타일 온라인몰",
+"link": "https://www.lge.co.kr/benefits/exhibitions/detail-PE01056015",
+"go": "https://homestyle.lge.co.kr/",
+"img": "https://www.lge.co.kr/kr/upload/admin/eventPlan/list_banner_656x469_261123_20261123_150449.png"
+},
+{
+"brand": "LG전자 · 카카오페이",
+"cat": "페이",
+"title": "BC카드 연결 결제 8% 즉시할인 (최대 100만원)",
+"desc": "카카오페이에 등록한 BC카드로 15만원 이상 결제, 매일 오전 10시 선착순, 1인 1회, 예산 소진 시 조기 종료",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "LG전자 LGE.COM",
+"link": "https://www.lge.co.kr/benefits/exhibitions/detail-PE00869002",
+"go": "https://www.lge.co.kr/",
+"img": "https://www.lge.co.kr/kr/upload/admin/eventPlan/list_banner_656x469_4_20261207_144243.png"
+},
+{
+"brand": "LG전자 엘지닷컴",
+"cat": "기타",
+"title": "가전 같이 사면 최대 20% 번들할인",
+"desc": "냉장고+김치냉장고 등 행사 모델을 함께 구매할 때 적용, LGE.COM 전용, 재고 소진 시 조기 종료",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "LG전자 LGE.COM",
+"link": "https://www.lge.co.kr/benefits/exhibitions/detail-PE00869002",
+"go": "https://www.lge.co.kr/",
+"img": "https://www.lge.co.kr/kr/upload/admin/eventPlan/list_banner_656x469_4_20261207_144243.png"
+},
+{
+"brand": "삼성전자 갤럭시 · 트레딧",
+"cat": "기타",
+"title": "쓰던 폰 반납하면 최대 10만원 추가 보상",
+"desc": "12월에 Z폴드8·플립8·S26 등 대상 폰 구매·개통 후 중고 기기 판매, 모델별 금액 다름, 매입가 10만원 미만 폰·태블릿 제외",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "트레딧 (삼성닷컴 행사 페이지에서 신청)",
+"link": "https://www.samsung.com/sec/event/galaxy-suneung-2026/promotion/",
+"go": "https://www.samsung.com/sec/",
+"img": "https://images.samsung.com/kdp/seo/312965/cd3abe48-654a-4647-a811-127b5b85490c.jpg"
+},
+{
 "brand": "배스킨라빈스",
 "cat": "기타",
 "title": "싱글레귤러 1+1 (오늘까지)",
