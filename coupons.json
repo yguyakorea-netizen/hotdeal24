@@ -2672,5 +2672,27 @@
 "link": "https://www.gongyoungshop.kr/event/selectEventDetail.do?eventNo=2032",
 "go": "https://www.gongyoungshop.kr/",
 "img": "https://img.publichs.com/ECMCFO/img/fo/event/2026/1201002/visual.jpg"
+},
+{
+"brand": "레고랜드",
+"cat": "기타",
+"title": "1일 이용권 45% 할인",
+"desc": "대인·소인 같은 가격, 공식 홈페이지에서 17일 오전 10시~23일 밤 11시 판매, 12/24~3/14 운영일 중 하루 방문",
+"start": "2026-12-17",
+"until": "2026-12-23",
+"where": "레고랜드 코리아(춘천)",
+"link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514736",
+"go": "https://www.legoland.kr/"
+},
+{
+"brand": "레고랜드",
+"cat": "기타",
+"title": "호텔 패키지 최대 30% 할인",
+"desc": "조식 패키지 최대 30%·파크 이용권 포함 패키지 최대 28%, 12/21~3/14 투숙",
+"start": "2026-12-17",
+"until": "2026-12-23",
+"where": "레고랜드 코리아(춘천)",
+"link": "https://www.segye.com/newsView/20261216507254",
+"go": "https://www.legoland.kr/"
 }
 ]
