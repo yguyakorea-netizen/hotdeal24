@@ -570,5 +570,29 @@
 "where": "이마트 앱",
 "link": "https://zdnet.co.kr/view/?no=20261215174355",
 "go": "https://emart.ssg.com/"
+},
+{
+"brand": "SKT T멤버십",
+"cat": "응모",
+"title": "2027 다이어리 세트 2,027명 추첨",
+"desc": "럭키찬스 · VIP 혜택으로 안내(앱에서 대상 확인), 가죽 다이어리·탁상달력 등, 18일 밤 11시 50분 마감",
+"start": "2026-12-14",
+"until": "2026-12-18",
+"where": "T멤버십 앱",
+"link": "https://sktmembership.tworld.co.kr/mps/pc-bff/program/tday.do",
+"go": "https://sktmembership.tworld.co.kr/",
+"img": "https://cdn.sktmembership.co.kr/mps.app/tday/202611/1795342734758.jpg"
+},
+{
+"brand": "SKT T멤버십 · CU",
+"cat": "응모",
+"title": "AI 퀴즈 풀면 CU 1만원권 5,000명 추첨",
+"desc": "럭키찬스 · 만 14세 이상, 23일 오전 9시~밤 11시 50분 하루만 응모, 30일 발표",
+"start": "2026-12-23",
+"until": "2026-12-23",
+"where": "T멤버십 앱",
+"link": "https://sktmembership.tworld.co.kr/mps/pc-bff/program/tday.do",
+"go": "https://sktmembership.tworld.co.kr/",
+"img": "https://cdn.sktmembership.co.kr/mps.app/tday/202611/1795342736800.jpg"
 }
 ]

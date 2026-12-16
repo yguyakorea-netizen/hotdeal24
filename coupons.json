@@ -2145,5 +2145,112 @@
 "where": "신세계백화점",
 "link": "https://www.newspim.com/news/view/20261213000080",
 "go": "https://www.shinsegae.com/"
+},
+{
+"brand": "SKT T멤버십 · 쉐이크쉑",
+"cat": "버거",
+"title": "쉐이크쉑 최대 40% 할인",
+"desc": "T데이 쿠폰 · VIP 40%(최대 8천원)·골드/실버 20%(최대 4천원), 매장 전용, 18일까지 받아 20일까지 사용",
+"start": "2026-12-14",
+"until": "2026-12-18",
+"where": "T멤버십 앱 → 쉐이크쉑 매장",
+"link": "https://sktmembership.tworld.co.kr/mps/pc-bff/program/tday.do",
+"go": "https://sktmembership.tworld.co.kr/",
+"img": "https://cdn.sktmembership.co.kr/mps.app/tday/202611/1795342732822.jpg"
+},
+{
+"brand": "SKT T멤버십 · 배민 · 60계치킨",
+"cat": "치킨",
+"title": "60계치킨 최대 8,000원 할인",
+"desc": "T데이 쿠폰 · VIP 8천원·골드/실버 6천원, 2만원 이상 배민 앱 주문, 1회",
+"start": "2026-12-14",
+"until": "2026-12-18",
+"where": "T멤버십 앱 → 배달의민족 앱",
+"link": "https://sktmembership.tworld.co.kr/mps/pc-bff/program/tday.do",
+"go": "https://www.baemin.com/",
+"img": "https://cdn.sktmembership.co.kr/mps.app/tday/202611/1795342733250.jpg"
+},
+{
+"brand": "SKT T멤버십 · 파리바게뜨",
+"cat": "베이커리",
+"title": "크리스마스 제품 최대 40% 할인",
+"desc": "T데이 쿠폰 · 크리스마스 행사 제품 6종, VIP 40%(최대 8천원)·골드/실버 20%(최대 6천원), 1회",
+"start": "2026-12-14",
+"until": "2026-12-18",
+"where": "T멤버십 앱 → 파리바게뜨 매장",
+"link": "https://sktmembership.tworld.co.kr/mps/pc-bff/program/tday.do",
+"go": "https://www.paris.co.kr/",
+"img": "https://cdn.sktmembership.co.kr/mps.app/tday/202611/1795417118662.jpg"
+},
+{
+"brand": "SKT T멤버십 · 빕스",
+"cat": "기타",
+"title": "빕스 최대 40% 할인",
+"desc": "T데이 · VIP 40%(최대 6만원)·골드/실버 20%(최대 3만원), 매장에서 멤버십 바코드 제시, 1회",
+"start": "2026-12-14",
+"until": "2026-12-18",
+"where": "빕스 매장",
+"link": "https://sktmembership.tworld.co.kr/mps/pc-bff/program/tday.do",
+"go": "https://www.ivips.co.kr/",
+"img": "https://cdn.sktmembership.co.kr/mps.app/tday/202611/1795342733881.jpg"
+},
+{
+"brand": "SKT T멤버십 · 던킨",
+"cat": "베이커리",
+"title": "던킨 최대 50% 할인",
+"desc": "T데이 · VIP 50%(최대 8천원)·골드/실버 30%(최대 4,500원), 바코드 제시(키오스크 불가), 1회",
+"start": "2026-12-14",
+"until": "2026-12-18",
+"where": "던킨 매장",
+"link": "https://sktmembership.tworld.co.kr/mps/pc-bff/program/tday.do",
+"go": "https://www.dunkindonuts.co.kr/",
+"img": "https://cdn.sktmembership.co.kr/mps.app/tday/202611/1795342734125.jpg"
+},
+{
+"brand": "SKT T멤버십 · 백미당",
+"cat": "카페",
+"title": "VIP 아메리카노 1,000원",
+"desc": "T데이 VIP 전용 쿠폰 · 정가 4,900원 R사이즈, 18일까지 받아 20일까지 사용",
+"start": "2026-12-14",
+"until": "2026-12-18",
+"where": "T멤버십 앱 → 백미당 매장",
+"link": "https://sktmembership.tworld.co.kr/mps/pc-bff/program/tday.do",
+"go": "https://sktmembership.tworld.co.kr/",
+"img": "https://cdn.sktmembership.co.kr/mps.app/tday/202611/1795342734319.jpg"
+},
+{
+"brand": "SKT T멤버십 · 아모레몰",
+"cat": "기타",
+"title": "1만원 이상 최대 6,000원 할인",
+"desc": "T데이 쿠폰 · VIP 6천원·골드/실버 4천원, 18일까지 받아 22일까지 온라인 사용",
+"start": "2026-12-14",
+"until": "2026-12-18",
+"where": "T멤버십 앱 → 아모레몰",
+"link": "https://sktmembership.tworld.co.kr/mps/pc-bff/program/tday.do",
+"go": "https://www.amoremall.com/",
+"img": "https://cdn.sktmembership.co.kr/mps.app/tday/202611/1795342734962.jpg"
+},
+{
+"brand": "SKT T멤버십 · 노브랜드",
+"cat": "마트",
+"title": "VIP 4만원 이상 20% 할인",
+"desc": "T데이 VIP 전용 쿠폰 · 최대 1만원 할인, 18일까지 받아 19일까지 사용",
+"start": "2026-12-14",
+"until": "2026-12-18",
+"where": "T멤버십 앱 → 노브랜드 매장",
+"link": "https://sktmembership.tworld.co.kr/mps/pc-bff/program/tday.do",
+"go": "https://sktmembership.tworld.co.kr/"
+},
+{
+"brand": "SKT T멤버십 · 도미노피자",
+"cat": "피자",
+"title": "피자·사이드 반값 (23일 하루)",
+"desc": "T데이 · M/L 피자와 사이드 정가 2만5천원 이상, 방문포장 전용, 바코드 제시, 오전 9시부터",
+"start": "2026-12-23",
+"until": "2026-12-23",
+"where": "도미노피자 매장(방문포장)",
+"link": "https://sktmembership.tworld.co.kr/mps/pc-bff/program/tday.do",
+"go": "https://web.dominos.co.kr/",
+"img": "https://cdn.sktmembership.co.kr/mps.app/tday/202611/1795396187180.jpg"
 }
 ]
