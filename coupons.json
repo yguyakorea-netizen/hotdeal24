@@ -2694,5 +2694,28 @@
 "where": "레고랜드 코리아(춘천)",
 "link": "https://www.segye.com/newsView/20261216507254",
 "go": "https://www.legoland.kr/"
+},
+{
+"brand": "베베룬",
+"cat": "기타",
+"title": "아기 손수건·타올 최대 63% 할인",
+"desc": "공식몰 단독, 테리빕 1+1·5만원 이상 결제 시 한지모달 손수건 2장 증정, 일부 품절",
+"start": "2026-12-14",
+"until": "2026-12-23",
+"where": "베베룬 공식몰",
+"link": "https://bebelune.com/bigsale",
+"go": "https://bebelune.com/",
+"img": "https://cdn.imweb.me/upload/S20220214b3350137c140f/9da6a85b9ad9d.png"
+},
+{
+"brand": "배민 · 연돈튀김덮밥",
+"cat": "배달",
+"title": "연돈튀김덮밥 4,000원 할인",
+"desc": "1만8천원 이상 주문 시 즉시 할인, 통새우튀김 신메뉴는 1개당 1,000원 추가 할인(중복 가능)",
+"start": "2026-12-21",
+"until": "2026-12-27",
+"where": "배달의민족 앱",
+"link": "https://www.econonews.co.kr/news/articleView.html?idxno=448642",
+"go": "https://www.baemin.com/"
 }
 ]
