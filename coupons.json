@@ -1,5 +1,104 @@
 [
 {
+"brand": "롯데백화점 · 롯데아울렛",
+"cat": "기타",
+"title": "스포츠·레저 겨울 아우터 최대 80% 할인",
+"desc": "나이키·K2·내셔널지오그래픽 등 30여개 브랜드, 브랜드·점포별 할인율 다름",
+"start": "2026-12-18",
+"until": "2026-12-27",
+"where": "롯데백화점·아울렛 매장",
+"link": "https://view.asiae.co.kr/article/2026121617334594516",
+"go": "https://www.lotteshopping.com/"
+},
+{
+"brand": "롯데백화점 · 롯데아울렛 키즈",
+"cat": "기타",
+"title": "키즈 브랜드 35개 최대 60% 할인",
+"desc": "백화점 10~30%, 아울렛 최대 60% (MLB키즈·나이키키즈 등)",
+"start": "2026-12-18",
+"until": "2026-12-27",
+"where": "롯데백화점·아울렛 매장",
+"link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97905",
+"go": "https://www.lotteshopping.com/"
+},
+{
+"brand": "네이버 · 폰타나",
+"cat": "마트",
+"title": "수프 12개입 56% 할인",
+"desc": "수프·스튜 패밀리팩 55%, 파스타소스 약 50% 할인",
+"start": "2026-12-16",
+"until": "2026-12-31",
+"where": "폰타나 네이버 스토어",
+"link": "https://www.slist.kr/news/articleView.html?idxno=790330",
+"go": "https://shopping.naver.com/"
+},
+{
+"brand": "스카이(SKY)",
+"cat": "기타",
+"title": "AI 판다 인형 199,000원→99,000원",
+"desc": "구매자 전원 어린이 유선 헤드셋(15,000원 상당) 증정",
+"start": "2026-12-16",
+"until": "2026-12-31",
+"where": "네이버 스마트스토어, SKY 공식몰",
+"link": "https://www.newstap.co.kr/news/articleView.html?idxno=340247",
+"go": "https://shopping.naver.com/"
+},
+{
+"brand": "잉글레시나 · 시크 · 스완두",
+"cat": "기타",
+"title": "유모차·카시트 창고개방 최대 75% 할인",
+"desc": "스완두 최대 75%, 잉글레시나 60%, 시크 50% / 일부 이월·리퍼 한정수량, 소진 시 조기 종료",
+"start": "2026-12-17",
+"until": "2026-12-21",
+"where": "온라인 (브랜드 공식 인스타그램에서 안내)",
+"link": "https://www.ibabynews.com/news/articleView.html?idxno=158158",
+"go": "https://www.instagram.com/"
+},
+{
+"brand": "네이버 · 비타그램",
+"cat": "기타",
+"title": "온열방석·손난로 최대 70% 할인",
+"desc": "9개 상품 5,000원 쿠폰, 2만원 이상 무료배송 / 21일 오후 1시 종료",
+"start": "2026-12-11",
+"until": "2026-12-21",
+"where": "비타그램 네이버 브랜드스토어",
+"link": "https://megaeconomy.co.kr/news/newsview.php?ncode=1065575262309733",
+"go": "https://shopping.naver.com/"
+},
+{
+"brand": "소노시즌 공식몰",
+"cat": "기타",
+"title": "디퓨저 2개 사면 최대 55%·프레임 45% 할인",
+"desc": "홀리데이 페스타, 상품별 할인율 다름",
+"start": "2026-12-14",
+"until": "2026-12-31",
+"where": "소노시즌 공식 온라인몰",
+"link": "https://www.ibabynews.com/news/articleView.html?idxno=158048",
+"go": "https://www.sonoseason.com/"
+},
+{
+"brand": "여기어때 · 마카오정부관광청",
+"cat": "기타",
+"title": "마카오 호텔 최대 8만원 쿠폰",
+"desc": "항공·투어 최대 3만원, 패키지 최대 5만원 쿠폰도 있음",
+"start": "2026-12-03",
+"until": "2026-12-31",
+"where": "여기어때 앱",
+"link": "https://daily.hankooki.com/news/articleView.html?idxno=1431718",
+"go": "https://www.yeogi.com/"
+},
+{
+"brand": "신세계까사 · 까사미아",
+"cat": "기타",
+"title": "소파 최대 20%·다이닝 최대 30% 할인",
+"desc": "3개 품목 함께 사면 10~15%, 결제 금액별 상품권 최대 30만원",
+"start": "2026-12-03",
+"until": "2026-12-27",
+"where": "까사미아",
+"link": "https://daily.hankooki.com/news/articleView.html?idxno=1431718",
+"go": "https://www.guud.com/"
+},
+{
 "brand": "맘스터치 · 땡겨요",
 "cat": "버거",
 "title": "맘스터치 3,000원 할인",

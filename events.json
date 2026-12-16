@@ -1,5 +1,16 @@
 [
 {
+"brand": "인천시",
+"cat": "응모",
+"title": "설문하고 커피쿠폰 1만원 100명 추첨",
+"desc": "인천시 누리집 이용 현황 온라인 설문 참여자 중 추첨, 23일 발표",
+"start": "2026-12-14",
+"until": "2026-12-20",
+"where": "인천시 누리집",
+"link": "https://www.incheon.go.kr/cool/COOL070002/view?qestnarNo=1304",
+"go": "https://www.incheon.go.kr/"
+},
+{
 "brand": "SKT T멤버십 · 롯데시네마",
 "cat": "응모",
 "title": "영화관람권 2장 6,850명 추첨 (23일 하루)",
