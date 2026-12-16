@@ -1,5 +1,95 @@
 [
 {
+"brand": "NOL(야놀자)",
+"cat": "기타",
+"title": "국내 숙소 미리 예약 최대 5만원 할인쿠폰 2장",
+"desc": "15일 전 예약 6%·30일 전 예약 8%, 10만원 이상 결제 시, 모텔 제외, 내년 2월 3일 숙박까지, 선착순 조기 종료",
+"start": "2026-11-30",
+"until": "2027-01-03",
+"where": "NOL 앱·웹",
+"link": "https://content.yanolja.com/event/stay-coupon-info",
+"go": "https://nol.yanolja.com/",
+"img": "https://image6.yanolja.com/cx-ydm/qsjJCHhMkdIJ6J7A"
+},
+{
+"brand": "NOL 티켓",
+"cat": "기타",
+"title": "뮤지컬 1만원·연극 5천원·전시 2천원 쿠폰",
+"desc": "매일 오전 10시 선착순, 뮤지컬·클래식 10만원·연극 5만원·전시 2만원 이상 결제 시",
+"start": "2026-11-16",
+"until": "2027-01-03",
+"where": "NOL 앱·웹 티켓",
+"link": "https://content.yanolja.com/promotions/main-ent",
+"go": "https://nol.yanolja.com/",
+"img": "https://image6.yanolja.com/cx-ydm/uFTVDt81UR4lmHAY"
+},
+{
+"brand": "NOL 티켓 · 블랙큐브",
+"cat": "기타",
+"title": "블랙큐브 전시 얼리버드 60% 할인 4,000원",
+"desc": "정가 10,000원, 예술의전당 한가람미술관, NOL 회원 예매",
+"start": "2026-12-14",
+"until": "2026-12-21",
+"where": "NOL 앱·웹 티켓",
+"link": "https://content.yanolja.com/promotions/main-ent",
+"go": "https://nol.yanolja.com/"
+},
+{
+"brand": "NOL 티켓 · 헌트 슬로님 특별전",
+"cat": "기타",
+"title": "헌토피아 전시 얼리버드 40% 할인 12,000원",
+"desc": "정가 20,000원, 마이아트뮤지엄 원그로브점, NOL 회원 예매",
+"start": "2026-12-14",
+"until": "2026-12-21",
+"where": "NOL 앱·웹 티켓",
+"link": "https://content.yanolja.com/promotions/main-ent",
+"go": "https://nol.yanolja.com/"
+},
+{
+"brand": "NOL 티켓 · 스페인 미술 500년",
+"cat": "기타",
+"title": "스페인 미술 500년 30% 할인 16,100원",
+"desc": "정가 23,000원, 예술의전당 한가람디자인미술관, NOL 회원 예매, 전시는 1월 20일까지",
+"start": "2026-12-14",
+"until": "2026-12-21",
+"where": "NOL 앱·웹 티켓",
+"link": "https://content.yanolja.com/promotions/main-ent",
+"go": "https://nol.yanolja.com/"
+},
+{
+"brand": "NOL 티켓 · 대구미술관",
+"cat": "기타",
+"title": "피카소에서 키키 스미스까지 30% 할인 7,000원",
+"desc": "정가 10,000원, 대구미술관, NOL 회원 예매, 전시는 3월 14일까지",
+"start": "2026-12-14",
+"until": "2026-12-21",
+"where": "NOL 앱·웹 티켓",
+"link": "https://content.yanolja.com/promotions/main-ent",
+"go": "https://nol.yanolja.com/"
+},
+{
+"brand": "피콜로카네",
+"cat": "기타",
+"title": "신형 펫모차 베네2 7만원 할인 + 액세서리 3종",
+"desc": "출시 기념, 약 10만원 상당 액세서리 3종 함께 증정",
+"start": "2026-12-18",
+"until": "2026-12-31",
+"where": "피콜로카네",
+"link": "https://supple.kr/news/cmxp86596lqqevrxhaxhzmurn",
+"go": "https://piccolocane.store/"
+},
+{
+"brand": "래핑찰리",
+"cat": "기타",
+"title": "반려동물 이동장·하우스·장난감 최대 40% 할인",
+"desc": "찰리 홀리데이 행사, 공식 온라인몰 대상 상품 한정",
+"start": "2026-12-21",
+"until": "2026-12-28",
+"where": "래핑찰리 공식 온라인몰",
+"link": "https://supple.kr/news/cmxp86596lqqevrxhaxhzmurn",
+"go": "https://laughingcharlie.kr/"
+},
+{
 "brand": "LG전자 엘지닷컴",
 "cat": "기타",
 "title": "앱 전용 쿠폰팩 총 100만원 (오늘까지)",
