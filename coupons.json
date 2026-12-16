@@ -2886,5 +2886,63 @@
 "where": "닌텐도 e숍",
 "link": "https://www.inven.co.kr/webzine/news/?news=324609",
 "go": "https://www.cfk.kr/"
+},
+{
+"brand": "대한항공",
+"cat": "기타",
+"title": "한국발 국제선 최대 10% 할인",
+"desc": "홈페이지 회원 로그인 후 쿠폰 적용, 일반석 일부 등급. 동남아·미주 10%, 유럽 7%, 중국·일본·오세아니아 5%, 출발 12/17~2027/3/31(노선별 제외일 있음)",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "대한항공 홈페이지·앱",
+"link": "https://www.koreanair.com/contents/promotion/list/2026/2027kgskorko",
+"go": "https://www.koreanair.com/"
+},
+{
+"brand": "대한항공",
+"cat": "기타",
+"title": "인천~고마쓰 항공권 10% 할인",
+"desc": "홈페이지 회원 로그인 후 쿠폰 적용, 일반석 일부 등급. 편도·왕복 가능, 출발 2027/3/31까지",
+"start": "2026-11-20",
+"until": "2026-12-20",
+"where": "대한항공 홈페이지·앱",
+"link": "https://www.koreanair.com/contents/promotion/list/2026/kmq2026",
+"go": "https://www.koreanair.com/"
+},
+{
+"brand": "제주항공",
+"cat": "기타",
+"title": "1~3월 출발 항공권 최대 81% 할인",
+"desc": "2027년 1~3월 출발편 항공운임 기준, 할인코드 제공. 노선별 할인율은 이벤트 페이지 확인",
+"start": "2026-12-16",
+"until": "2026-12-22",
+"where": "제주항공 홈페이지·앱",
+"link": "https://www.jejuair.net/ko/event/eventDetail.do?eventNo=0000004492",
+"go": "https://www.jejuair.net/",
+"img": "https://static.jejuair.net/cms/images/event_scrn/20261211134129521_thumb.jpg"
+},
+{
+"brand": "제주항공 · 제주관광공사",
+"cat": "기타",
+"title": "인천~제주 타면 최대 2만 포인트",
+"desc": "인천-제주 노선 탑승 고객 대상, 지급 조건은 이벤트 페이지 확인",
+"start": "2026-12-14",
+"until": "2026-12-25",
+"where": "제주항공 홈페이지·앱",
+"link": "https://www.jejuair.net/ko/event/eventDetail.do?eventNo=0000004553",
+"go": "https://www.jejuair.net/",
+"img": "https://static.jejuair.net/cms/images/event_scrn/20261212234517821_thumb.jpg"
+},
+{
+"brand": "제주항공 · 짐캐리",
+"cat": "기타",
+"title": "공항 외투 보관 10% 할인",
+"desc": "코트룸 서비스 이용 시, 이용 방법은 이벤트 페이지 확인",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "짐캐리 코트룸",
+"link": "https://www.jejuair.net/ko/event/eventDetail.do?eventNo=0000004485",
+"go": "https://www.jejuair.net/",
+"img": "https://static.jejuair.net/cms/images/event_scrn/20261123140233052.jpg"
 }
 ]

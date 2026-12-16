@@ -778,5 +778,28 @@
 "where": "매일다이렉트, 네이버 직영스토어",
 "link": "https://www.insight.co.kr/news/584433",
 "go": "https://direct.maeil.com/"
+},
+{
+"brand": "SKT T로밍",
+"cat": "기타",
+"title": "여행 일정 등록하면 N페이 최대 1만P",
+"desc": "선착순 10만명 랜덤 즉시 지급, 만 14세 이상 SKT 고객 중 12/11~2027/3/31 해외여행 예정자",
+"start": "2026-12-07",
+"until": "2027-01-31",
+"where": "SKT T로밍 이벤트 페이지",
+"link": "https://news.sktelecom.com/233612",
+"go": "https://www.tworld.co.kr/",
+"img": "https://news-static.sktelecom.com/wp-content/uploads/2026/12/SKT-%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C_SKT-T-%EB%A1%9C%EB%B0%8D-%EA%B2%A8%EC%9A%B8-%EC%97%AC%ED%96%89-%EC%9D%BC%EC%A0%95-%EB%93%B1%EB%A1%9D-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EC%A7%84%ED%96%89_1_FB_1200x628.jpg"
+},
+{
+"brand": "대한항공",
+"cat": "응모",
+"title": "기프트카드 5만원 20명 추첨",
+"desc": "홈페이지 회원이면 항공권 구매 없이 응모, 이시카와현에서 하고 싶은 것 선택. 발표 2027/1/6",
+"start": "2026-11-20",
+"until": "2026-12-20",
+"where": "대한항공 홈페이지·앱",
+"link": "https://www.koreanair.com/contents/promotion/list/2026/kmq2026",
+"go": "https://www.koreanair.com/"
 }
 ]
