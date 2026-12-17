@@ -1,5 +1,27 @@
 [
 {
+"brand": "네네치킨",
+"cat": "치킨",
+"title": "룰렛 돌리면 최대 7,000원 할인쿠폰",
+"desc": "7천·5천·3천원 쿠폰 중 랜덤 1장, 계정당 하루 1회",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "네네치킨 앱",
+"link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282618",
+"go": "https://nenechicken.com/"
+},
+{
+"brand": "동원몰",
+"cat": "마트",
+"title": "구매 금액 따라 최대 4만원 적립금",
+"desc": "동원몰 회원 대상 연말 기획전, 구매 금액별 5천~4만원 적립",
+"start": "2026-12-05",
+"until": "2027-01-01",
+"where": "동원몰",
+"link": "https://www.segye.com/newsView/20261205501788",
+"go": "https://www.dongwonmall.com/"
+},
+{
 "brand": "서울랜드 · KT 멤버십",
 "cat": "기타",
 "title": "종일권 71% 할인 15,000원",

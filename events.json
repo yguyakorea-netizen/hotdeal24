@@ -1,5 +1,27 @@
 [
 {
+"brand": "핵밥",
+"cat": "응모",
+"title": "신메뉴 먹고 아이폰·아이패드 스크래치",
+"desc": "매장에서 신메뉴 주문 후 네이버 영수증 리뷰 쓰면 복권 1장, 3등 2만원 상품권 130명, 1·2등 세금 22% 본인 부담",
+"start": "2026-12-17",
+"until": "2027-01-31",
+"where": "핵밥 매장",
+"link": "https://gosiweek.com/article/1065573930319281",
+"go": "https://hecbob.com/"
+},
+{
+"brand": "네네치킨",
+"cat": "응모",
+"title": "인기 메뉴 투표하면 치킨 10명 추첨",
+"desc": "앱에서 올해 TOP5 메뉴 중 하나에 투표, 고른 치킨 교환권 증정, 1월 5일 발표",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "네네치킨 앱",
+"link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282618",
+"go": "https://nenechicken.com/"
+},
+{
 "brand": "신한카드",
 "cat": "앱테크",
 "title": "매일 퀴즈 풀면 포인트, 월 30회 정답 시 최대 10,000P",
