@@ -1,5 +1,16 @@
 [
 {
+"brand": "SKT T멤버십 · 뚜레쥬르",
+"cat": "베이커리",
+"title": "23일 하루 뚜레쥬르 30% 할인 (최대 6,000원)",
+"desc": "T day 매직 바코드 제시, 1,000원당 300원 할인 또는 적립. 정가 2만원까지, 1인 1회, 일부 매장 제외",
+"start": "2026-12-23",
+"until": "2026-12-23",
+"where": "뚜레쥬르 매장",
+"link": "https://sktmembership.tworld.co.kr/mps/pc-bff/program/tday.do",
+"go": "https://www.tlj.co.kr/"
+},
+{
 "brand": "굿스마일코리아",
 "cat": "기타",
 "title": "피규어 크리스마스 세일 최대 40% 할인",
@@ -727,42 +738,6 @@
 "go": "https://laughingcharlie.kr/"
 },
 {
-"brand": "LG전자 엘지닷컴",
-"cat": "기타",
-"title": "앱 전용 쿠폰팩 총 100만원 (오늘까지)",
-"desc": "LGE.COM 앱 전용 쿠폰 6장, 제품당 1장 적용, 받은 쿠폰은 12월 31일까지 사용",
-"start": "2026-12-01",
-"until": "2026-12-17",
-"where": "LG전자 LGE.COM 앱",
-"link": "https://www.lge.co.kr/benefits/exhibitions/detail-PE01056015",
-"go": "https://www.lge.co.kr/",
-"img": "https://www.lge.co.kr/kr/upload/admin/eventPlan/list_banner_656x469_261123_20261123_150449.png"
-},
-{
-"brand": "LG전자 엘지닷컴",
-"cat": "구독",
-"title": "가전 구독료 3% 할인 쿠폰 (오늘까지)",
-"desc": "온라인 구독 신청 시 적용, 매달 구독료에서 할인",
-"start": "2026-12-01",
-"until": "2026-12-17",
-"where": "LG전자 LGE.COM",
-"link": "https://www.lge.co.kr/benefits/exhibitions/detail-PE01056015",
-"go": "https://www.lge.co.kr/",
-"img": "https://www.lge.co.kr/kr/upload/admin/eventPlan/list_banner_656x469_261123_20261123_150449.png"
-},
-{
-"brand": "LG전자 홈스타일",
-"cat": "기타",
-"title": "첫 구매 30% 쿠폰팩 (오늘까지)",
-"desc": "홈스타일 첫 구매 고객 대상, 쿠폰 사용은 12월 31일까지",
-"start": "2026-12-01",
-"until": "2026-12-17",
-"where": "LG전자 홈스타일 온라인몰",
-"link": "https://www.lge.co.kr/benefits/exhibitions/detail-PE01056015",
-"go": "https://homestyle.lge.co.kr/",
-"img": "https://www.lge.co.kr/kr/upload/admin/eventPlan/list_banner_656x469_261123_20261123_150449.png"
-},
-{
 "brand": "LG전자 · 카카오페이",
 "cat": "페이",
 "title": "BC카드 연결 결제 8% 즉시할인 (최대 100만원)",
@@ -797,18 +772,6 @@
 "link": "https://www.samsung.com/sec/event/galaxy-suneung-2026/promotion/",
 "go": "https://www.samsung.com/sec/",
 "img": "https://images.samsung.com/kdp/seo/312965/cd3abe48-654a-4647-a811-127b5b85490c.jpg"
-},
-{
-"brand": "배스킨라빈스",
-"cat": "기타",
-"title": "싱글레귤러 1+1 (오늘까지)",
-"desc": "길리안 헤이즐넛 프랄린 맛을 골라야 적용, 이 맛을 담은 파인트는 2,000원 할인, 다른 할인과 중복 불가",
-"start": "2026-12-07",
-"until": "2026-12-17",
-"where": "배스킨라빈스 매장",
-"link": "https://www.baskinrobbins.co.kr/play/event/view.php?seq=671&category=ALL",
-"go": "https://www.baskinrobbins.co.kr/",
-"img": "https://www.baskinrobbins.co.kr/upload/ckeditor/9243ccebe1ca56a805c5d23e42ac640a.png"
 },
 {
 "brand": "SKT T멤버십 · 배스킨라빈스",
@@ -1419,17 +1382,6 @@
 "go": "https://apps.apple.com/kr/app/id1530874203"
 },
 {
-"brand": "파스쿠찌",
-"cat": "카페",
-"title": "크리스마스 케이크 예약 25% 혜택",
-"desc": "해피오더 앱으로 크리스마스 케이크 사전예약 시 25% 혜택",
-"start": "2026-12-07",
-"until": "2026-12-17",
-"where": "해피오더 앱",
-"link": "https://www.fnnews.com/news/202612071829584511",
-"go": "https://www.caffe-pascucci.co.kr/"
-},
-{
 "brand": "BC카드 · GS25·CU·세븐일레븐·이마트24",
 "cat": "편의점",
 "title": "편의점 1,000원 할인",
@@ -2008,17 +1960,6 @@
 "go": "https://www.halfclub.com/"
 },
 {
-"brand": "롯데백화점 대전점",
-"cat": "기타",
-"title": "겨울 패딩 최대 80% 할인",
-"desc": "아웃도어 아우터 페스타(K2·블랙야크 등), 지하 1층 행사장",
-"start": "2026-12-11",
-"until": "2026-12-17",
-"where": "롯데백화점 대전점 매장",
-"link": "https://www.news1.kr/local/daejeon-chungnam/6382873",
-"go": "https://www.lotteshopping.com/"
-},
-{
 "brand": "배민 · 한솥도시락",
 "cat": "배달",
 "title": "한솥 도시락 3,000원 할인",
@@ -2530,17 +2471,6 @@
 "desc": "방송 중 지정 상품 구매 시 주문 건당 적립금 지급",
 "start": "2026-12-14",
 "until": "2026-12-27",
-"where": "홈앤쇼핑",
-"link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=260152",
-"go": "https://www.hnsmall.com/"
-},
-{
-"brand": "홈앤쇼핑",
-"cat": "기타",
-"title": "빅 적립데이 최대 15% 추가 적립",
-"desc": "하루만 진행, 대상 상품 구매 고객",
-"start": "2026-12-17",
-"until": "2026-12-17",
 "where": "홈앤쇼핑",
 "link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=260152",
 "go": "https://www.hnsmall.com/"
@@ -3170,17 +3100,6 @@
 "where": "시디즈 공식몰",
 "link": "https://www.newstap.co.kr/news/articleView.html?idxno=340042",
 "go": "https://www.sidiz.com/"
-},
-{
-"brand": "11번가 · 하나투어",
-"cat": "기타",
-"title": "해외 패키지 10% 할인 (최대 3만원)",
-"desc": "KB카드 결제 10%(최대 3만원) 또는 카카오페이 5%(최대 20만원), 나트랑 5일 29만원대부터",
-"start": "2026-12-15",
-"until": "2026-12-17",
-"where": "11번가",
-"link": "https://www.hankooki.com/news/articleView.html?idxno=350865",
-"go": "https://www.11st.co.kr/"
 },
 {
 "brand": "LG유플러스 · 오뚜기몰",
