@@ -1,5 +1,60 @@
 [
 {
+"brand": "서울랜드 · KT 멤버십",
+"cat": "기타",
+"title": "종일권 71% 할인 15,000원",
+"desc": "정가 52,000원, KT 멤버십 회원 본인+동반 1인",
+"start": "2026-12-17",
+"until": "2026-12-31",
+"where": "서울랜드",
+"link": "https://www.m-i.kr/news/articleView.html?idxno=2032134",
+"go": "https://www.seoulland.co.kr/"
+},
+{
+"brand": "서울랜드 · 신한카드·삼성카드",
+"cat": "기타",
+"title": "종일권 21,900원·야간권 19,900원",
+"desc": "종일권 정가 52,000원, 신한·삼성카드 이용 고객 본인+동반 1인",
+"start": "2026-12-17",
+"until": "2027-01-31",
+"where": "서울랜드",
+"link": "https://www.m-i.kr/news/articleView.html?idxno=2032134",
+"go": "https://www.seoulland.co.kr/"
+},
+{
+"brand": "핑크퐁 · 아기상어 전시",
+"cat": "기타",
+"title": "아기상어 AI 체험 전시 입장권 반값",
+"desc": "'비커밍 샤크' 전시 해피 윈터 프로모션, 굿즈 특가도 함께 진행",
+"start": "2026-12-15",
+"until": "2027-01-31",
+"where": "서울 DDP 뮤지엄 전시 2관",
+"link": "https://www.kizmom.com/news/articleView.html?idxno=114637",
+"go": "https://ddp.or.kr/"
+},
+{
+"brand": "넷마블 · 하나 나라사랑카드",
+"cat": "페이",
+"title": "게임 결제액 100% 캐시백 (최대 2만원)",
+"desc": "넷마블 게임 19종, 하나Pay로 하나 나라사랑카드 결제 시 자동 참여, 1인 누적 2만원 한도",
+"start": "2026-12-15",
+"until": "2026-12-31",
+"where": "넷마블 웹상점·PC 클라이언트",
+"link": "https://www.issuetoday.co.kr/news/article.html?no=62424",
+"go": "https://www.netmarble.com/"
+},
+{
+"brand": "타임스퀘어 · 무신사 걸즈",
+"cat": "기타",
+"title": "겨울 시즌오프 최대 78% 할인",
+"desc": "영등포 타임스퀘어 매장 행사, 상품별 할인율 다름",
+"start": "2026-12-24",
+"until": "2027-01-10",
+"where": "영등포 타임스퀘어 무신사 걸즈",
+"link": "https://www.ibabynews.com/news/articleView.html?idxno=158425",
+"go": "https://www.timessquare.co.kr/"
+},
+{
 "brand": "롯데홈쇼핑 · 로보락",
 "cat": "기타",
 "title": "로보락 F25 울트라 청소기 50만원 할인",

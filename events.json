@@ -1,5 +1,28 @@
 [
 {
+"brand": "신한카드",
+"cat": "앱테크",
+"title": "매일 퀴즈 풀면 포인트, 월 30회 정답 시 최대 10,000P",
+"desc": "퀴즈팡팡 · SOL페이 회원, 틀려도 적립. 월 10회 최대 1,000P·20회 최대 5,000P·30회 최대 10,000P 랜덤, 카드 미소지 시 참여 제한될 수 있음",
+"start": "2026-01-01",
+"until": "2026-12-31",
+"where": "신한 SOL페이 앱",
+"link": "https://www.shinhancard.com/pconts/html/benefit/event/1237184_2239.html",
+"go": "https://www.shinhancard.com/",
+"img": "https://www.shinhancard.com/pconts/html/benefit/event/__icsFiles/afieldfile/2026/06/02/260601_quiz_sns.jpg"
+},
+{
+"brand": "GS25 · 친환경농산물자조금",
+"cat": "응모",
+"title": "샐러드 인증하면 GS25 상품권 100명 추첨",
+"desc": "친환경 샐러드 2종 중 하나 사고 동봉된 키캡 사진을 개인 SNS에 올리면 응모, 상품권 금액은 미공개",
+"start": "2026-12-17",
+"until": "2026-12-30",
+"where": "GS25 매장·인스타그램",
+"link": "https://www.segye.com/newsView/20261217513387",
+"go": "https://gs25.gsretail.com/"
+},
+{
 "brand": "타코벨",
 "cat": "응모",
 "title": "치즈 소스 무료 + 에어팟 맥스·에어랩 추첨",
