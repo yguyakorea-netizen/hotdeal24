@@ -1,5 +1,27 @@
 [
 {
+"brand": "KB국민카드 · GS25",
+"cat": "편의점",
+"title": "GS25 전 품목 20% 할인 (18일 오후 1시까지)",
+"desc": "KB국민 체크카드를 KB Pay에 등록하고 '바로할인' 전용 바코드로 결제 시, 17일 낮 12시부터 25시간만 진행",
+"start": "2026-12-17",
+"until": "2026-12-18",
+"where": "GS25 매장",
+"link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283971",
+"go": "https://m.kbcard.com/"
+},
+{
+"brand": "신세계백화점",
+"cat": "기타",
+"title": "명품·시계·주얼리 최대 7% 리워드",
+"desc": "신세계 제휴 삼성카드로 단일 브랜드 구매 시 금액대별 신백리워드 지급",
+"start": "2026-12-24",
+"until": "2026-12-27",
+"where": "신세계백화점 매장",
+"link": "https://www.newspim.com/news/view/20261213000080",
+"go": "https://www.shinsegae.com/"
+},
+{
 "brand": "네네치킨",
 "cat": "치킨",
 "title": "룰렛 돌리면 최대 7,000원 할인쿠폰",
