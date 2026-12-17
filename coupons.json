@@ -1,5 +1,38 @@
 [
 {
+"brand": "SK매직",
+"cat": "구독",
+"title": "온라인 구독하면 구독료 3개월분 포인트",
+"desc": "상담 없이 온라인에서 직접 계약하는 '다이렉트 구독' 고객 대상, SK매직몰 포인트로 지급",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "SK매직몰",
+"link": "https://www.ilovepc.co.kr/news/articleView.html?idxno=61588",
+"go": "https://www.skmagic.com/"
+},
+{
+"brand": "롯데하이마트 · 쿠쿠",
+"cat": "기타",
+"title": "카본매트 사면 가습기 반값",
+"desc": "쿠쿠 행사 대상 카본매트(싱글)와 초음파식 가습기(3.5L)를 함께 구매 시",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "롯데하이마트 매장",
+"link": "https://newneek.co/@saltylife/article/49484",
+"go": "https://www.e-himart.co.kr/"
+},
+{
+"brand": "철물로",
+"cat": "기타",
+"title": "철물·공구 5% 추가 할인쿠폰 (최대 1만원)",
+"desc": "1,000원 이상 구매 시, 회원당 1회 발급, 일부 상품 제외",
+"start": "2026-12-17",
+"until": "2026-12-31",
+"where": "철물로 온라인몰",
+"link": "https://www.specialtimes.co.kr/news/articleView.html?idxno=499326",
+"go": "https://77ro.co.kr/"
+},
+{
 "brand": "맘스터치",
 "cat": "버거",
 "title": "싸이버거+통새우버거 6,800원",
