@@ -1074,5 +1074,38 @@
 "where": "인천교통공사 공식 SNS",
 "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779198",
 "go": "https://www.ictr.or.kr/"
+},
+{
+"brand": "올웨이즈샤브",
+"cat": "응모",
+"title": "리뷰 쓰면 애플워치·에어랩 등 100명 추첨",
+"desc": "매장 식사 후 네이버 플레이스 영수증 리뷰 작성, 카운터 QR 폼에 캡처 제출. 영수증 1장당 1회",
+"start": "2026-12-11",
+"until": "2026-12-31",
+"where": "올웨이즈샤브 매장 → 네이버 플레이스",
+"link": "https://www.thebigdata.co.kr/view.php?ud=2026121116444262216cf2d78c68_23",
+"go": "https://map.naver.com/"
+},
+{
+"brand": "원그로브",
+"cat": "응모",
+"title": "영수증 사진 찍고 디지털 상품권 100명 추첨",
+"desc": "더그로브웨이 영수증 사진기 촬영 후 QR로 접속, 공식 인스타그램 이벤트 글에 크리스마스 메시지 댓글",
+"start": "2026-12-22",
+"until": "2026-12-27",
+"where": "서울 마곡 원그로브 더그로브웨이",
+"link": "https://www.newspim.com/news/view/20261209001060",
+"go": "https://map.naver.com/"
+},
+{
+"brand": "원그로브 · 크리스마스 마켓",
+"cat": "응모",
+"title": "마켓 영수증으로 매주 20명 디지털 상품권 추첨",
+"desc": "크리스마스 릴레이 마켓에서 구매한 영수증으로 응모, 30일까지 매주 추첨",
+"start": "2026-11-12",
+"until": "2026-12-30",
+"where": "서울 마곡 원그로브",
+"link": "https://www.newspim.com/news/view/20261209001060",
+"go": "https://map.naver.com/"
 }
 ]
