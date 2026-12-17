@@ -1,5 +1,40 @@
 [
 {
+"brand": "다이렉트 게임즈",
+"cat": "기타",
+"title": "PC게임 겨울 할인 사일런트 힐 f 79%",
+"desc": "사일런트 힐 f 19,800원·보더랜드4 슈퍼디럭스 45,000원(71%)·P의 거짓 32,100원(50%) 등, 게임별 종료 시각 다름",
+"start": "2026-12-17",
+"until": "2027-01-05",
+"where": "다이렉트 게임즈",
+"link": "https://directg.net/promotion/promotion_season.html",
+"go": "https://directg.net/",
+"img": "https://image.directg.net/S8eoeI4Ggd"
+},
+{
+"brand": "다이렉트 게임즈 · 네이버페이",
+"cat": "페이",
+"title": "카잔 사면 네이버페이 6,000P",
+"desc": "퍼스트 버서커: 카잔 6,000P, 셰이프 오브 드림즈·파이널 판타지 레조넌스 각 3,000P 쿠폰, 주문 건당 1회·1월 31일까지 등록",
+"start": "2026-12-17",
+"until": "2027-01-05",
+"where": "다이렉트 게임즈",
+"link": "https://directg.net/promotion/promotion_season.html",
+"go": "https://directg.net/",
+"img": "https://image.directg.net/S8eoeI4Ggd"
+},
+{
+"brand": "다이렉트 게임즈 · 토스",
+"cat": "페이",
+"title": "PC게임 2,000원 즉시할인",
+"desc": "토스 퀵계좌이체로 5만원 이상 결제 시, 기간 내 1회·중복 할인 불가",
+"start": "2026-10-01",
+"until": "2026-12-31",
+"where": "다이렉트 게임즈",
+"link": "https://directg.net/promotion/promotion_season.html",
+"go": "https://directg.net/"
+},
+{
 "brand": "KB국민카드 · GS25",
 "cat": "편의점",
 "title": "GS25 전 품목 20% 할인 (18일 오후 1시까지)",
