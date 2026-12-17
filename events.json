@@ -1,5 +1,28 @@
 [
 {
+"brand": "기획예산처",
+"cat": "응모",
+"title": "정책 투표하면 2만원 기프티콘 100명 추첨",
+"desc": "마음에 드는 정책 3개 고르고 이름·연락처 입력하면 응모",
+"start": "2026-12-15",
+"until": "2026-12-24",
+"where": "'2026 국민의 선택' 투표 페이지",
+"link": "https://mpb.opentest.kr/",
+"go": "https://mpb.opentest.kr/",
+"img": "https://mpb.opentest.kr/image/meta_img.jpg"
+},
+{
+"brand": "GS25",
+"cat": "응모",
+"title": "댓글로 상 제안하면 GS25 상품권 추첨",
+"desc": "21일부터 일주일간 GS25 공식 인스타그램에서 '명예의 전당'에 새로 만들 상을 제안·투표, 상품권 금액·당첨 인원은 미공개",
+"start": "2026-12-21",
+"until": "2026-12-27",
+"where": "GS25 공식 인스타그램",
+"link": "https://zdnet.co.kr/view/?no=20261217094627",
+"go": "https://gs25.gsretail.com/"
+},
+{
 "brand": "트레이더스 의정부점 · 삼성카드",
 "cat": "응모",
 "title": "음식물 처리기·차렵이불·올리브오일 추첨",
