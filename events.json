@@ -1,5 +1,28 @@
 [
 {
+"brand": "bhc",
+"cat": "무료",
+"title": "신메뉴 투표하면 15,000원 쿠폰팩",
+"desc": "bhc 앱에서 신메뉴 4종 중 선호 메뉴 투표 시 3,000원 쿠폰 5장. 모바일교환권 결제 고객은 2,026명 추첨 5,000원 쿠폰 자동 응모",
+"start": "2026-12-17",
+"until": "2026-12-31",
+"where": "bhc 앱",
+"link": "https://view.asiae.co.kr/article/2026121710365295935",
+"go": "https://www.bhc.co.kr/"
+},
+{
+"brand": "서울시",
+"cat": "응모",
+"title": "10대 뉴스 투표하고 치킨 50명·커피 300명 추첨",
+"desc": "서울시 정책 최대 3개 선택해 온라인 투표, 추첨 · 24일 오전 11시 투표 페이지에서 발표",
+"start": "2026-12-07",
+"until": "2026-12-18",
+"where": "서울시 10대 뉴스 투표 페이지",
+"link": "https://news.seoul.go.kr/gov/archives/582305",
+"go": "https://www.seoul.go.kr/",
+"img": "https://news.seoul.go.kr/gov/files/2026/12/1796601493685T6W4JFG3E1W61Z3Z0G2JSVOSS.png"
+},
+{
 "brand": "롯데시네마",
 "cat": "응모",
 "title": "'롯돌프' 찾으면 영화·매점 할인쿠폰",

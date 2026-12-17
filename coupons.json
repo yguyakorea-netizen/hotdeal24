@@ -1,5 +1,39 @@
 [
 {
+"brand": "G마켓 · 이마트 와우샵",
+"cat": "마트",
+"title": "첫 구매 50% 쿠폰 + 3,000원 할인",
+"desc": "와우샵 첫 구매 고객 1,000원 이상 최대 1,500원 할인, 와우샵 상품 2만원 이상이면 장바구니 3,000원 할인",
+"start": "2026-12-17",
+"until": "2026-12-31",
+"where": "G마켓 와우샵",
+"link": "https://www.shinsegaegroupnewsroom.com/gmarket-emart-wowshop/",
+"go": "https://www.gmarket.co.kr/",
+"img": "https://images.shinsegaegroupnewsroom.com/wp-content/uploads/2026/12/gmarket-emart-wowshop-thumbnail.jpg"
+},
+{
+"brand": "신한카드 · 유튜브 프리미엄·쿠팡 와우",
+"cat": "구독",
+"title": "유튜브 5,000원·쿠팡 와우 4,000원 캐시백",
+"desc": "최근 6개월 해당 서비스 신한카드 결제 이력 없는 회원, SOL페이 앱 신청 후 공식 웹사이트에서 결제(인앱결제 제외)",
+"start": "2026-12-16",
+"until": "2026-12-31",
+"where": "유튜브·쿠팡 공식 웹사이트",
+"link": "https://zdnet.co.kr/view/?no=20261216082201",
+"go": "https://www.shinhancard.com/"
+},
+{
+"brand": "신한카드 · 챗GPT·클로드·미드저니·커서",
+"cat": "구독",
+"title": "AI 구독료 최대 15,000원 캐시백",
+"desc": "누적 20달러 3,000원·40달러 6,000원·60달러 15,000원, 최근 6개월 결제 이력 없는 회원, SOL페이 앱 신청 필수·인앱결제 제외",
+"start": "2026-12-16",
+"until": "2026-12-31",
+"where": "각 AI 서비스 공식 웹사이트",
+"link": "https://zdnet.co.kr/view/?no=20261216082201",
+"go": "https://www.shinhancard.com/"
+},
+{
 "brand": "스타벅스",
 "cat": "카페",
 "title": "케이크·샌드위치 40% 타임딜 (17·18·21일)",
