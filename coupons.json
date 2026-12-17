@@ -1,5 +1,38 @@
 [
 {
+"brand": "맘스터치",
+"cat": "버거",
+"title": "싸이버거+통새우버거 6,800원",
+"desc": "두 버거 단품 함께 구매 시 · 매장·포장만(배달앱·자사앱·전화 제외) · 일부 매장 제외, 조기 종료 가능",
+"start": "2026-12-21",
+"until": "2026-12-24",
+"where": "맘스터치 매장",
+"link": "https://www.ggilbo.com/news/articleView.html?idxno=1199457",
+"go": "https://www.momstouch.co.kr/"
+},
+{
+"brand": "써브웨이",
+"cat": "버거",
+"title": "앱에서 필리 치즈스테이크 세트 사면 카도 피규어 증정",
+"desc": "앱 전용 '필리 치즈스테이크&카도피규어 세트' 구매 시, 아이디당 1회 · 2종 중 랜덤, 한정 수량",
+"start": "2026-12-16",
+"until": "2026-12-24",
+"where": "써브웨이 앱",
+"link": "https://sports.khan.co.kr/article/202612170321003/",
+"go": "https://www.subway.co.kr/"
+},
+{
+"brand": "이엠텍 · 비콰이엇",
+"cat": "기타",
+"title": "PC 케이스·쿨러·파워 최대 25% 할인",
+"desc": "비콰이엇 PC 부품 56종 대상 · 한정 수량, 소진 시 조기 종료",
+"start": "2026-12-17",
+"until": "2026-12-31",
+"where": "레드빗몰(이엠텍 공식 쇼핑몰)",
+"link": "https://www.bodnara.co.kr/bbs/article.html?num=215866",
+"go": "https://www.emtek.co.kr/"
+},
+{
 "brand": "쿠팡이츠 · 노브랜드",
 "cat": "마트",
 "title": "첫 주문 최대 5,000원 할인",
