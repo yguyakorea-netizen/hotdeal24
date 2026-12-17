@@ -1,5 +1,38 @@
 [
 {
+"brand": "매머드커피",
+"cat": "카페",
+"title": "겨울 신메뉴 500원 할인 (18일까지)",
+"desc": "클래식 뱅쇼·군고구마 프라페·윈터 체리 초콜릿 프라페 구매 시, 앱 쿠폰 사용",
+"start": "2026-12-17",
+"until": "2026-12-18",
+"where": "매머드오더 앱",
+"link": "https://www.asiatoday.co.kr/kn/view.php?key=20261215001432186",
+"go": "https://mmthcoffee.com/"
+},
+{
+"brand": "정관장",
+"cat": "기타",
+"title": "20만원 이상 4만원·40만원 이상 8만원 할인",
+"desc": "정관장 멤버스 회원 1인 1회, 실결제금액 기준. 활기력·에브리타임 아웃도어는 2+1",
+"start": "2026-12-04",
+"until": "2026-12-27",
+"where": "정관장",
+"link": "https://www.newspim.com/news/view/20261204000051",
+"go": "https://www.kgcshop.co.kr/"
+},
+{
+"brand": "하루올데이",
+"cat": "기타",
+"title": "강아지 영양제·간식 최대 49% 할인",
+"desc": "10개 품목 대상, 2만원 이상 1,000원 할인·2개 이상 세트 구매 시 10% 추가 할인",
+"start": "2026-12-10",
+"until": "2026-12-27",
+"where": "하루올데이",
+"link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028716",
+"go": "https://haruallday.com/"
+},
+{
 "brand": "롯데백화점 · 롯데아울렛",
 "cat": "기타",
 "title": "스포츠·레저 겨울 아우터 최대 80% 할인",
