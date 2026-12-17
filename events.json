@@ -1,5 +1,27 @@
 [
 {
+"brand": "한국환경공단 · 에어코리아",
+"cat": "응모",
+"title": "설문하면 GS25 5,000원권 200명 추첨",
+"desc": "에어코리아 고객만족도 설문 제출자 중 추첨, 개인정보 수집 동의 필요, 중복 참여 불가",
+"start": "2026-12-16",
+"until": "2026-12-31",
+"where": "에어코리아 누리집",
+"link": "https://airkorea.or.kr/web/eventPopup",
+"go": "https://www.airkorea.or.kr/web/"
+},
+{
+"brand": "bhc",
+"cat": "응모",
+"title": "모바일 상품권 쓰면 5,000원 쿠폰 2,026명 추첨",
+"desc": "bhc 앱에서 모바일 상품권으로 주문하면 자동 응모",
+"start": "2026-12-17",
+"until": "2026-12-31",
+"where": "bhc 앱",
+"link": "https://view.asiae.co.kr/article/2026121710365295935",
+"go": "https://www.bhc.co.kr/"
+},
+{
 "brand": "네이버시리즈",
 "cat": "무료",
 "title": "원피스·슬램덩크·나루토 무료 대여권",

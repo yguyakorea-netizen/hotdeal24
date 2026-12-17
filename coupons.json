@@ -1,5 +1,38 @@
 [
 {
+"brand": "세븐일레븐 · BC카드",
+"cat": "편의점",
+"title": "제철 비빔밥 시리즈 20% 할인",
+"desc": "'시경 픽 제철 비빔밥' 전 상품, BC카드로 결제 시",
+"start": "2026-12-17",
+"until": "2026-12-31",
+"where": "세븐일레븐 매장",
+"link": "https://zdnet.co.kr/view/?no=20261217104913",
+"go": "https://www.7-eleven.co.kr/"
+},
+{
+"brand": "타임스퀘어 · 후아유",
+"cat": "기타",
+"title": "겨울 시즌오프 최대 50% 할인",
+"desc": "영등포 타임스퀘어 매장 행사, 상품별 할인율 다름",
+"start": "2026-12-17",
+"until": "2027-01-03",
+"where": "타임스퀘어 영등포",
+"link": "https://www.ibabynews.com/news/articleView.html?idxno=158425",
+"go": "https://www.timessquare.co.kr/"
+},
+{
+"brand": "타임스퀘어 · 디키즈",
+"cat": "기타",
+"title": "겨울 시즌오프 최대 50% 할인",
+"desc": "영등포 타임스퀘어 매장 행사, 상품별 할인율 다름",
+"start": "2026-12-17",
+"until": "2027-01-31",
+"where": "타임스퀘어 영등포",
+"link": "https://www.ibabynews.com/news/articleView.html?idxno=158425",
+"go": "https://www.timessquare.co.kr/"
+},
+{
 "brand": "농협 하나로마트",
 "cat": "마트",
 "title": "설 선물세트 사전예약 최대 50% 할인",
