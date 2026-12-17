@@ -1,5 +1,60 @@
 [
 {
+"brand": "네이버시리즈",
+"cat": "무료",
+"title": "원피스·슬램덩크·나루토 무료 대여권",
+"desc": "킹덤·단다단 등 인기 만화 단행본, 작품별 무료 기간 다름. 대상 작품 구매 시 쿠키 최대 100개",
+"start": "2026-12-18",
+"until": "2026-12-31",
+"where": "네이버시리즈 앱",
+"link": "https://zdnet.co.kr/view/?no=20261217220110",
+"go": "https://series.naver.com/"
+},
+{
+"brand": "네이버시리즈 · 약한영웅",
+"cat": "무료",
+"title": "웹툰 '약한영웅' 전편 무료 대여",
+"desc": "대여 이용권으로 전 회차 감상, 이용권은 받은 뒤 24시간 동안 사용",
+"start": "2026-12-21",
+"until": "2026-12-25",
+"where": "네이버시리즈 앱",
+"link": "https://zdnet.co.kr/view/?no=20261217220110",
+"go": "https://series.naver.com/"
+},
+{
+"brand": "네이버시리즈 · 전지적 독자 시점",
+"cat": "무료",
+"title": "웹소설 '전독시' 외전 100화 무료",
+"desc": "외전 최종장 연재 재개 기념, 일주일 동안 무료 공개",
+"start": "2026-12-25",
+"until": "2026-12-31",
+"where": "네이버시리즈 앱",
+"link": "https://zdnet.co.kr/view/?no=20261217220110",
+"go": "https://series.naver.com/"
+},
+{
+"brand": "네이버시리즈 · 미드나잇 쇼퍼",
+"cat": "무료",
+"title": "신작 웹소설 무료 이용권 10장 + 쿠키",
+"desc": "공모전 로맨스 대상작 출시 기념 이벤트",
+"start": "2026-12-17",
+"until": "2026-12-23",
+"where": "네이버시리즈 앱",
+"link": "https://zdnet.co.kr/view/?no=20261217220110",
+"go": "https://series.naver.com/"
+},
+{
+"brand": "문피아",
+"cat": "무료",
+"title": "올해 인기 웹소설 21일간 일부 회차 무료",
+"desc": "작품마다 무료 회차 다름. 유료 회차 30화 보면 2,027명 추첨해 1,000골드",
+"start": "2026-12-24",
+"until": "2027-01-13",
+"where": "문피아 앱·사이트",
+"link": "https://www.gamevu.co.kr/news/articleView.html?idxno=63289",
+"go": "https://www.munpia.com/"
+},
+{
 "brand": "기획예산처",
 "cat": "응모",
 "title": "정책 투표하면 2만원 기프티콘 100명 추첨",
@@ -1141,60 +1196,5 @@
 "where": "서울 마곡 원그로브",
 "link": "https://www.newspim.com/news/view/20261209001060",
 "go": "https://map.naver.com/"
-},
-{
-"brand": "네이버시리즈",
-"cat": "무료",
-"title": "원피스·슬램덩크·나루토 무료 대여권",
-"desc": "킹덤·단다단 등 인기 만화 단행본, 작품별 무료 기간 다름. 대상 작품 구매 시 쿠키 최대 100개",
-"start": "2026-12-18",
-"until": "2026-12-31",
-"where": "네이버시리즈 앱",
-"link": "https://zdnet.co.kr/view/?no=20261217220110",
-"go": "https://series.naver.com/"
-},
-{
-"brand": "네이버시리즈 · 약한영웅",
-"cat": "무료",
-"title": "웹툰 '약한영웅' 전편 무료 대여",
-"desc": "대여 이용권으로 전 회차 감상, 이용권은 받은 뒤 24시간 동안 사용",
-"start": "2026-12-21",
-"until": "2026-12-25",
-"where": "네이버시리즈 앱",
-"link": "https://zdnet.co.kr/view/?no=20261217220110",
-"go": "https://series.naver.com/"
-},
-{
-"brand": "네이버시리즈 · 전지적 독자 시점",
-"cat": "무료",
-"title": "웹소설 '전독시' 외전 100화 무료",
-"desc": "외전 최종장 연재 재개 기념, 일주일 동안 무료 공개",
-"start": "2026-12-25",
-"until": "2026-12-31",
-"where": "네이버시리즈 앱",
-"link": "https://zdnet.co.kr/view/?no=20261217220110",
-"go": "https://series.naver.com/"
-},
-{
-"brand": "네이버시리즈 · 미드나잇 쇼퍼",
-"cat": "무료",
-"title": "신작 웹소설 무료 이용권 10장 + 쿠키",
-"desc": "공모전 로맨스 대상작 출시 기념 이벤트",
-"start": "2026-12-17",
-"until": "2026-12-23",
-"where": "네이버시리즈 앱",
-"link": "https://zdnet.co.kr/view/?no=20261217220110",
-"go": "https://series.naver.com/"
-},
-{
-"brand": "문피아",
-"cat": "무료",
-"title": "올해 인기 웹소설 21일간 일부 회차 무료",
-"desc": "작품마다 무료 회차 다름. 유료 회차 30화 보면 2,027명 추첨해 1,000골드",
-"start": "2026-12-24",
-"until": "2027-01-13",
-"where": "문피아 앱·사이트",
-"link": "https://www.gamevu.co.kr/news/articleView.html?idxno=63289",
-"go": "https://www.munpia.com/"
 }
 ]
