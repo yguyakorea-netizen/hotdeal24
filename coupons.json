@@ -1,5 +1,27 @@
 [
 {
+"brand": "쿠팡이츠 · 노브랜드",
+"cat": "마트",
+"title": "첫 주문 최대 5,000원 할인",
+"desc": "노브랜드 첫 주문 고객 · 2만원 이상 2,500원, 4만원 이상 5,000원 쿠폰 자동 적용, 전국 156개 매장",
+"start": "2026-12-17",
+"until": "2026-12-31",
+"where": "쿠팡이츠 앱 장보기·쇼핑",
+"link": "https://view.asiae.co.kr/article/2026121708431460531",
+"go": "https://www.coupangeats.com/"
+},
+{
+"brand": "샤브올데이",
+"cat": "기타",
+"title": "앱 가입하면 5,000원 할인쿠폰",
+"desc": "멤버십 앱 신규 가입 고객 · 가입일부터 90일간 사용, 일부 매장 제외(앱에서 확인)",
+"start": "2026-12-02",
+"until": "2026-12-31",
+"where": "샤브올데이 멤버십 앱 → 매장",
+"link": "https://www.newstap.co.kr/news/articleView.html?idxno=338889",
+"go": "https://pf.kakao.com/_gxoxhyG"
+},
+{
 "brand": "G마켓 · 이마트 와우샵",
 "cat": "마트",
 "title": "첫 구매 50% 쿠폰 + 3,000원 할인",
