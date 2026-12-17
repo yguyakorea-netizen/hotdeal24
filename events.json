@@ -1,5 +1,51 @@
 [
 {
+"brand": "서울시",
+"cat": "응모",
+"title": "온라인 게임·투어하고 치킨·피자·커피 480명 추첨",
+"desc": "'오늘밤 서울은?' 이벤트 3종 각각 응모, 개인정보 입력 필요. 발표 1/8",
+"start": "2026-12-10",
+"until": "2026-12-31",
+"where": "캠페인 페이지",
+"link": "https://mediahub.seoul.go.kr/archives/2020311",
+"go": "https://www.seoul.go.kr/",
+"img": "https://mediahub.seoul.go.kr/uploads/mediahub/2026/12/ndZAeQOSJUohZvvYxLKMURuijlcnQnoV.jpg?ver=1.0"
+},
+{
+"brand": "인천시 · 다음",
+"cat": "응모",
+"title": "응원글 쓰면 상품권 3만원 20명·메가커피 200명",
+"desc": "G20 인천 유치 응원글 작성·서명, 이름·연락처 입력. 카드뉴스 공유하면 치킨 20명·컴포즈커피 200명 별도 추첨. 발표 1/8",
+"start": "2026-11-16",
+"until": "2026-12-31",
+"where": "캠페인 페이지",
+"link": "https://campaign.daum-kg.net/2028g20incheon/m/index.html",
+"go": "https://www.incheon.go.kr/",
+"img": "https://campaign.daum-kg.net/2028g20incheon/img/og-image.jpg"
+},
+{
+"brand": "네이버지도",
+"cat": "앱테크",
+"title": "스티커 누르고 네이버페이 포인트 응모",
+"desc": "발견탭 '2026 발견 리포트' 선물상자 이벤트",
+"start": "2026-12-18",
+"until": "2026-12-24",
+"where": "네이버지도 앱 발견탭",
+"link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97946",
+"go": "https://map.naver.com/"
+},
+{
+"brand": "네이버지도",
+"cat": "앱테크",
+"title": "집까지 길안내 완료하면 포인트 증정",
+"desc": "이동탭 '네이버지도와 집으로 가자', 집 주소로 길안내 완료 시",
+"start": "2026-12-23",
+"until": "2026-12-29",
+"where": "네이버지도 앱 이동탭",
+"link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97946",
+"go": "https://map.naver.com/"
+},
+{
 "brand": "신세계몰",
 "cat": "응모",
 "title": "뷰티 사고 응모하면 뷰티기기·스벅 커피 100명 추첨",

@@ -1,5 +1,60 @@
 [
 {
+"brand": "네이버 하이엔드",
+"cat": "기타",
+"title": "A.P.C.·골든구스·투미 최대 80% 할인",
+"desc": "네이버 홀리데이+세일, 10만원 이상 20% 쿠폰(최대 10만원) 매일 자정 앱 선착순",
+"start": "2026-12-10",
+"until": "2026-12-24",
+"where": "네이버플러스 스토어 앱 하이엔드",
+"link": "https://zdnet.co.kr/view/?no=20261217215908",
+"go": "https://shopping.naver.com/"
+},
+{
+"brand": "현대프리미엄아울렛 대전점 · 네파·아이더",
+"cat": "기타",
+"title": "아웃도어 최대 70% 할인",
+"desc": "1층 이벤트플라자 메리 아우터 페스타",
+"start": "2026-12-18",
+"until": "2026-12-24",
+"where": "현대프리미엄아울렛 대전점",
+"link": "https://www.cctoday.co.kr/news/articleView.html?idxno=2242350",
+"go": "https://www.ehyundai.com/"
+},
+{
+"brand": "현대프리미엄아울렛 대전점 · 모조에스핀",
+"cat": "기타",
+"title": "가을·겨울 여성복 최대 85% 할인",
+"desc": "1층 팝업스토어, 모조에스핀·알렉시스N 가을·겨울 상품",
+"start": "2026-12-21",
+"until": "2026-12-24",
+"where": "현대프리미엄아울렛 대전점",
+"link": "https://www.cctoday.co.kr/news/articleView.html?idxno=2242350",
+"go": "https://www.ehyundai.com/"
+},
+{
+"brand": "네이버 · 서린씨앤아이",
+"cat": "기타",
+"title": "PC 부품 최대 30% 할인",
+"desc": "네이버 홀리데이+세일, 멤버십 쿠폰 최대 7만원(매일 0시·10시·18시 선착순)",
+"start": "2026-12-10",
+"until": "2026-12-24",
+"where": "네이버 서린씨앤아이몰",
+"link": "https://www.cnet.co.kr/view/?no=20261214162243",
+"go": "https://shopping.naver.com/"
+},
+{
+"brand": "네이버 · 마이크로닉스",
+"cat": "기타",
+"title": "공유기 23%·CPU 쿨러 20% 할인",
+"desc": "디링크 공유기·랜카드 23%, 겜디아스 쿨러 20%, 애즈락 파워 10%. 멤버십 쿠폰 최대 7만원(선착순)",
+"start": "2026-12-10",
+"until": "2026-12-24",
+"where": "네이버 공식 스토어",
+"link": "https://www.weeklypost.kr/news/articleView.html?idxno=12372",
+"go": "https://shopping.naver.com/"
+},
+{
 "brand": "SKT T멤버십 · 뚜레쥬르",
 "cat": "베이커리",
 "title": "23일 하루 뚜레쥬르 30% 할인 (최대 6,000원)",
