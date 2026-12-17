@@ -1,5 +1,84 @@
 [
 {
+"brand": "스타벅스",
+"cat": "카페",
+"title": "케이크·샌드위치 40% 타임딜 (17·18·21일)",
+"desc": "12/17·18·21 오전 11시~오후 1시 딱 2시간, 날짜별 대상 푸드가 다름",
+"start": "2026-12-17",
+"until": "2026-12-21",
+"where": "스타벅스 앱 온라인 스토어",
+"link": "https://www.shinsegaegroupnewsroom.com/sweet-delights-special-exhibition/",
+"go": "https://www.starbucks.co.kr/",
+"img": "https://images.shinsegaegroupnewsroom.com/wp-content/uploads/2026/12/sweet-delights-special-exhibition-thumbnail.jpg"
+},
+{
+"brand": "스타벅스",
+"cat": "카페",
+"title": "온라인 스토어 6% 쿠폰 + 푸드 최대 15% 할인",
+"desc": "2만원 이상 구매 시 6% 장바구니 쿠폰(최대 3,000원), 파베 초콜릿 세트 15%·티라미수 롤케이크 10% 할인",
+"start": "2026-12-17",
+"until": "2026-12-31",
+"where": "스타벅스 앱 온라인 스토어",
+"link": "https://www.shinsegaegroupnewsroom.com/sweet-delights-special-exhibition/",
+"go": "https://www.starbucks.co.kr/",
+"img": "https://images.shinsegaegroupnewsroom.com/wp-content/uploads/2026/12/sweet-delights-special-exhibition-thumbnail.jpg"
+},
+{
+"brand": "롯데시네마",
+"cat": "영화",
+"title": "멜론 팝콘 맛보기 500원",
+"desc": "신메뉴 멜론 팝콘 소량 맛보기 상품, 한정 판매 (멜론 팝콘은 전국 37개 영화관에서 판매)",
+"start": "2026-12-17",
+"until": "2026-12-23",
+"where": "롯데시네마 매점",
+"link": "https://zdnet.co.kr/view/?no=20261217094410",
+"go": "https://www.lottecinema.co.kr/"
+},
+{
+"brand": "세븐일레븐",
+"cat": "편의점",
+"title": "글로벌 디저트 7종 2개 사면 20% 할인",
+"desc": "오하요 브륄레밀크·저지우유푸딩, 생 초코파이, 토라쿠푸딩 등 7종 중 2개 이상 구매 시",
+"start": "2026-12-14",
+"until": "2026-12-31",
+"where": "세븐일레븐 매장",
+"link": "https://www.newspim.com/news/view/20261213000081",
+"go": "https://www.7-eleven.co.kr/"
+},
+{
+"brand": "GS25",
+"cat": "편의점",
+"title": "딸기·밀감·연어·계란 등 신선식품 최대 50% 할인",
+"desc": "신선식품 100여종 대상, 상품별 할인율 다름. 매장별 취급 상품은 확인 필요",
+"start": "2026-12-14",
+"until": "2026-12-22",
+"where": "GS25 매장",
+"link": "https://www.slist.kr/news/articleView.html?idxno=789494",
+"go": "https://gs25.gsretail.com/"
+},
+{
+"brand": "이마트24",
+"cat": "편의점",
+"title": "붕어빵 2개 사면 50% 할인",
+"desc": "성수310 솔티초코·달콤호떡 붕어빵(4개입 4,900원) 등 2개 이상, 행사카드 결제 시. 대상 카드는 매장에서 확인",
+"start": "2026-12-14",
+"until": "2026-12-31",
+"where": "이마트24 매장",
+"link": "https://www.slist.kr/news/articleView.html?idxno=789505",
+"go": "https://www.emart24.co.kr/"
+},
+{
+"brand": "네이버 · 빅토리녹스",
+"cat": "기타",
+"title": "주방칼 최대 31% 할인",
+"desc": "스테이크·치즈·빵칼 최대 31%, 과도 최대 27%. 매일 선착순 쿠폰·알림받기 쿠폰 추가",
+"start": "2026-12-11",
+"until": "2026-12-24",
+"where": "네이버 홀리데이+세일",
+"link": "https://www.thepublic.kr/news/articleView.html?idxno=331014",
+"go": "https://www.victorinox.com/"
+},
+{
 "brand": "매머드커피",
 "cat": "카페",
 "title": "겨울 신메뉴 500원 할인 (18일까지)",

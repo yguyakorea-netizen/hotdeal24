@@ -1,5 +1,38 @@
 [
 {
+"brand": "롯데시네마",
+"cat": "응모",
+"title": "'롯돌프' 찾으면 영화·매점 할인쿠폰",
+"desc": "이벤트 페이지에서 크리스마스 미션 참여. 쿠폰 쓰면 롯데호텔 숙박권·라세느 식사권 추첨",
+"start": "2026-12-17",
+"until": "2026-12-27",
+"where": "롯데시네마 이벤트 페이지",
+"link": "https://www.newspim.com/news/view/20261217000162",
+"go": "https://www.lottecinema.co.kr/"
+},
+{
+"brand": "세븐일레븐",
+"cat": "응모",
+"title": "디저트 투표하고 3,000원 상품권 100명 추첨",
+"desc": "공식 인스타그램에서 가장 좋아하는 글로벌 디저트에 투표, 18일 마감",
+"start": "2026-12-13",
+"until": "2026-12-18",
+"where": "세븐일레븐 공식 인스타그램",
+"link": "https://www.newspim.com/news/view/20261213000081",
+"go": "https://www.7-eleven.co.kr/"
+},
+{
+"brand": "SK매직",
+"cat": "응모",
+"title": "산타선물 당첨되면 구독료 전액 포인트로",
+"desc": "SK매직몰 '산타선물' 배너에서 응모, 당첨 시 계약기간 구독료만큼 몰 포인트 지급. 당첨 인원은 미공개",
+"start": "2026-12-15",
+"until": "2026-12-25",
+"where": "SK매직몰",
+"link": "https://www.infostockdaily.co.kr/news/articleView.html?idxno=219278",
+"go": "https://www.skmagic.com/"
+},
+{
 "brand": "인천시",
 "cat": "응모",
 "title": "설문하고 커피쿠폰 1만원 100명 추첨",
