@@ -1,5 +1,82 @@
 [
 {
+"brand": "굿스마일코리아",
+"cat": "기타",
+"title": "피규어 크리스마스 세일 최대 40% 할인",
+"desc": "재고 상품 한정, 결제 완료 순으로 소진·조기 품절 가능, 21일부터 순차 발송",
+"start": "2026-12-18",
+"until": "2026-12-20",
+"where": "굿스마일코리아 홈페이지 '세일' 메뉴",
+"link": "https://bbs.ruliweb.com/news/board/1002/read/2446559",
+"go": "https://brand.naver.com/goodsmilekr"
+},
+{
+"brand": "먹깨비 · 양구군",
+"cat": "배달",
+"title": "배달 4,000원 할인 (20일까지)",
+"desc": "양구군 먹깨비에서 15,000원 이상 바로결제, 1인 1회, 예산 소진 시 조기 종료, 양구사랑상품권 캐시백과 중복 가능",
+"start": "2026-12-10",
+"until": "2026-12-20",
+"where": "먹깨비 앱 (강원 양구군)",
+"link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094587",
+"go": "https://apps.apple.com/kr/app/%EB%A8%B9%EA%B9%A8%EB%B9%84-%ED%95%A0%EC%9D%B8%EC%97%90-%EC%A7%80%EC%97%AD%ED%99%94%ED%8F%90%EB%A5%BC-%EB%8D%94%ED%95%98%EB%8B%A4/id1355591390"
+},
+{
+"brand": "먹깨비 · 양구군",
+"cat": "배달",
+"title": "크리스마스 배달 4,000원 쿠폰",
+"desc": "양구군 먹깨비에서 12,000원 이상 주문, 하루 1회, 예산 소진 시 조기 종료",
+"start": "2026-12-24",
+"until": "2026-12-27",
+"where": "먹깨비 앱 (강원 양구군)",
+"link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094587",
+"go": "https://apps.apple.com/kr/app/%EB%A8%B9%EA%B9%A8%EB%B9%84-%ED%95%A0%EC%9D%B8%EC%97%90-%EC%A7%80%EC%97%AD%ED%99%94%ED%8F%90%EB%A5%BC-%EB%8D%94%ED%95%98%EB%8B%A4/id1355591390"
+},
+{
+"brand": "롯데백화점 대전점",
+"cat": "기타",
+"title": "겨울 침구 최대 70% 할인",
+"desc": "슬립앤슬립·운현궁 최대 70%, 나이스필 극세사·양모 이불 최대 50%, 지하 1층 이벤트홀",
+"start": "2026-12-18",
+"until": "2026-12-24",
+"where": "롯데백화점 대전점 매장",
+"link": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553793635",
+"go": "https://www.lotteshopping.com/"
+},
+{
+"brand": "롯데백화점 대전점",
+"cat": "기타",
+"title": "와인 최대 70% 할인",
+"desc": "롯데 와인 위크, 지하 1층 와인 매장, 구매 금액별 모바일 상품권 증정",
+"start": "2026-12-18",
+"until": "2026-12-27",
+"where": "롯데백화점 대전점 매장",
+"link": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553793635",
+"go": "https://www.lotteshopping.com/"
+},
+{
+"brand": "롯데백화점 대전점",
+"cat": "기타",
+"title": "아동복 최대 30%·유아복 20% 할인",
+"desc": "베네통키즈 등 최대 30%, 압소바·오가닉맘 20%, 6층, 금액대별 모바일 상품권 증정",
+"start": "2026-12-18",
+"until": "2026-12-25",
+"where": "롯데백화점 대전점 매장",
+"link": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553793635",
+"go": "https://www.lotteshopping.com/"
+},
+{
+"brand": "롯데백화점 상인점 · 모에",
+"cat": "기타",
+"title": "겨울 여성복 최대 70% 할인",
+"desc": "바지·재킷·원피스 등 겨울 베스트 상품전, 3층 특설행사장",
+"start": "2026-12-21",
+"until": "2026-12-27",
+"where": "롯데백화점 상인점 매장 (대구)",
+"link": "https://www.idaegu.co.kr/news/articleView.html?idxno=568808",
+"go": "https://www.lotteshopping.com/"
+},
+{
 "brand": "다이렉트 게임즈",
 "cat": "기타",
 "title": "PC게임 겨울 할인 사일런트 힐 f 79%",
