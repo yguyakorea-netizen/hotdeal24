@@ -1,5 +1,38 @@
 [
 {
+"brand": "롯데홈쇼핑 · 로보락",
+"cat": "기타",
+"title": "로보락 F25 울트라 청소기 50만원 할인",
+"desc": "19일 하루 '엘쇼' 특집 방송에서 판매",
+"start": "2026-12-19",
+"until": "2026-12-19",
+"where": "롯데홈쇼핑 방송",
+"link": "https://daily.hankooki.com/news/articleView.html?idxno=1436457",
+"go": "https://www.lotteimall.com/"
+},
+{
+"brand": "롯데월드 민속박물관",
+"cat": "기타",
+"title": "체험 공연 '비공식 클래스' 예매 20% 할인",
+"desc": "정가 55,000원, 1월 8~17일 공연분을 12월 21~25일에 사전 예매 시",
+"start": "2026-12-21",
+"until": "2026-12-25",
+"where": "롯데월드 민속박물관",
+"link": "https://daily.hankooki.com/news/articleView.html?idxno=1436457",
+"go": "https://adventure.lotteworld.com/"
+},
+{
+"brand": "신한카드 · 고향사랑기부제",
+"cat": "페이",
+"title": "10만원 기부하면 1만 포인트 + 답례품 3만원",
+"desc": "신한 SOL페이 쇼핑혜택 거쳐 위기브에서 10만원 이상 기부 시 10% 적립(최대 2만P), 경품 룰렛 1회, 10만원까지 전액 세액공제",
+"start": "2026-10-22",
+"until": "2026-12-31",
+"where": "신한 SOL페이 앱",
+"link": "https://www.shinhancard.com/pconts/html/benefit/event/2014671_2239.html",
+"go": "https://www.shinhancard.com/"
+},
+{
 "brand": "SK매직",
 "cat": "구독",
 "title": "온라인 구독하면 구독료 3개월분 포인트",

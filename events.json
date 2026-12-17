@@ -1,5 +1,27 @@
 [
 {
+"brand": "타코벨",
+"cat": "응모",
+"title": "치즈 소스 무료 + 에어팟 맥스·에어랩 추첨",
+"desc": "더강남·신촌점 체험 부스에서 카카오톡 채널 친구 추가 화면 제시, 소진 시 조기 종료",
+"start": "2026-12-18",
+"until": "2026-12-24",
+"where": "타코벨 더강남점·신촌점",
+"link": "https://www.newstap.co.kr/news/articleView.html?idxno=340355",
+"go": "https://www.tacobell.co.kr/"
+},
+{
+"brand": "빙그레 · 씨라이프 아쿠아리움",
+"cat": "기타",
+"title": "스탬프 모으면 떡붕어싸만코 증정",
+"desc": "아쿠아리움 관람하며 스탬프 투어 미션 완료 시, 입장 조건은 현장 확인",
+"start": "2026-12-18",
+"until": "2027-02-13",
+"where": "씨라이프 코엑스·부산 아쿠아리움",
+"link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029194",
+"go": "https://www.bing.co.kr/"
+},
+{
 "brand": "이엠텍 · 비콰이엇",
 "cat": "기타",
 "title": "포토 후기 쓰면 네이버페이 최대 3만원",
