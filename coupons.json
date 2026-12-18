@@ -1,5 +1,27 @@
 [
 {
+"brand": "네이버 노크잇",
+"cat": "기타",
+"title": "노크잇 어워즈 최대 70% 할인",
+"desc": "3만원 이상 12% 쿠폰(최대 4만원), 매일 선착순 20% 쿠폰(최대 10만원), 네이버플러스 멤버십 5% 추가 쿠폰",
+"start": "2026-12-17",
+"until": "2026-12-27",
+"where": "네이버플러스 스토어 노크잇",
+"link": "https://www.gamevu.co.kr/news/articleView.html?idxno=63289",
+"go": "https://shopping.naver.com/"
+},
+{
+"brand": "현대그린푸드 · 그리팅몰",
+"cat": "마트",
+"title": "홀리데이 간편식·밀키트 최대 15% 할인",
+"desc": "'홀리데이 앳 홈' 기획전, 간편식 38종·밀키트·케이크 10~15% 할인, 와규·한우 정육은 21일까지 예약 시 24일 배송",
+"start": "2026-12-18",
+"until": "2026-12-25",
+"where": "그리팅몰 (온라인)",
+"link": "https://www.seoulfn.com/news/articleView.html?idxno=646170",
+"go": "https://www.greating.co.kr/"
+},
+{
 "brand": "SKT T멤버십 · 투썸플레이스",
 "cat": "카페",
 "title": "아침 9~11시 음료 5종 40% 할인",

@@ -1,5 +1,38 @@
 [
 {
+"brand": "KT&G 상상마당",
+"cat": "무료",
+"title": "홍대 전시 '천성: NATURE' 무료 관람",
+"desc": "상상마당 홍대 갤러리 3~5층, 누구나 무료 입장, 월요일·1월 1일·설 당일 휴관",
+"start": "2026-12-18",
+"until": "2027-02-28",
+"where": "KT&G 상상마당 홍대",
+"link": "https://www.seoulfn.com/news/articleView.html?idxno=646170",
+"go": "https://www.sangsangmadang.com/"
+},
+{
+"brand": "문피아",
+"cat": "무료",
+"title": "연참 달리기 매일 무료 이용권 10장",
+"desc": "작품별 여러 회차 연재, 연재일마다 무료 이용권 10장 지급, 대상 작품은 앱·홈페이지 확인",
+"start": "2026-12-20",
+"until": "2026-12-23",
+"where": "문피아 앱·홈페이지",
+"link": "https://www.gamevu.co.kr/news/articleView.html?idxno=63289",
+"go": "https://www.munpia.com/"
+},
+{
+"brand": "네이버시리즈 · 고수",
+"cat": "무료",
+"title": "웹툰 '고수' 전편 무료 대여",
+"desc": "시리즈 슈퍼위크, 대여 이용권으로 전편 무료(발급 후 24시간), 유료 10화 감상 시 5쿠키",
+"start": "2026-12-28",
+"until": "2027-01-01",
+"where": "네이버시리즈 앱",
+"link": "https://www.gamevu.co.kr/news/articleView.html?idxno=63289",
+"go": "https://series.naver.com/"
+},
+{
 "brand": "삼양식품",
 "cat": "무료",
 "title": "명동 번잇오프 참여하면 구운 계란·불닭소스 무료",
