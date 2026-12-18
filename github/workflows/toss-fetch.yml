@@ -1,0 +1,31 @@
+name: 토스 딜 조회
+on:
+  workflow_dispatch:
+    inputs:
+      items:
+        description: '상품번호 목록 (공백 구분)'
+        required: true
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: 토스 상품 조회
+        env:
+          TOSS_ACCESS_KEY: ${{ secrets.TOSS_ACCESS_KEY }}
+          TOSS_SECRET_KEY: ${{ secrets.TOSS_SECRET_KEY }}
+          TOSS_PUBLISHER_ID: ${{ secrets.TOSS_PUBLISHER_ID }}
+        run: |
+          curl -s https://api.ipify.org; echo
+          python3 scripts/toss_fetch.py ${{ inputs.items }}
+      - name: 저장
+        run: |
+          git config user.name yguyakorea-netizen
+          git config user.email yguyakorea-netizen@users.noreply.github.com
+          git add toss_deals.json
+          git diff --cached --quiet && exit 0
+          git commit -m "토스 딜 조회 결과"
+          git push
