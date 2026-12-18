@@ -1,5 +1,27 @@
 [
 {
+"brand": "SKT T멤버십 · 투썸플레이스",
+"cat": "카페",
+"title": "아침 9~11시 음료 5종 40% 할인",
+"desc": "T멤버십 VIP 대상, 매일 오전 9~11시 아메리카노·카페라떼·뱅쇼 등 5종, 하루 1회·월 최대 5회",
+"start": "2026-12-01",
+"until": "2026-12-31",
+"where": "투썸플레이스 매장 (T멤버십 앱 바코드)",
+"link": "https://www.specialtimes.co.kr/news/articleView.html?idxno=495409",
+"go": "https://www.twosome.co.kr/"
+},
+{
+"brand": "SKT 로밍 · 투썸플레이스",
+"cat": "카페",
+"title": "2만원 이상 결제 시 1만원 할인",
+"desc": "SKT 해외 로밍 요금제 첫 가입·개시 고객 대상, 투썸 매장 2만원 이상 결제 시",
+"start": "2026-12-08",
+"until": "2026-12-31",
+"where": "투썸플레이스 매장",
+"link": "https://www.specialtimes.co.kr/news/articleView.html?idxno=495409",
+"go": "https://www.twosome.co.kr/"
+},
+{
 "brand": "노랑풍선",
 "cat": "기타",
 "title": "중국 패키지 5만원 할인쿠폰",
