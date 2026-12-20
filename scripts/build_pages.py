@@ -7,8 +7,11 @@ deals.json·prices.json을 읽어 네이버·구글 검색에 잡히는 정적 �
   sitemap.xml     메인·카테고리·개인정보처리방침·최근 진행 중 딜만 (검색엔진 제출용)
   index.html      메인 정적 블록(카테고리·최근 딜 링크)을 마커 사이에서 갱신
 
-색인 정책: 진행 중이면서 등록 7일 이내인 딜 상세만 index + 사이트맵 포함.
+색인 정책: 진행 중이면서 등록 INDEX_DAYS(기본 7)일 이내인 딜 상세만 index + 사이트맵 포함.
 종료됐거나 7일이 지난 상세는 noindex,follow + 사이트맵 제외 (페이지는 유지).
+7일 일괄 종료 같은 자동 정리로 진행 중인 딜이 갑자기 비어도 페이지가 빈 채로 남지 않도록,
+카테고리 페이지와 메인 정적 블록은 진행 중인 딜이 MIN_* 보다 적으면 최근 종료된 딜을 함께 보여줘요.
+(딜 종료는 scripts/expire_deals.py처럼 최소 유지·실행 상한 가드를 두고 하는 게 안전해요.)
 
 사용법: 저장소 루트에서  python3 scripts/build_pages.py
 deals.json이 바뀔 때마다 깃허브 Actions(build-pages.yml)가 자동으로 실행해요.
@@ -17,8 +20,9 @@ import json, os, hashlib, html, datetime, zoneinfo, shutil, re, collections
 
 SITE = 'https://hotdeal24.kr'
 KST = zoneinfo.ZoneInfo('Asia/Seoul')
-CATS = [('살림', 'salim'), ('생활', 'life'), ('육아', 'baby'), ('뷰티', 'beauty'), ('패션', 'fashion'),
-        ('반려', 'pet'), ('디지털', 'digital'), ('가전', 'appliance'), ('식품', 'food'), ('건강', 'health'),
+# 카테고리 순서: 생활·살림·육아·반려를 앞에 두고 뷰티·패션을 이어서 보여줘요.
+CATS = [('생활', 'life'), ('살림', 'salim'), ('육아', 'baby'), ('반려', 'pet'), ('뷰티', 'beauty'),
+        ('패션', 'fashion'), ('디지털', 'digital'), ('가전', 'appliance'), ('식품', 'food'), ('건강', 'health'),
         ('여행', 'travel'), ('캠핑·스포츠', 'sports')]
 SLUG = dict(CATS)
 CAT_DESC = {
@@ -40,7 +44,10 @@ CAT_INTRO = {
     '건강': '유산균, 콜라겐, 비타민 등 건강식품 할인 정보를 모았어요. 섭취 기간과 1일 섭취량 기준으로 나눠 보면 실제 비용을 비교하기 쉬워요.',
     '여행': '입장권, 여행용 파우치, 차량·기내용 소품처럼 여행 준비에 쓰는 상품 핫딜을 모았어요. 사용 기간과 예약 조건이 있는 상품은 조건을 먼저 확인하세요.',
     '캠핑·스포츠': '발열조끼, 등산양말, 운동용품처럼 야외활동에 쓰는 상품 특가를 모았어요. 계절 상품은 사이즈와 방한·방수 사양을 함께 확인하는 게 좋아요.'}
-INDEX_DAYS = 7  # 등록 후 이 일수 이내 + 진행 중인 딜 상세만 색인·사이트맵 대상
+INDEX_DAYS = int(os.environ.get('INDEX_DAYS', '7'))  # 등록 후 이 일수 이내 + 진행 중인 딜 상세만 색인·사이트맵 대상
+# 7일 일괄 종료 같은 자동 정리로 진행 중인 딜이 갑자기 비어도 페이지가 빈 채로 남지 않게 하는 최소 개수.
+MIN_LIVE_PER_CAT = 5   # 카테고리 페이지: 진행 중인 딜이 이보다 적으면 최근 종료된 딜도 함께 보여줌
+MIN_RECENT_LINKS = 5   # 메인 정적 블록: 색인 대상 최근 딜이 이보다 적으면 최신 딜(종료 포함)로 채움
 
 esc = lambda s: html.escape(str(s if s is not None else ''), quote=True)
 won = lambda n: f'{int(n):,}원'
@@ -127,16 +134,26 @@ def update_index_static(items, today_date):
     """메인 index.html의 정적 블록을 갱신한다. 자바스크립트 없이도
     카테고리 12개와 최근 딜 링크가 크롤러에게 보이게 하는 것이 목적."""
     recent = [(k, d) for k, d in items if indexable(d, today_date)][:20]
+    if len(recent) < MIN_RECENT_LINKS:
+        # 일괄 종료 등으로 색인 대상이 너무 적으면 최신 딜(종료 포함)로 채워요.
+        have = {k for k, _ in recent}
+        for k, d in items:
+            if len(recent) >= min(MIN_RECENT_LINKS, len(items)):
+                break
+            if k not in have:
+                recent.append((k, d))
+                have.add(k)
     cat_nav = ''.join(f'<a href="c/{s}.html">{esc(c)} 핫딜</a>' for c, s in CATS)
     deal_li = ''.join(
         f'<li><a href="d/{k}.html">{esc(d["title"])}</a> '
         f'<span>{won(d["price"]) if d.get("price") else "가격 확인"} · {esc(d.get("mall", ""))} · '
-        f'{esc(d["cat"])} · {esc(str(d.get("created_at", ""))[:10])} 등록</span></li>'
+        f'{esc(d["cat"])} · {esc(str(d.get("created_at", ""))[:10])} 등록'
+        f'{" · 종료된 딜" if d.get("ended") else ""}</span></li>'
         for k, d in recent)
     block = (f'<!-- SEO-STATIC:START (scripts/build_pages.py가 자동 갱신, 직접 고치지 마세요) -->\n'
              f'<section class="wrap" aria-label="카테고리별 핫딜과 최근 등록 딜" '
              f'style="padding:8px 16px 20px;font-size:14px;line-height:1.7">'
-             f'<h2 style="font-size:17px;margin:16px 0 8px">카테고리별 핫딜 모음</h2>'
+             f'<h2 style="font-size:17px;margin:16px 0 8px">🏠 살림·생활·육아·반려 카테고리별 핫딜 모음</h2>'
              f'<nav aria-label="카테고리별 핫딜" style="display:flex;flex-wrap:wrap;gap:6px 12px">{cat_nav}</nav>'
              f'<h2 style="font-size:17px;margin:20px 0 8px">최근 등록된 핫딜</h2>'
              f'<ul style="margin:0;padding-left:18px">{deal_li}</ul></section>\n'
@@ -238,6 +255,7 @@ def main():
 
     for cat, slug in CATS:
         live = [(k, d) for k, d in items if d['cat'] == cat and not d.get('ended')]
+        ended_recent = [(k, d) for k, d in items if d['cat'] == cat and d.get('ended')][:10]
         li = ''.join(item_link(k, d) for k, d in live)
         prices_live = [int(d['price']) for _, d in live if d.get('price')]
         malls = [m for m, _ in collections.Counter(d.get('mall', '') for _, d in live if d.get('mall')).most_common(5)]
@@ -249,6 +267,12 @@ def main():
             facts += f' 주로 {esc(", ".join(malls))} 등에서 올라온 딜이에요.'
         if latest:
             facts += f' 가장 최근 딜은 {esc(latest)}에 등록됐어요.'
+        ended_block = ''
+        if len(live) < MIN_LIVE_PER_CAT and ended_recent:
+            facts += f' 최근 종료된 딜 {len(ended_recent)}개도 아래에 함께 보여드려요.'
+            ended_block = (f'<h2>최근 종료된 {esc(cat)} 딜</h2>'
+                           f'<p class="intro">지금 진행 중인 딜이 적어 최근에 종료된 딜도 함께 보여드려요. 판매처에서 다시 할인 중인지 확인해 보세요.</p>'
+                           f'<div class="list">{"".join(item_link(k, d) for k, d in ended_recent)}</div>')
         body = f"""<p class="crumb"><a href="/">핫딜다모아24 메인</a> › {esc(cat)} 핫딜</p>
 <h1>{esc(cat)} 핫딜 · 최저가 모음</h1>
 <p class="intro">{esc(CAT_INTRO[cat])}</p>
@@ -259,6 +283,7 @@ def main():
 <li>구매 전 판매처에서 최종 가격과 배송 조건을 확인하세요.</li></ul></div>
 <h2>다른 카테고리 핫딜</h2>{cat_links(cat)}
 <h2>진행 중인 {esc(cat)} 핫딜</h2><div class="list">{li or '<p>지금 진행 중인 딜이 없어요.</p>'}</div>
+{ended_block}
 <p><a href="/">핫딜다모아24 메인에서 전체 핫딜 보기 →</a></p>"""
         ld = {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': f'{cat} 핫딜 최저가 모음',
               'url': f'{SITE}/c/{slug}.html', 'description': CAT_INTRO[cat],

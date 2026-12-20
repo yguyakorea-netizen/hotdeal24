@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>핫딜다모아24 · 진짜 내린 실속 핫딜</title>
-<meta name="description" content="핫딜24가 매시간 직접 가격을 기록해, 실제로 가격이 내려간 순간과 단가가 싼 생필품만 골라 보여드려요.">
-<meta property="og:title" content="핫딜다모아24 · 진짜 내린 실속 핫딜">
-<meta property="og:description" content="매시간 가격을 기록해 진짜 내린 순간만 · 생필품은 단가까지 비교">
+<title>핫딜다모아24 · 살림·생활·육아·반려 진짜 내린 실속 최저가</title>
+<meta name="description" content="살림·생활·육아·반려 상품을 중심으로, 핫딜24가 직접 가격을 기록해 실제로 가격이 내려간 '진짜 내린 실속 최저가'만 골라 보여드려요.">
+<meta property="og:title" content="핫딜다모아24 · 살림·생활·육아·반려 진짜 내린 실속 최저가">
+<meta property="og:description" content="매시간 가격을 기록해 진짜 내린 순간만 · 살림·생활·육아·반려는 단가까지 비교">
 <link rel="canonical" href="https://hotdeal24.kr/">
 <meta name="robots" content="index,follow">
-<meta name="keywords" content="핫딜, 핫딜다모아24, 핫딜24, 최저가, 할인쿠폰, 쿠팡 핫딜, 해외직구, 무료 이벤트">
+<meta name="keywords" content="핫딜, 핫딜다모아24, 핫딜24, 실속 최저가, 살림 핫딜, 생활용품 할인, 육아 핫딜, 반려동물 할인, 최저가, 할인쿠폰, 쿠팡 핫딜, 해외직구, 무료 이벤트">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"핫딜다모아24","alternateName":"핫딜24","url":"https://hotdeal24.kr/"}</script>
 <meta name="theme-color" content="#134a30">
 <link rel="manifest" href="manifest.webmanifest">
@@ -99,10 +99,11 @@
 
 <nav class="wrap quick home-quick" id="quick" aria-label="모아보기"></nav>
 <section class="wrap ctrl cat-controls"><div class="tabs" id="tabs" role="toolbar" aria-label="카테고리"></div></section>
-<section class="wrap hero home-hero" id="hero" aria-label="오늘의 기획전" hidden></section>
+<section class="wrap hero home-hero" id="hero" aria-label="오늘의 실속 기획전 — 살림·생활·육아·반려 진짜 내린 실속 최저가" hidden></section>
 
-<main class="wrap"><h2 class="sec" id="dealsHead" hidden>🔥 최신 핫딜</h2><div class="deal-toolbar" id="dealToolbar" hidden>
+<main class="wrap"><h2 class="sec" id="dealsHead" hidden>🏠 실속 최저가 핫딜</h2><div class="deal-toolbar" id="dealToolbar" hidden>
   <label><input id="pricedOnly" type="checkbox">등록가 있는 딜만</label>
+  <label><input id="endedToo" type="checkbox">종료된 딜도 보기</label>
   <output id="dealCount"></output>
 </div><div class="list" id="list"><div class="empty">핫딜을 불러오는 중이에요…</div></div></main>
 
@@ -114,7 +115,7 @@
 <footer class="wrap foot">
   가격·재고·배송비는 판매처 사정으로 바뀔 수 있으니 구매 전 꼭 확인해주세요.<br>
   이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.<br>
-  <nav class="seo-cats" aria-label="카테고리별 핫딜 모음" style="margin:10px 0;display:flex;flex-wrap:wrap;gap:6px 12px"><a href="c/salim.html">살림 핫딜</a><a href="c/life.html">생활 핫딜</a><a href="c/baby.html">육아 핫딜</a><a href="c/beauty.html">뷰티 핫딜</a><a href="c/fashion.html">패션 핫딜</a><a href="c/pet.html">반려 핫딜</a><a href="c/digital.html">디지털 핫딜</a><a href="c/appliance.html">가전 핫딜</a><a href="c/food.html">식품 핫딜</a><a href="c/health.html">건강 핫딜</a><a href="c/travel.html">여행 핫딜</a><a href="c/sports.html">캠핑·스포츠 핫딜</a></nav>
+  <nav class="seo-cats" aria-label="카테고리별 핫딜 모음" style="margin:10px 0;display:flex;flex-wrap:wrap;gap:6px 12px"><a href="c/life.html">생활 핫딜</a><a href="c/salim.html">살림 핫딜</a><a href="c/baby.html">육아 핫딜</a><a href="c/pet.html">반려 핫딜</a><a href="c/beauty.html">뷰티 핫딜</a><a href="c/fashion.html">패션 핫딜</a><a href="c/digital.html">디지털 핫딜</a><a href="c/appliance.html">가전 핫딜</a><a href="c/food.html">식품 핫딜</a><a href="c/health.html">건강 핫딜</a><a href="c/travel.html">여행 핫딜</a><a href="c/sports.html">캠핑·스포츠 핫딜</a></nav>
   <a href="privacy.html">개인정보처리방침</a> · © 핫딜다모아24
 </footer>
 
@@ -123,7 +124,9 @@
 <script>
 {
 const C=window.HD_CONFIG||{};
-const CATS=['전체','인기','찜','쿠폰','토스','마감','1만원','직구','이벤트','제휴몰','살림','생활','육아','뷰티','패션','반려','디지털','가전','식품','건강','여행','캠핑·스포츠'];
+const TAG=C.SITE_TAGLINE||"살림·생활·육아·반려 '진짜 내린 실속 최저가'";
+const CORE_CATS=['생활','살림','육아','반려'];
+const CATS=Array.isArray(C.CATS)&&C.CATS.length?C.CATS:['전체','실속','인기','찜','쿠폰','토스','마감','1만원','직구','이벤트','제휴몰','생활','살림','육아','반려','뷰티','패션','디지털','가전','식품','건강','여행','캠핑·스포츠'];
 const $=id=>document.getElementById(id);
 const IM=u=>{u=String(u||'').trim();if(/^\/\//.test(u))u='https:'+u;u=u.replace(/^http:\/\//i,'https://');return /^https:\/\//i.test(u)||/^data:image\/webp;base64,[A-Za-z0-9+/]+={0,2}$/.test(u)?u:''};
 window.imgFb=function(el,rm){if(!el.dataset.fb&&!/wsrv\.nl/.test(el.src)){el.dataset.fb=1;el.src='https://wsrv.nl/?url='+encodeURIComponent(el.src)+'&w=300&output=jpg'}else (rm?el.parentNode:el).remove()};
@@ -142,12 +145,12 @@ if(C.OPENCHAT_URL){const ch=$('chat'),u=C.OPENCHAT_URL;ch.hidden=false;
   if(/Android/i.test(navigator.userAgent)&&/^https:\/\/open\.kakao\.com\//.test(u)){ch.href='intent://'+u.slice(8)+'#Intent;scheme=https;package=com.kakao.talk;S.browser_fallback_url='+encodeURIComponent(u)+';end'}
   else{ch.href=u;ch.target='_blank';ch.rel='noopener'}}
 
-const ALIAS={top:'인기',best:'인기','인기top':'인기',toss:'토스','토스최저가':'토스',deadline:'마감','오늘마감':'마감',under10k:'1만원','1만원이하':'1만원',global:'직구','해외직구':'직구',event:'이벤트',events:'이벤트','앱테크':'이벤트',mall:'제휴몰',malls:'제휴몰','제휴몰바로가기':'제휴몰',coupon:'쿠폰',coupons:'쿠폰','할인쿠폰':'쿠폰','할인/쿠폰':'쿠폰','할인':'쿠폰',saved:'찜'};
+const ALIAS={top:'인기',best:'인기','인기top':'인기',core:'실속','실속최저가':'실속','집안살림':'실속',toss:'토스','토스최저가':'토스',deadline:'마감','오늘마감':'마감',under10k:'1만원','1만원이하':'1만원',global:'직구','해외직구':'직구',event:'이벤트',events:'이벤트','앱테크':'이벤트',mall:'제휴몰',malls:'제휴몰','제휴몰바로가기':'제휴몰',coupon:'쿠폰',coupons:'쿠폰','할인쿠폰':'쿠폰','할인/쿠폰':'쿠폰','할인':'쿠폰',saved:'찜'};
 const catFromHash=()=>{let h='';try{h=decodeURIComponent(location.hash.slice(1)).trim()}catch(e){h=location.hash.slice(1)}h=ALIAS[h]||ALIAS[h.toLowerCase()]||h;return CATS.includes(h)?h:'전체'};
 let deals=[],voted=store.get('hd24_votes',{}),saved=store.get('hd24_saved',{}),cat=catFromHash(),sort='new',q='';
 
 const nSaved=()=>deals.filter(d=>saved[d.id]).length;
-const QUICK=[['전체','🔥','전체 핫딜'],['인기','🏆','인기 TOP'],['마감','⏰','마감임박'],['1만원','💸','1만원 이하'],['직구','🌏','해외직구'],['토스','🔵','토스쇼핑'],['쿠폰','🎟','할인·쿠폰'],['이벤트','🎁','이벤트'],['제휴몰','🛍','제휴몰'],['찜','♥','찜']];
+const QUICK=[['실속','🏠','실속 최저가'],['전체','🔥','전체 핫딜'],['인기','🏆','인기 TOP'],['마감','⏰','마감임박'],['1만원','💸','1만원 이하'],['직구','🌏','해외직구'],['토스','🔵','토스쇼핑'],['쿠폰','🎟','할인·쿠폰'],['이벤트','🎁','이벤트'],['제휴몰','🛍','제휴몰'],['찜','♥','찜']];
 function tabs(){$('quick').innerHTML=QUICK.map(([c,ic,l])=>`<button class="qk" aria-pressed="${c===cat}" data-c="${c}"><i aria-hidden="true">${ic}</i><span>${c==='찜'?l+' '+nSaved():l}</span></button>`).join('');
   const Q=QUICK.map(x=>x[0]);$('tabs').innerHTML=CATS.filter(c=>!Q.includes(c)).map(c=>`<button class="tab" aria-pressed="${c===cat}" data-c="${c}">${c}</button>`).join('')}
 const today=()=>{const d=new Date();return new Date(d.getFullYear(),d.getMonth(),d.getDate())};
@@ -178,7 +181,7 @@ const drop=d=>{const e=priceBy[linkKey(d.link)];if(!e||!(d.price>0))return null;
   const low=Math.min(...old),last=old[old.length-1];return d.price<low?{t:'📉 최저가 갱신',n:low-d.price,low}:d.price<last?{t:'▼ '+won(last-d.price)+' 내림',n:last-d.price,low}:null};
 const OVERSEAS=/알리|aliexpress|아마존|amazon|테무|temu|큐텐|qoo10|직구|iherb|아이허브/i;
 const soon=x=>{const n=dleft(x.until);return n!==null&&n>=0&&n<=3};
-const inCat=d=>cat==='전체'||(cat==='인기'?!d.ended:cat==='찜'?saved[d.id]:cat==='1만원'?Number(d.price)>0&&Number(d.price)<=10000&&!d.ended:cat==='토스'?/토스/.test(d.mall):cat==='직구'?OVERSEAS.test(d.mall+' '+d.title)||d.cat==='해외직구':cat==='마감'?soon(d):d.cat===cat);
+const inCat=d=>cat==='실속'?CORE_CATS.includes(d.cat):cat==='전체'||(cat==='인기'?!d.ended:cat==='찜'?saved[d.id]:cat==='1만원'?Number(d.price)>0&&Number(d.price)<=10000&&!d.ended:cat==='토스'?/토스/.test(d.mall):cat==='직구'?OVERSEAS.test(d.mall+' '+d.title)||d.cat==='해외직구':cat==='마감'?soon(d):d.cat===cat);
 const BRANDS=[[/배민|배달의민족/,'배달의민족','#2ac1bc','#fff','https://play-lh.googleusercontent.com/HEBJci4dRRkkqx3edgDe5bWKpErSnL2jU_WgzsvgNxqheR6Rw9yN01iAoqubwMbg-xOyGbMlkjBU5rAoS8QBPQ=s256'],[/쿠팡이츠/,'쿠팡이츠','#00a5e5','#fff','https://play-lh.googleusercontent.com/CBkhhaayZnh_KbjEcNjUwicICY8BPhzkpM_FTEinbFTPuE8L4ptnYBNCKjbTw6f34KSgvKyhI99BclOkhy0R=s256'],[/요기요/,'요기요','#fa0050','#fff','https://play-lh.googleusercontent.com/Wfho90kJrV3tFfOQK0SBoEllT9gIUM0V9YyuRqRgQtfYWPRuRGG6fSNqJ0oYv-D7ukzydj_nw3-fBjmIu_z4BQ=s256'],[/땡겨요/,'땡겨요','#ff5f00','#fff','https://play-lh.googleusercontent.com/IZqyzfpuzP8HjPdGDSQm0Yjm_1JxeOLlH5RRKRS7D04qAkgzQaQaNML--Ewxk_WGqht1HdiEfFFVSAFHENvT=s256'],[/GS25/i,'GS25','#0a8fd8','#fff','https://play-lh.googleusercontent.com/K_O-u1tTmpwD-EXSBv7z52XGBNu4ANCSIpJz_YnTraPdI05KUP5TBRn7OStu-CzpHcediDyVZN4VAHzGrbvk=s256'],[/^CU|CU\b/,'CU','#652f8d','#fff','https://play-lh.googleusercontent.com/BrsA4goInqyz4gCt94UWc2eaJdCGamjAnBpPVSSFXcPPaTf1xWgfYB2-5e_-1YYV4MtfJdqa--DKwz1raQkN=s256'],[/세븐일레븐/,'세븐일레븐','#00704a','#fff','https://play-lh.googleusercontent.com/qOQ-n1b69Nu7k5la0De0VnMQBOcDIh5_np1CGB86xYz7U1LgOOI6PLAxed61izfQNUibJ3GYAAHtRArl3nZ4V58=s256'],[/이마트24/,'이마트24','#ffb81c','#222','https://play-lh.googleusercontent.com/0dWMbyz_H9bK-yquIXECwzNiHQySQhQOgBrtLljHJLklHCarbKTm2-WrCYWVhATRx7dvuyV9rXu855HR4oPttg=s256'],[/스타벅스/,'스타벅스','#00704a','#fff','https://play-lh.googleusercontent.com/vD7K2him82DhJFyfPjw9WbPIXTqLoS8_LoC4GPpfBKKsc2apjowqvcCw2l9zNRrI_YbortUyLhfKW14ePgL0pA=s256'],[/메가커피|메가MGC/,'메가커피','#ffd400','#3a2a1a'],[/컴포즈/,'컴포즈커피','#ffd600','#222'],[/빽다방/,'빽다방','#ffe100','#1d2d6b'],[/투썸/,'투썸플레이스','#222','#fff'],[/이디야/,'이디야커피','#1b2e5a','#fff'],[/버거킹/,'버거킹','#d62300','#ffe9c7'],[/맥도날드/,'맥도날드','#da291c','#ffc72c'],[/KFC/,'KFC','#a3080c','#fff'],[/롯데리아/,'롯데리아','#e60012','#fff'],[/파리바게뜨/,'파리바게뜨','#1c3f94','#fff'],[/뚜레쥬르/,'뚜레쥬르','#00704a','#fff','https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/70/09/457009c7-7dc2-d395-ed9e-4d40ae25fb7c/AppIcon_2-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg'],[/CGV/,'CGV','#e71a0f','#fff'],[/메가박스/,'메가박스','#351f66','#fff'],[/롯데시네마/,'롯데시네마','#ed1c24','#fff'],[/네이버페이/,'네이버페이','#03c75a','#fff'],[/카카오페이/,'카카오페이','#ffeb00','#191919'],[/토스/,'토스','#0064ff','#fff','https://play-lh.googleusercontent.com/0UWkqvnwbmgyuho59qN9LQDT-w5CN-Jj3R2oK-Vh9ZIJwhzjrjtAcYxYIuSvl-mlZwmntoGemfVkGoRYLK9G=s256'],[/컬리/,'컬리','#5f0080','#fff','https://play-lh.googleusercontent.com/87dqFbuIoa4esBMUyH6TFsyHFqbEpa2YnpXMxKvWghey3Y6n4TlWuY1f3COBd8_m2Us-hC8wMqUINUKwJv3iBw=s256'],[/11번가/,'11번가','#ff0038','#fff','https://media.appgoblin.info/app-icons/com.elevenst/d4c23b9dc4e29a1d_128.png'],[/G마켓|지마켓/i,'G마켓','#00b941','#fff','https://play-lh.googleusercontent.com/i5kzQ11TDpzF4XaVep1G2_Ev6is1j06L6spF1SKYgcAT0l2jcxZRkzOL9jQXeBBlq2pnQLPfmm8blZRqHrmkkQ=s256'],[/SSG|신세계몰/i,'SSG','#ff5a2e','#fff','https://play-lh.googleusercontent.com/CPwGWWRrCQEmf_3j-FhZwFlz6tkXFVuTLV6MUUO6JCJIpqpZVp7f7y_tlpWKW-T3ym8BYw09P0unft3gFvCgetM=s256'],[/알리익스프레스/,'알리익스프레스','#e62e04','#fff','https://play-lh.googleusercontent.com/-26EaFSeFE-GPfgjA98H_ukuK2AEN0ZlMNB9lECGJDxUSG7G20emcnXaHrM5fL2d7mCi3O825iShQvn2J0ZY=s256'],[/쿠팡/,'쿠팡','#e52528','#fff','https://play-lh.googleusercontent.com/BneDL51Zx2_hR5SfhGJHw2PUDpgrNiedy6TbjP3ZAm4sOjZLnQNfOaiTiyPVhTmKFtjUAFAxlU6YQhNDjCiwm40=s256'],[/홈플러스/,'홈플러스','#e2001a','#fff','https://play-lh.googleusercontent.com/MNgTNFMnlm8Ysr0UjcPAjVx7V6itC2AA65JoIWpU1MWFi9zCIzU9Esd8RX21IkiH7j9y-jS7Ouh7CZbXzY9J_rQ=s256'],[/롯데마트/,'롯데마트','#ed1c24','#fff','https://play-lh.googleusercontent.com/-xynIStiLibUdt-sT6agC_plxtRyqE6pNJm4L_9dYjOWYTn6B2EJJFU-lJrklxVikoTbO1i8cJ-R8p2nhLgaAQ=s256'],[/이마트/,'이마트','#ffb81c','#222','https://play-lh.googleusercontent.com/fEMZZVTr_60J06evBSXbOh6--_J1OVxXLx2hP_pMDWejN7ENoFi-P_TUsuLp_R9M0dAqcfyEBBSDIsaMZm8E_Z8=s256'],[/티빙/,'티빙','#ff153c','#fff'],[/넷플릭스/,'넷플릭스','#141414','#e50914']];
 const cpBrand=c=>{const parts=String(c.brand||'').split(/\s*·\s*/);const main=parts[0]||'';const hit=BRANDS.find(b=>b[0].test(main))||BRANDS.find(b=>b[0].test(c.brand+' '+(c.where||'')));const sub=parts.slice(1).join(' · ');return hit?{name:hit[1],bg:hit[2],fg:hit[3],icon:hit[4]||'',sub}:{name:main||'할인',bg:'var(--red)',fg:'#fff',sub}};
 const cpBadge=c=>{const m=String(c.title||'').match(/\d\+\d|반값|무료|최대\s?\d+%|\d+%|[\d,]+원/);return m?m[0].replace(/\s/g,''):''};
@@ -216,7 +219,9 @@ function render(){
   if(cat==='제휴몰')return renderMalls();
   const filters=q.split(/\s+/).filter(Boolean);
   let L=deals.filter(d=>inCat(d)&&filters.every(word=>`${d.title} ${d.mall}`.toLowerCase().includes(word)));
-  L.forEach(d=>{if(d.until&&dleft(d.until)<0)d.ended=true});L=L.filter(d=>!d.ended);
+  L.forEach(d=>{if(d.until&&dleft(d.until)<0)d.ended=true});
+  // 자동 종료된 딜이 많아도(7일 일괄 종료 등) 사용자가 원하면 종료된 딜까지 볼 수 있게 해요.
+  if(!$('endedToo').checked)L=L.filter(d=>!d.ended);
   L.sort(cat==='인기'?(a,b)=>(Number(b.up)||0)-(Number(a.up)||0)||new Date(b.created_at)-new Date(a.created_at):sort==='end'?(a,b)=>(dleft(a.until)??999)-(dleft(b.until)??999):sort==='low'?(a,b)=>((Number(a.price)||1e12)-(Number(b.price)||1e12)):sort==='hot'?(a,b)=>b.up-a.up:sort==='off'?(a,b)=>pct(b)-pct(a):(a,b)=>new Date(b.created_at)-new Date(a.created_at));
   if(sort==='drop')L=L.filter(d=>drop(d));
   const allCount=L.length;
@@ -252,7 +257,7 @@ $('list').addEventListener('click',e=>{
   store.set('hd24_saved',saved);tabs();render();
 });
 
-const selectCat=c=>{cat=c;history.replaceState(null,'',cat==='전체'?location.pathname:'#'+(cat==='쿠폰'?'coupon':cat==='제휴몰'?'mall':({'인기':'top','토스':'toss','마감':'deadline','1만원':'under10k','직구':'global','이벤트':'event'})[cat]||cat));tabs();render()};
+const selectCat=c=>{cat=c;history.replaceState(null,'',cat==='전체'?location.pathname:'#'+(cat==='쿠폰'?'coupon':cat==='제휴몰'?'mall':({'실속':'core','인기':'top','토스':'toss','마감':'deadline','1만원':'under10k','직구':'global','이벤트':'event'})[cat]||cat));tabs();render()};
 const setSort=value=>{sort=value;$('sort').value=value};
 const onTab=e=>{const b=e.target.closest('[data-c]');if(!b)return;if(sort==='drop'||sort==='end')setSort('new');selectCat(b.dataset.c)};
 $('homeModes').addEventListener('click',e=>{
@@ -264,18 +269,20 @@ window.addEventListener('hashchange',()=>{cat=catFromHash();if(sort==='drop'||so
 $('q').addEventListener('input',e=>{q=e.target.value.trim().toLowerCase();render()});
 $('sort').addEventListener('change',e=>{sort=e.target.value;render()});
 $('pricedOnly').addEventListener('change',render);
+$('endedToo').addEventListener('change',render);
 function renderHome(){
-  const on=cat==='전체'&&!q&&sort==='new'&&!$('pricedOnly').checked;
+  const on=cat==='전체'&&!q&&sort==='new'&&!$('pricedOnly').checked&&!$('endedToo').checked;
   $('hero').hidden=$('shops').hidden=!on;
-  const label=cat==='마감'?'⏰ 마감임박':sort==='drop'?'📉 가격 내린 핫딜':on?'🔥 최신 핫딜':'';
+  const label=cat==='실속'?'🏠 '+TAG:cat==='마감'?'⏰ 마감임박':sort==='drop'?'📉 진짜 내린 실속 최저가':on?'🏠 '+TAG:'';
   $('dealsHead').textContent=label;$('dealsHead').hidden=!label;if(!on)return;
   const live=deals.filter(d=>!d.ended&&!(d.until&&dleft(d.until)<0));
   const pick=f=>live.filter(f).sort((a,b)=>new Date(b.created_at)-new Date(a.created_at));
-  const fresh=pick(d=>Date.now()-new Date(d.created_at)<864e5),under=pick(d=>d.price>0&&d.price<=10000),glob=pick(d=>OVERSEAS.test(d.mall+' '+d.title)),end=pick(soon);
+  const fresh=pick(d=>Date.now()-new Date(d.created_at)<864e5),under=pick(d=>d.price>0&&d.price<=10000),glob=pick(d=>OVERSEAS.test(d.mall+' '+d.title)),end=pick(soon),core=pick(d=>CORE_CATS.includes(d.cat));
   const S=[
-    {c:'전체',g:'drop',k:'📉',t:'가격 내려간 딜',s:`핫딜24 기록보다 싸진 딜 ${live.filter(drop).length}개`,L:live.filter(drop),bg:'linear-gradient(120deg,#0a5bd8,#3aa0ff)'},
-    {c:'전체',g:'new',k:'NEW',t:'방금 올라온 핫딜',s:(fresh.length?`오늘 ${fresh.length}개 새로 올라왔어요`:'매시간 새 딜이 올라와요'),L:fresh.length?fresh:pick(()=>1),bg:'linear-gradient(120deg,#e5251c,#ff7a45)'},
-    {c:'1만원',k:'💸',t:'1만원 이하 모음',s:`${under.length}개 · 부담 없이 담기 좋은 딜`,L:under,bg:'linear-gradient(120deg,#0f8a5f,#36c18a)'},
+    {c:'실속',k:'🏠',t:"살림·생활·육아·반려 실속 최저가",s:`진짜 내린 실속 딜 ${core.length}개 · 단가까지 따져 골랐어요`,L:core,bg:'linear-gradient(120deg,#134a30,#2e8b62)'},
+    {c:'전체',g:'drop',k:'📉',t:'진짜 내린 실속 최저가',s:`핫딜24 기록보다 싸진 딜 ${live.filter(drop).length}개`,L:live.filter(drop),bg:'linear-gradient(120deg,#0a5bd8,#3aa0ff)'},
+    {c:'전체',g:'new',k:'NEW',t:'방금 올라온 실속 핫딜',s:(fresh.length?`오늘 ${fresh.length}개 새로 올라왔어요`:'매시간 새 딜이 올라와요'),L:fresh.length?fresh:pick(()=>1),bg:'linear-gradient(120deg,#e5251c,#ff7a45)'},
+    {c:'1만원',k:'💸',t:'1만원 이하 실속템',s:`${under.length}개 · 부담 없이 담기 좋은 딜`,L:under,bg:'linear-gradient(120deg,#0f8a5f,#36c18a)'},
     {c:'직구',k:'🌏',t:'해외직구 특가',s:`알리익스프레스 등 ${glob.length}개 · 무료배송 많아요`,L:glob,bg:'linear-gradient(120deg,#5b2be0,#a05cff)'},
     {c:'마감',k:'⏰',t:'곧 끝나는 딜',s:`3일 안에 마감 ${end.length}개`,L:end,bg:'linear-gradient(120deg,#1d2230,#4a5068)'}
   ].filter(x=>x.L.length);
