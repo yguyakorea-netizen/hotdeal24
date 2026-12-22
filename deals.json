@@ -5134,5 +5134,60 @@
   "created_at": "2026-12-22T12:34:18+09:00",
   "ended": false,
   "img": "https://clubclio.co.kr/data/mall_data/images/product/00/00/00/35/12/basic.gif"
+ },
+ {
+  "title": "종근당건강 프리미엄 비타C 1000플러스, 100정, 2개",
+  "mall": "쿠팡",
+  "cat": "건강",
+  "price": 21420,
+  "orig": 24900,
+  "link": "https://link.coupang.com/a/jGbPfGa99M",
+  "created_at": "2026-12-22T13:34:18+09:00",
+  "ended": false,
+  "img": "https://thumbnail11.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/115863452793639-c16c3111-d5c3-4fb5-aa61-a1b5f266be83.jpg"
+ },
+ {
+  "title": "래핑찰리 강아지 히트 패딩 케이프, 핑크, 1개",
+  "mall": "쿠팡",
+  "cat": "반려",
+  "price": 32210,
+  "orig": 32900,
+  "link": "https://link.coupang.com/a/jGbDdL17iC",
+  "created_at": "2026-12-22T13:34:18+09:00",
+  "ended": false,
+  "img": "https://thumbnail4.coupangcdn.com/thumbnails/remote/212x212ex/image/rs_quotation_api/g6zepg3n/52ed4aead39849329b3fa48a31b3e151.jpg"
+ },
+ {
+  "title": "홈앤니즈 신소재 프리미엄 대용량 창문 틈새 문풍지 20m, 1개",
+  "mall": "쿠팡",
+  "cat": "생활",
+  "price": 12900,
+  "orig": 19900,
+  "link": "https://link.coupang.com/a/jFDtXt5mIm",
+  "created_at": "2026-12-22T13:34:18+09:00",
+  "ended": false,
+  "img": "https://thumbnail1.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/400495811399973-8bd951c2-ccee-4885-8eb2-e1bc8ec43bd8.jpg"
+ },
+ {
+  "title": "[타임특가] 4박스 총48구/던롭 스릭슨 NEW AD333 골프공",
+  "mall": "딜팡",
+  "cat": "캠핑·스포츠",
+  "price": 66000,
+  "orig": 66000,
+  "link": "https://saleinfo.co.kr/B3kPp1",
+  "created_at": "2026-12-22T13:34:18+09:00",
+  "ended": false,
+  "img": "https://d4jzqlmz11rgq.cloudfront.net/shopping/banner_e4338_1000031348_170x312.jpg"
+ },
+ {
+  "title": "[부활템] 킬커버 파운웨어 파운데이션 [증정] 파운데이션 브러쉬",
+  "mall": "클리오",
+  "cat": "뷰티",
+  "price": 19900,
+  "orig": 34000,
+  "link": "https://saleinfo.co.kr/Pc2GDr",
+  "created_at": "2026-12-22T13:34:18+09:00",
+  "ended": false,
+  "img": "https://clubclio.co.kr/data/mall_data/images/product/00/00/00/38/02/basic.gif"
  }
 ]
