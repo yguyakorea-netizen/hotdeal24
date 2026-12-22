@@ -4914,5 +4914,60 @@
   "created_at": "2026-12-22T05:39:15+09:00",
   "ended": false,
   "img": "https://www.cescomall.co.kr/upload/item/G2000001862/20261211094941XL.jpg"
+ },
+ {
+  "title": "해피데이 포켓형 핫팩 100g, 100개",
+  "mall": "쿠팡",
+  "cat": "생활",
+  "price": 34910,
+  "orig": 34910,
+  "link": "https://link.coupang.com/a/jFDrbIFSA8",
+  "created_at": "2026-12-22T09:59:57+09:00",
+  "ended": false,
+  "img": "https://thumbnail4.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/5f771bf0-37d9-4433-ae7a-85194b51f3018792366408198562469.png"
+ },
+ {
+  "title": "맘스케어 해피 베어 후드 우주복",
+  "mall": "쿠팡",
+  "cat": "육아",
+  "price": 29800,
+  "orig": 29800,
+  "link": "https://link.coupang.com/a/jFDu7rc5ee",
+  "created_at": "2026-12-22T09:59:57+09:00",
+  "ended": false,
+  "img": "https://thumbnail14.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/11616186786747827-83226a58-24c5-4d2e-a3c9-5a513dc3741b.jpg"
+ },
+ {
+  "title": "바잇미 반려동물 더블히트 v4 발열 하네스 패딩 솔리드, 베이지, 1개",
+  "mall": "쿠팡",
+  "cat": "반려",
+  "price": 39900,
+  "orig": 39900,
+  "link": "https://link.coupang.com/a/jFDCHRalSC",
+  "created_at": "2026-12-22T09:59:57+09:00",
+  "ended": false,
+  "img": "https://thumbnail14.coupangcdn.com/thumbnails/remote/212x212ex/image/rs_quotation_api/cao9byhn/35e52496704d4294b85f3a473ba9e1f5.png"
+ },
+ {
+  "title": "아디폼 스탠 뮬",
+  "mall": "Adidas Korea",
+  "cat": "패션",
+  "price": 71200,
+  "orig": 89000,
+  "link": "https://saleinfo.co.kr/c6gS3L",
+  "created_at": "2026-12-22T09:59:57+09:00",
+  "ended": false,
+  "img": "https://assets.adidas.com/images/w_500,f_auto,q_auto/289220a3f8d44ea8adea0ace0952708e_9366/Beige_JR8825_01_00_standard.jpg"
+ },
+ {
+  "title": "맑은 어성초 진정 수분 선크림 50ml 1+1 기획",
+  "mall": "클리오",
+  "cat": "뷰티",
+  "price": 18900,
+  "orig": 22000,
+  "link": "https://saleinfo.co.kr/09jsJS",
+  "created_at": "2026-12-22T09:59:57+09:00",
+  "ended": false,
+  "img": "https://clubclio.co.kr/data/mall_data/images/product/00/00/00/71/15/basic.gif"
  }
 ]
