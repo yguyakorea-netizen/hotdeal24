@@ -69,7 +69,6 @@
 <body>
 <header class="top"><div class="wrap">
   <a class="logo" href="./">핫딜다모아<span>24</span></a>
-  <a class="pill" id="chat" href="#" hidden>알림방 입장</a>
 </div></header>
 <div class="notice"><div class="wrap"><b>제휴 고지</b> 이 사이트의 구매 링크는 쿠팡 파트너스·토스쇼핑 쉐어링크·애드픽 등 제휴 링크로, 구매 시 운영자가 수수료를 받을 수 있어요.</div></div>
 <div class="install" id="install" hidden><div class="wrap">
@@ -142,9 +141,6 @@ const pct=d=>hasPrice(d)&&Number.isFinite(Number(d.orig))&&Number(d.orig)>Number
 const safe=u=>/^https?:\/\//i.test(u)?u:'#';
 const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 
-if(C.OPENCHAT_URL){const ch=$('chat'),u=C.OPENCHAT_URL;ch.hidden=false;
-  if(/Android/i.test(navigator.userAgent)&&/^https:\/\/open\.kakao\.com\//.test(u)){ch.href='intent://'+u.slice(8)+'#Intent;scheme=https;package=com.kakao.talk;S.browser_fallback_url='+encodeURIComponent(u)+';end'}
-  else{ch.href=u;ch.target='_blank';ch.rel='noopener'}}
 
 const ALIAS={top:'인기',best:'인기','인기top':'인기',core:'실속','실속최저가':'실속','집안살림':'실속',toss:'토스','토스최저가':'토스',deadline:'마감','오늘마감':'마감',under10k:'1만원','1만원이하':'1만원',global:'직구','해외직구':'직구',event:'이벤트',events:'이벤트','앱테크':'이벤트',mall:'제휴몰',malls:'제휴몰','제휴몰바로가기':'제휴몰',coupon:'쿠폰',coupons:'쿠폰','할인쿠폰':'쿠폰','할인/쿠폰':'쿠폰','할인':'쿠폰',saved:'찜'};
 const catFromHash=()=>{let h='';try{h=decodeURIComponent(location.hash.slice(1)).trim()}catch(e){h=location.hash.slice(1)}h=ALIAS[h]||ALIAS[h.toLowerCase()]||h;return CATS.includes(h)?h:'전체'};
