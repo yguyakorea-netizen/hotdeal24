@@ -85,7 +85,7 @@ def page(title, desc, path, body, og_img='', ld=None, robots='index,follow'):
     lds = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>' if ld else ''
     return f"""<!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-D5FLYDZBJT"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-D5FLYDZBJT');</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-D5FLYDZBJT"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag('js',new Date());gtag('config','G-D5FLYDZBJT');</script>
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{canon}">
 <meta name="robots" content="{robots}"><meta property="og:type" content="website"><meta property="og:site_name" content="핫딜다모아24">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{canon}">
