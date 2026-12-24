@@ -42,9 +42,12 @@
 .home-modes button[aria-pressed=true]{background:#18583b;border-color:#18583b;color:#fff}
 .home-modes button:focus-visible,.home-controls input:focus-visible,.home-controls select:focus-visible{outline:2px solid #398969;outline-offset:2px}
 .cat-controls{position:static}
-.deal-photo-label{display:block;padding:5px;line-height:1.25;text-align:center;font-size:11px;color:var(--mute)}
+.deal-photo-label{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:8px;box-sizing:border-box;text-align:center;background:linear-gradient(145deg,#f8faf8,#eef4ef);color:#2c6a4c;border-radius:inherit}
 .deal-photo-label[hidden]{display:none}
-.deal-thumb img{object-fit:contain}
+.deal-photo-label .ph-ic{font-style:normal;font-size:clamp(26px,4.5vw,44px);line-height:1}
+.deal-photo-label .ph-mall{font-size:12px;font-weight:800;color:var(--mute);max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.deal-thumb img{object-fit:contain;z-index:1}
+.deal-thumb .off{z-index:2}
 .deal-terms{margin-top:4px;color:var(--mute);font-size:12px;line-height:1.45;overflow-wrap:anywhere}
 .home-shops{padding-bottom:12px}
 .deal-toolbar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:4px 12px;margin:2px 0 8px;color:var(--mute)}
@@ -131,7 +134,9 @@ const CORE_CATS=['생활','살림','육아','반려'];
 const CATS=Array.isArray(C.CATS)&&C.CATS.length?C.CATS:['전체','실속','인기','찜','쿠폰','토스','마감','1만원','직구','이벤트','제휴몰','생활','살림','육아','반려','뷰티','패션','디지털','가전','식품','건강','여행','캠핑·스포츠'];
 const $=id=>document.getElementById(id);
 const IM=u=>{u=String(u||'').trim();if(/^\/\//.test(u))u='https:'+u;u=u.replace(/^http:\/\//i,'https://');return /^https:\/\//i.test(u)||/^data:image\/webp;base64,[A-Za-z0-9+/]+={0,2}$/.test(u)?u:''};
-window.imgFb=function(el,rm){if(!el.dataset.fb&&!/wsrv\.nl/.test(el.src)){el.dataset.fb=1;el.src='https://wsrv.nl/?url='+encodeURIComponent(el.src)+'&w=300&output=jpg'}else (rm?el.parentNode:el).remove()};
+window.imgFb=function(el,rm){const cur=el.getAttribute('src')||'';if(!el.dataset.fb&&!/wsrv\.nl/.test(cur)){el.dataset.fb='1';el.src='https://wsrv.nl/?url='+encodeURIComponent(cur)+'&w=300&output=jpg';return}const p=el.previousElementSibling;if(p&&p.classList&&p.classList.contains('deal-photo-label'))p.hidden=false;(rm?el.parentNode:el).remove()};
+const CAT_ICON={'생활':'🧺','살림':'🏠','육아':'🍼','반려':'🐾','뷰티':'💄','패션':'👗','디지털':'📱','가전':'🔌','식품':'🍎','건강':'💊','여행':'✈️','캠핑·스포츠':'⛺','해외직구':'🌏'};
+const phHtml=d=>`<span class="deal-photo-label"><i class="ph-ic" aria-hidden="true">${CAT_ICON[d.cat]||'🛍️'}</i><span class="ph-mall">${esc(d.mall||'')}</span></span>`;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const won=n=>Number(n).toLocaleString('ko-KR')+'원';
 const ago=t=>{const m=Math.floor((Date.now()-new Date(t))/6e4);return m<1?'방금':m<60?m+'분 전':m<1440?Math.floor(m/60)+'시간 전':Math.floor(m/1440)+'일 전'};
@@ -240,7 +245,7 @@ function render(){
   L.sort((a,b)=>(a.ended?1:0)-(b.ended?1:0));
   $('list').innerHTML=L.length?L.map(d=>{const p=pct(d);return `
   <article class="card${d.ended?' end':''}">
-    <div class="thumb deal-thumb"><span class="deal-photo-label">사진 없음</span>${IM(d.img)?`<img src="${esc(IM(d.img))}" alt="${esc(d.title)}" loading="lazy" referrerpolicy="no-referrer" onload="this.previousElementSibling.hidden=true" onerror="imgFb(this)">`:''}${p?`<span class="off">${p}%</span>`:''}</div>
+    <div class="thumb deal-thumb">${phHtml(d)}${IM(d.img)?`<img src="${esc(IM(d.img))}" alt="${esc(d.title)}" loading="lazy" referrerpolicy="no-referrer" onload="this.previousElementSibling.hidden=true" onerror="imgFb(this)">`:''}${p?`<span class="off">${p}%</span>`:''}</div>
     <div>
       <div class="meta"><span class="mall">${esc(d.mall)}</span><span>${esc(d.cat)}</span>${listedTag(d.created_at)}${d.ended?'':ddayTag(d.until)}</div>
       <div class="title">${esc(d.title)}</div>
@@ -310,14 +315,31 @@ $('shops').addEventListener('click',e=>{if(e.target.closest('.more')){onTab(e);w
 tabs();
 
 const linkKey=u=>String(u||'').trim().replace(/\/+$/,'');
+let jsonFail=false,jsonFromCache=false;
+const mapDeals=a=>a.map(d=>({...d,id:'j'+linkKey(d.link).split('/').pop(),up:0,price:Number(d.price),orig:d.orig?Number(d.orig):null,ended:!!d.ended}));
 async function loadJson(){
-  try{const r=await fetch('deals.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)return [];const a=await r.json();
-    return Array.isArray(a)?a.map((d,i)=>({...d,id:'j'+linkKey(d.link).split('/').pop(),up:0,price:Number(d.price),orig:d.orig?Number(d.orig):null,ended:!!d.ended})):[]}
-  catch(e){return []}
+  for(let i=0;i<2;i++){
+    try{const r=await fetch('deals.json?t='+Date.now(),{cache:'no-store'});
+      if(r.ok){const t=await r.text();
+        if(/^\s*\[/.test(t)){const a=JSON.parse(t);
+          if(Array.isArray(a)&&a.length){
+            try{localStorage.setItem('hd24_deals_lkg',JSON.stringify({t:Date.now(),a:a.map(d=>[d.title||'',d.mall||'',d.cat||'',d.price??null,d.orig??null,d.link||'',d.created_at||'',d.ended?1:0,d.img||''])}))}catch(e){}
+            return mapDeals(a)}}}
+    }catch(e){}
+    await new Promise(s=>setTimeout(s,i?800:300));
+  }
+  jsonFail=true;
+  try{const c=JSON.parse(localStorage.getItem('hd24_deals_lkg')||'null');
+    if(c&&Array.isArray(c.a)&&c.a.length){jsonFromCache=true;
+      return mapDeals(c.a.map(r=>({title:r[0],mall:r[1],cat:r[2],price:r[3],orig:r[4],link:r[5],created_at:r[6],ended:!!r[7],img:r[8]})))}}
+  catch(e){}
+  return [];
 }
 function merge(json,db){
-  const seen=new Map();
-  for(const d of db||[])seen.set(linkKey(d.link),d);
+  const seen=new Map(),now=Date.now();
+  // Supabase deals 테이블에는 12월 초 시드 딜(사진 없는 옛 딜)이 '진행 중'으로 남아 있어요.
+  // 최근 3일 안에 등록되고 사진이 있는 행만 보조로 합쳐요(옛 딜이 목록을 덮지 않게).
+  for(const d of db||[]){const t=new Date(d.created_at).getTime();if(!(now-t>=0&&now-t<3*864e5)||!IM(d.img))continue;seen.set(linkKey(d.link),d)}
   const fromJson=new Set();
   for(const d of json){const k=linkKey(d.link),ex=seen.get(k);
     if(ex&&fromJson.has(k)){if(new Date(d.created_at)>new Date(ex.created_at))seen.set(k,d);continue}
@@ -326,6 +348,12 @@ function merge(json,db){
   return [...seen.values()];
 }
 const jsonP=loadJson();
+function afterLoad(j,db){
+  deals=merge(j,db);tabs();
+  if(jsonFail&&!deals.length){$('dealCount').textContent='';$('list').innerHTML='<div class="empty">핫딜을 불러오지 못했어요.<br>잠시 후 새로고침 해주세요.</div>';return}
+  render();
+  if(jsonFail)$('list').insertAdjacentHTML('afterbegin',`<div class="mallnote">${jsonFromCache?'최신 딜을 불러오지 못해 잠시 전 목록을 보여드려요.':'최신 딜을 불러오지 못했어요.'} 잠시 후 새로고침 해 주세요.</div>`);
+}
 fetch('prices.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():{}).then(o=>{for(const k in o){const e=o[k];if(e&&e.l&&Array.isArray(e.h))priceBy[linkKey(e.l)]=e}render()}).catch(()=>{});
 fetch('malls.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():[]).then(a=>{malls=Array.isArray(a)?a:[];render()}).catch(()=>{});
 fetch('events.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():[]).then(a=>{events=Array.isArray(a)?a:[];if(cat==='이벤트'||cat==='마감')render()}).catch(()=>{});
@@ -354,7 +382,7 @@ if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.se
 }
 
 if(!window.supabase||!C.SUPABASE_URL||C.SUPABASE_URL.includes('여기에')){
-  jsonP.then(j=>{deals=j;tabs();render()});
+  jsonP.then(j=>afterLoad(j,[]));
 }else{
   const sb=window.supabase.createClient(C.SUPABASE_URL,C.SUPABASE_ANON_KEY);
   $('list').addEventListener('click',async e=>{
@@ -367,7 +395,7 @@ if(!window.supabase||!C.SUPABASE_URL||C.SUPABASE_URL.includes('여기에')){
   });
   Promise.all([jsonP,sb.from('deals').select('*').order('created_at',{ascending:false}).limit(300).then(r=>r,()=>({data:null,error:true}))]).then(([j,{data,error}])=>{
     if(error&&!j.length){$('list').innerHTML='<div class="empty">핫딜을 불러오지 못했어요. 잠시 후 새로고침 해주세요.</div>';return}
-    deals=merge(j,error?[]:data);tabs();render();
+    afterLoad(j,error?[]:data);
   });
 }
 
