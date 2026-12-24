@@ -1,0 +1,74 @@
+# 핫딜24 새 딜 FCM 푸시 발송 (무료) — hotdeal24 저장소용 워크플로 템플릿
+#
+#  설치 (hotdeal24 저장소):
+#    1) 이 파일을 .github/workflows/deal-push.yml 로 복사
+#    2) hotdeal24-alert/tools/send-deal-push.py 를 scripts/send_deal_push.py 로 복사
+#    3) GitHub 저장소 Settings → Secrets and variables → Actions 에
+#         FCM_SERVICE_ACCOUNT : Firebase Console → 프로젝트 설정 → 서비스 계정 →
+#                               '새 비공개 키 생성' 으로 받은 JSON 파일 내용 전체
+#       를 등록 (비공개 키는 저장소·로그·채팅에 남기지 않음)
+#    4) Actions 탭 → "핫딜24 새 딜 푸시 (FCM)" → Run workflow (dry_run=true 로 먼저 확인)
+#
+#  동작: 20분마다 deals.json 을 읽어, 아직 안 보낸 진행 중 딜을
+#        토픽 hotdeal_all (모든 사용자) 과 kw_<hash> (찜 키워드 구독자) 로 FCM HTTP v1 발송.
+#        첫 실행은 기준선만 기록(과거 딜 폭탄 방지). push-state.json 을 저장소에 커밋해 중복 발송을 막는다.
+#        FCM_SERVICE_ACCOUNT secret 이 없으면 아무것도 하지 않고 성공으로 끝난다.
+#
+#  무료 한도: FCM(Spark) 무료 · GitHub Actions 는 공개 저장소면 무료 · FCM HTTP v1 요청은 일 1회 수십 건 수준.
+
+name: 핫딜24 새 딜 푸시 (FCM)
+
+on:
+  schedule:
+    - cron: '*/20 * * * *'   # 20분마다 (GitHub Actions cron 은 수 분 지연될 수 있음)
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: '발송 없이 새 딜만 확인'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: deal-push
+  cancel-in-progress: false
+
+jobs:
+  push:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: 새 딜 FCM 푸시 발송
+        env:
+          FCM_SERVICE_ACCOUNT: ${{ secrets.FCM_SERVICE_ACCOUNT }}
+          DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
+          DEALS_JSON: deals.json
+          STATE_FILE: push-state.json
+        run: |
+          if [ -z "$FCM_SERVICE_ACCOUNT" ] && [ "$DRY_RUN" != "1" ]; then
+            echo "FCM_SERVICE_ACCOUNT secret 이 없어 발송을 건너뜁니다."
+            exit 0
+          fi
+          python3 -m pip install --quiet google-auth requests
+          FCM_SERVICE_ACCOUNT_FILE="$RUNNER_TEMP/fcm-sa.json"
+          if [ -n "$FCM_SERVICE_ACCOUNT" ]; then printf '%s' "$FCM_SERVICE_ACCOUNT" > "$RUNNER_TEMP/fcm-sa.json"; fi
+          export FCM_SERVICE_ACCOUNT_FILE
+          python3 scripts/send_deal_push.py
+
+      - name: 발송 기록 저장
+        run: |
+          git config user.name yguyakorea-netizen
+          git config user.email yguyakorea-netizen@users.noreply.github.com
+          git add push-state.json 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "푸시 발송 기록 갱신"
+          for i in 1 2 3; do git push && exit 0; git pull --rebase origin main; done
+          exit 1
