@@ -239,3 +239,10 @@ button{cursor:pointer}
 .pgf b{font-size:20px;font-weight:900}
 .pgf .btn.go{min-height:48px;padding:0 22px;font-size:16px}
 .pgn{color:var(--mute);font-size:12px;margin:12px 0 0}
+
+/* ── 2026-12-24: 기획전·할인행사 카드 빨간색 과다 정리 ── */
+.thumb.cpt.tint{background:var(--bb);color:var(--bf);border:1px solid var(--bd,#e3e6eb)}
+.thumb.cpt.tint .cptx{padding:6px}
+.thumb.cpt.tint .off{background:#1f2937;color:#fff}
+.card.coupon .dday.hot{background:#fef2f2;color:#c81e1e;border:1px solid #fecaca}
+.card.coupon .btn.go{background:#c81e1e;max-width:100%;white-space:normal;text-align:center;line-height:1.25;padding-top:7px;padding-bottom:7px}
