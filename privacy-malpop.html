@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#FF6B57">
+<title>개인정보처리방침 | 말팝 · MalPop (kr.onvia.malpop)</title>
+<style>
+:root{--bg:#fbf5ea;--card:#fff;--text:#15243f;--quiet:#6d7689;--line:#efe5d3;--brand:#ff6b57}
+@media (prefers-color-scheme: dark){:root{--bg:#181613;--card:#221f1c;--text:#f6efe6;--quiet:#b3a595;--line:#3a322b;--brand:#ff8a70}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Pretendard,"Noto Sans KR",system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:15px;line-height:1.7;word-break:keep-all}
+.wrap{max-width:760px;margin:0 auto;padding:26px 18px 60px}
+.top{display:flex;align-items:center;gap:10px;margin-bottom:16px}
+.top img{width:40px;height:40px;border-radius:11px}
+.top b{font-size:17px;font-weight:800}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px 20px 14px;margin-bottom:14px}
+h1{font-size:22px;font-weight:800;letter-spacing:-.02em;margin:0 0 4px}
+.date{color:var(--quiet);font-size:13px;margin:0 0 18px}
+h2{font-size:16px;font-weight:800;margin:24px 0 6px;color:var(--brand)}
+p,li{color:var(--text)}
+ul{padding-left:20px;margin:6px 0}
+li{margin:3px 0}
+a{color:var(--brand)}
+.note{font-size:12.5px;color:var(--quiet)}
+.langsw{display:flex;gap:6px;margin-left:auto}
+.langsw button{border:1px solid var(--line);background:var(--card);color:var(--quiet);border-radius:999px;padding:4px 9px;font-size:11px;font-weight:800;cursor:pointer}
+.langsw button[aria-pressed="true"]{background:var(--text);color:var(--bg);border-color:var(--text)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <img src="malpop-icon.png" alt="말팝 앱 아이콘"><b>말팝 · MalPop</b><span class="note">개인정보처리방침 / Privacy Policy</span>
+    <div class="langsw"><button type="button" id="btnKo" aria-pressed="true">KO</button><button type="button" id="btnEn" aria-pressed="false">EN</button></div>
+  </div>
+
+  <div class="card" id="ko">
+    <h1>개인정보처리방침</h1>
+    <p class="date">시행일: 2026년 12월 25일 · 패키지: kr.onvia.malpop</p>
+    <p>본 방침은 <b>말팝</b>(이하 "앱")이 이용자의 정보를 어떻게 다루는지 설명합니다.</p>
+
+    <h2>1. 수집하는 개인정보</h2>
+    <p>앱은 회원가입 기능이 없으며, 이름·전화번호·이메일 주소 등 이용자를 직접 식별할 수 있는 개인정보를 수집하지 않습니다. 학습 기록(오늘 남은 무료 횟수·연속 학습일, 발음 표기 설정)은 이용자 기기의 저장소(localStorage)에만 저장되며 외부 서버로 전송되지 않습니다.</p>
+    <p>앱에는 별도의 자체 서버가 없습니다. 상황별 회화 4종·스몰톡 3,000개·핵심 패턴 300개 데이터는 모두 앱에 포함되어 기기 안에서 불러옵니다.</p>
+
+    <h2>2. 마이크·음성 인식·음성 합성</h2>
+    <ul>
+      <li><b>마이크 권한(RECORD_AUDIO)</b>: 말하기 연습(따라 말하기 채점)을 위해 이용자가 마이크 버튼을 눌렀을 때만 사용합니다.</li>
+      <li><b>음성 인식</b>: 기기의 브라우저/웹뷰 음성 인식 기능(Web Speech API SpeechRecognition)으로 말한 내용을 글자로 바꿔 일치율만 계산합니다. 음성 파일은 앱 서버로 저장·전송되지 않으며, 이용자가 직접 입력하거나 샘플 답변 칩으로도 모든 연습을 진행할 수 있습니다. 기기·브라우저에 따라 음성 인식이 기기 안에서 처리되거나 운영체제·브라우저 사업자의 음성 서비스가 사용될 수 있습니다.</li>
+      <li><b>음성 듣기(TTS)</b>: 기기의 음성 합성 기능(speechSynthesis)으로 문장을 읽어 줍니다.</li>
+    </ul>
+
+    <h2>3. 광고 (Google AdMob)</h2>
+    <p>앱에는 Google AdMob 배너 광고가 포함되어 있으며, Google 및 그 파트너가 광고 제공·측정을 위해 기기 정보, 광고 ID, 대략적인 위치(IP 기반) 등의 정보를 처리할 수 있습니다.</p>
+    <ul>
+      <li>Google 개인정보처리방침: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></li>
+      <li>광고에 Google 데이터 사용: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">policies.google.com/technologies/partner-sites</a></li>
+    </ul>
+    <p>이용자는 기기 설정(Android: 설정 → 개인정보 보호 → 광고)에서 광고 ID를 재설정하거나 삭제할 수 있습니다. Pro 구독(광고 제거)이 제공되면 배너는 표시되지 않습니다.</p>
+
+    <h2>4. 정보의 이용 목적</h2>
+    <ul>
+      <li>앱의 핵심 기능 제공(1분 회화 연습, 상황별 멘트 3,000개·핵심 패턴 300개 듣기·따라 말하기·3회 반복 학습, 무료 횟수·연속일 계산)</li>
+      <li>광고 표시(Google AdMob) 및 서비스 안정성 확보</li>
+    </ul>
+
+    <h2>5. 보관 및 파기</h2>
+    <p>기기에 저장된 정보는 앱 데이터 삭제 또는 앱 삭제 시 함께 삭제됩니다. 앱 운영자는 해당 정보를 별도로 보관하지 않습니다.</p>
+
+    <h2>6. 아동의 개인정보</h2>
+    <p>앱은 만 18세 이상 이용자를 대상으로 하며, 아동의 개인정보를 고의로 수집하지 않습니다.</p>
+
+    <h2>7. 이용자의 권리</h2>
+    <p>이용자는 앱 안에서 저장된 정보를 초기화할 수 있고, 앱을 삭제하면 기기 내 모든 데이터가 삭제됩니다. 마이크 권한은 기기 설정에서 언제든지 끌 수 있습니다.</p>
+
+    <h2>8. 방침의 변경</h2>
+    <p>본 방침이 바뀌면 이 페이지에 변경 내용과 시행일을 게시합니다.</p>
+
+    <h2>9. 문의처</h2>
+    <p>개발자 문의: 이메일 <a href="mailto:yguyakorea@gmail.com">yguyakorea@gmail.com</a> · 웹사이트 <a href="https://hotdeal24.kr" target="_blank" rel="noopener">hotdeal24.kr</a></p>
+  </div>
+
+  <div class="card" id="en" hidden lang="en">
+    <h1>Privacy Policy</h1>
+    <p class="date">Effective: December 25, 2026 · Package: kr.onvia.malpop</p>
+    <p>This policy explains how <b>MalPop</b> ("the app") handles your information.</p>
+
+    <h2>1. Personal information we collect</h2>
+    <p>The app has no sign-up and does not collect information that directly identifies you, such as your name, phone number or email address. Your learning record (free sessions left today, streak, phonetic toggle) is stored only on your device (localStorage) and is never sent to a server.</p>
+    <p>The app has no server of its own. All 4 speaking scenarios, 3,000 small-talk lines and 300 core patterns are bundled in the app and loaded on-device.</p>
+
+    <h2>2. Microphone, speech recognition and speech synthesis</h2>
+    <ul>
+      <li><b>Microphone permission (RECORD_AUDIO)</b>: used only when you tap the mic button to practise speaking (repeat-after-me scoring).</li>
+      <li><b>Speech recognition</b>: your speech is converted to text by the device's browser/WebView speech recognition (Web Speech API SpeechRecognition) only to compute a match score. Audio files are not stored or sent to the app's servers, and you can practise entirely by typing or tapping sample answer chips. Depending on the device and browser, recognition may run on-device or use the operating system/browser provider's speech service.</li>
+      <li><b>Listening (TTS)</b>: sentences are read aloud with the device's speech synthesis (speechSynthesis).</li>
+    </ul>
+
+    <h2>3. Advertising (Google AdMob)</h2>
+    <p>The app includes Google AdMob banner ads. Google and its partners may process device information, advertising ID and approximate location (based on IP) to provide and measure ads.</p>
+    <ul>
+      <li>Google Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></li>
+      <li>How Google uses data for ads: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">policies.google.com/technologies/partner-sites</a></li>
+    </ul>
+    <p>You can reset or delete your advertising ID in device settings (Android: Settings → Privacy → Ads). When Pro (ad-free) is offered, banners are not shown.</p>
+
+    <h2>4. How information is used</h2>
+    <ul>
+      <li>Core app features (1-minute speaking practice, listening/repeat-after-me for 3,000 small-talk lines and 300 patterns, 3-step repeat loop, free quota and streak counting)</li>
+      <li>Showing ads (Google AdMob) and keeping the service stable</li>
+    </ul>
+
+    <h2>5. Retention and deletion</h2>
+    <p>Data on your device is deleted when you clear the app's data or uninstall the app. The operator does not keep this data separately.</p>
+
+    <h2>6. Children's privacy</h2>
+    <p>The app is intended for users aged 18 and over and does not knowingly collect children's personal information.</p>
+
+    <h2>7. Your rights</h2>
+    <p>You can reset stored information in the app at any time; uninstalling the app removes all data on the device. You can turn off the microphone permission in device settings whenever you like.</p>
+
+    <h2>8. Changes to this policy</h2>
+    <p>If this policy changes, the update and effective date will be posted on this page.</p>
+
+    <h2>9. Contact</h2>
+    <p>Developer contact: email <a href="mailto:yguyakorea@gmail.com">yguyakorea@gmail.com</a> · website <a href="https://hotdeal24.kr" target="_blank" rel="noopener">hotdeal24.kr</a></p>
+  </div>
+</div>
+<script>
+(function(){
+  var ko = document.getElementById('ko'), en = document.getElementById('en');
+  var bk = document.getElementById('btnKo'), be = document.getElementById('btnEn');
+  function show(l){
+    ko.hidden = l !== 'ko'; en.hidden = l !== 'en';
+    bk.setAttribute('aria-pressed', String(l === 'ko'));
+    be.setAttribute('aria-pressed', String(l === 'en'));
+    document.documentElement.lang = l;
+  }
+  bk.addEventListener('click', function(){ show('ko'); });
+  be.addEventListener('click', function(){ show('en'); });
+  var nav = (navigator.language || 'ko').toLowerCase();
+  show(nav.indexOf('ko') === 0 ? 'ko' : 'en');
+})();
+</script>
+</body>
+</html>
