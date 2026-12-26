@@ -9150,5 +9150,60 @@
     "created_at": "2026-12-26T10:15:03+09:00",
     "ended": false,
     "img": "https://d4jzqlmz11rgq.cloudfront.net/shopping/labs_banner_product_c16a2_c12297091ca6_link_16cfe9e0cb.jpg"
+  },
+  {
+    "title": "유니프랜드 삼중지 보온 내의 상의 + 하의 세트",
+    "mall": "쿠팡",
+    "cat": "육아",
+    "price": 13900,
+    "orig": 17000,
+    "link": "https://link.coupang.com/a/jLUV8PG3Y4",
+    "created_at": "2026-12-26T09:34:18+09:00",
+    "ended": false,
+    "img": "https://thumbnail11.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2026/11/23/8/6/ec2c5d0b-1321-421b-9e95-1ebc5111a112.jpg"
+  },
+  {
+    "title": "[KALMAN]독일 칼만 이글이글 온풍기 DK-6000",
+    "mall": "이유몰",
+    "cat": "살림",
+    "price": 23999,
+    "orig": null,
+    "link": "https://saleinfo.co.kr/A6lqF5",
+    "created_at": "2026-12-26T09:34:18+09:00",
+    "ended": false,
+    "img": "https://d4jzqlmz11rgq.cloudfront.net/shopping/labs_banner_product_4d9b1_3c2e6a2df246_link_e07d0af982.jpg"
+  },
+  {
+    "title": "[바액] 딥 모이스춰 에센셜 립밤 [3.6g] 고보습 마일드 립밤 보습장벽 강화 끈적임NO 촉촉함 UP 6가지 세라마이드 함유",
+    "mall": "바이옴 액티베이트",
+    "cat": "뷰티",
+    "price": 1900,
+    "orig": 5800,
+    "link": "https://brandconnect.naver.com/affiliates/1031975433965856?channelProductNo=9417256388&ac=b_ed",
+    "created_at": "2026-12-26T09:34:18+09:00",
+    "ended": false,
+    "img": "https://shop-phinf.pstatic.net/20241021_101/1729499135193v5ywM_JPEG/63631986341476878_1231853241.jpg"
+  },
+  {
+    "title": "맥세이프 qi2 3in1 무선 충전기 거치대 갤럭시 워치 아이폰 애플워치 고속",
+    "mall": "이코노미쿠스",
+    "cat": "디지털",
+    "price": 39900,
+    "orig": 50000,
+    "link": "https://brandconnect.naver.com/affiliates/1031975669846560?channelProductNo=9134904668&ac=b_ed",
+    "created_at": "2026-12-26T09:34:18+09:00",
+    "ended": false,
+    "img": "https://shop-phinf.pstatic.net/20240627_42/1719481423612KGanE_PNG/26001108421292965_272677992.png"
+  },
+  {
+    "title": "한일의료기 전기요 탄소매트 카본 전기매트 1인용 싱글 두툼한 국산",
+    "mall": "프라이스존",
+    "cat": "가전",
+    "price": 35900,
+    "orig": 48900,
+    "link": "https://brandconnect.naver.com/affiliates/1031975813558656?channelProductNo=10748836681&ac=b_ed",
+    "created_at": "2026-12-26T09:34:18+09:00",
+    "ended": false,
+    "img": "https://shop-phinf.pstatic.net/20260819_86/1787121888149Q8qKS_JPEG/63583799288086904_1434202745.jpg"
   }
 ]
