@@ -6,13 +6,13 @@
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9415453869852267" crossorigin="anonymous"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-D5FLYDZBJT"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-D5FLYDZBJT');</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>핫딜다모아24 · 살림·생활·육아·반려 진짜 내린 실속 최저가</title>
-<meta name="description" content="살림·생활·육아·반려 상품을 중심으로, 핫딜24가 직접 가격을 기록해 실제로 가격이 내려간 '진짜 내린 실속 최저가'만 골라 보여드려요.">
-<meta property="og:title" content="핫딜다모아24 · 살림·생활·육아·반려 진짜 내린 실속 최저가">
-<meta property="og:description" content="매시간 가격을 기록해 진짜 내린 순간만 · 살림·생활·육아·반려는 단가까지 비교">
+<title>핫딜다모아24 · 살림·생활·육아·반려 가격 기록 핫딜</title>
+<meta name="description" content="살림·생활·육아·반려 상품을 중심으로, 핫딜24가 직접 가격을 기록해 등록가와 최근 기록가를 날짜와 함께 보여드려요.">
+<meta property="og:title" content="핫딜다모아24 · 살림·생활·육아·반려 가격 기록 핫딜">
+<meta property="og:description" content="등록가와 최근 기록가를 날짜와 함께 확인">
 <link rel="canonical" href="https://hotdeal24.kr/">
 <meta name="robots" content="index,follow">
-<meta name="keywords" content="핫딜, 핫딜다모아24, 핫딜24, 실속 최저가, 살림 핫딜, 생활용품 할인, 육아 핫딜, 반려동물 할인, 최저가, 할인쿠폰, 쿠팡 핫딜, 해외직구, 무료 이벤트">
+<meta name="keywords" content="핫딜, 핫딜다모아24, 핫딜24, 실속 핫딜, 살림 핫딜, 생활용품 할인, 육아 핫딜, 반려동물 할인, 최저가, 할인쿠폰, 쿠팡 핫딜, 해외직구, 무료 이벤트">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"핫딜다모아24","alternateName":"핫딜24","url":"https://hotdeal24.kr/"}</script>
 <meta name="theme-color" content="#134a30">
 <link rel="manifest" href="manifest.webmanifest">
@@ -104,10 +104,10 @@
 
 <nav class="wrap quick home-quick" id="quick" aria-label="모아보기"></nav>
 <section class="wrap ctrl cat-controls"><div class="tabs" id="tabs" role="toolbar" aria-label="카테고리"></div></section>
-<section class="wrap hero home-hero" id="hero" aria-label="오늘의 실속 기획전 — 살림·생활·육아·반려 진짜 내린 실속 최저가" hidden></section>
+<section class="wrap hero home-hero" id="hero" aria-label="오늘의 실속 기획전 — 살림·생활·육아·반려 가격 기록 핫딜" hidden></section>
 
-<main class="wrap"><h2 class="sec" id="dealsHead" hidden>🏠 실속 최저가 핫딜</h2><div class="deal-toolbar" id="dealToolbar" hidden>
-  <label><input id="pricedOnly" type="checkbox">등록가 있는 딜만</label>
+<main class="wrap"><h2 class="sec" id="dealsHead" hidden>🏠 실속 핫딜 핫딜</h2><div class="deal-toolbar" id="dealToolbar" hidden>
+  <label><input id="pricedOnly" type="checkbox">가격 기록 있는 딜만</label>
   <label><input id="endedToo" type="checkbox">종료된 딜도 보기</label>
   <output id="dealCount"></output>
 </div><div class="list" id="list"><div class="empty">핫딜을 불러오는 중이에요…</div></div></main>
@@ -129,7 +129,7 @@
 <script>
 {
 const C=window.HD_CONFIG||{};
-const TAG=C.SITE_TAGLINE||"살림·생활·육아·반려 '진짜 내린 실속 최저가'";
+const TAG="살림·생활·육아·반려 가격 기록 핫딜";
 const CORE_CATS=['생활','살림','육아','반려'];
 const CATS=Array.isArray(C.CATS)&&C.CATS.length?C.CATS:['전체','실속','인기','찜','쿠폰','토스','마감','1만원','직구','이벤트','제휴몰','생활','살림','육아','반려','뷰티','패션','디지털','가전','식품','건강','여행','캠핑·스포츠'];
 const $=id=>document.getElementById(id);
@@ -163,7 +163,7 @@ const catFromHash=()=>{let h='';try{h=decodeURIComponent(location.hash.slice(1))
 let deals=[],voted=store.get('hd24_votes',{}),saved=store.get('hd24_saved',{}),cat=catFromHash(),sort='new',q='';
 
 const nSaved=()=>deals.filter(d=>saved[d.id]).length;
-const QUICK=[['실속','🏠','실속 최저가'],['전체','🔥','전체 핫딜'],['인기','🏆','인기 TOP'],['마감','⏰','마감임박'],['1만원','💸','1만원 이하'],['직구','🌏','해외직구'],['토스','🔵','토스쇼핑'],['쿠폰','🎟','할인·쿠폰'],['이벤트','🎁','이벤트'],['제휴몰','🛍','제휴몰'],['찜','♥','찜']];
+const QUICK=[['실속','🏠','실속 핫딜'],['전체','🔥','전체 핫딜'],['인기','🏆','인기 TOP'],['마감','⏰','마감임박'],['1만원','💸','1만원 이하'],['직구','🌏','해외직구'],['토스','🔵','토스쇼핑'],['쿠폰','🎟','할인·쿠폰'],['이벤트','🎁','이벤트'],['제휴몰','🛍','제휴몰'],['찜','♥','찜']];
 function tabs(){$('quick').innerHTML=QUICK.map(([c,ic,l])=>`<button class="qk" aria-pressed="${c===cat}" data-c="${c}"><i aria-hidden="true">${ic}</i><span>${c==='찜'?l+' '+nSaved():l}</span></button>`).join('');
   const Q=QUICK.map(x=>x[0]);$('tabs').innerHTML=CATS.filter(c=>!Q.includes(c)).map(c=>`<button class="tab" aria-pressed="${c===cat}" data-c="${c}">${c}</button>`).join('')}
 const today=()=>{const d=new Date();return new Date(d.getFullYear(),d.getMonth(),d.getDate())};
@@ -190,8 +190,18 @@ function renderMalls(){
 }
 let coupons=[],events=[],priceBy={};
 const kday=t=>{const d=new Date(new Date(t).getTime()+9*36e5);return isNaN(d)?'':d.toISOString().slice(0,10)};
-const drop=d=>{const e=priceBy[linkKey(d.link)];if(!e||!(d.price>0))return null;const day=kday(d.created_at),old=e.h.filter(r=>r[0]<day).map(r=>r[1]);if(!old.length)return null;
-  const low=Math.min(...old),last=old[old.length-1];return d.price<low?{t:'📉 최저가 갱신',n:low-d.price,low}:d.price<last?{t:'▼ '+won(last-d.price)+' 내림',n:last-d.price,low}:null};
+const cleanTitle=s=>String(s||'').replace(/\s*\(([^()]*핫딜24 기록 최저가[^()]*)\)/g,(_,body)=>{
+  const keep=body.split(', ').map(x=>x.trim()).filter(x=>!/핫딜24 기록 최저가|이전 최저\s*[\d,]+원/.test(x));return keep.length?' ('+keep.join(', ')+')':'';
+}).trim();
+const offerId=u=>{try{const x=new URL(u);if(x.hostname==='link.coupang.com'){const ids=['pageKey','itemId','vendorItemId'].map(k=>x.searchParams.get(k));return ids.every(Boolean)?'coupang:'+ids.join(':'):'';}return 'url:'+linkKey(u);}catch(e){return ''}};
+const historyFor=d=>{const e=priceBy[linkKey(d.link)],key=offerId(d.link);if(!e||!key||(key.startsWith('coupang:')&&!e.aff)||(e.aff&&offerId(e.aff)!==key))return [];
+  const rows=new Map(),now=kday(Date.now());for(const r of e.h||[]){if(Array.isArray(r)&&r.length===2&&/^\d{4}-\d{2}-\d{2}$/.test(r[0])&&r[0]<=now&&Number.isInteger(r[1])&&r[1]>0)rows.set(r[0],r[1]);}return [...rows].sort((a,b)=>a[0].localeCompare(b[0]));};
+const dealView=d=>{const base={...d,title:cleanTitle(d.title),registered:Number(d.price)||0,registeredDay:kday(d.created_at),priceDay:kday(d.created_at),priceLabel:'등록가',h:historyFor(d)};
+  const last=base.h[base.h.length-1];if(last&&last[0]>=base.registeredDay&&!d.ended&&!(d.until&&dleft(d.until)<0)){base.price=last[1];base.priceDay=last[0];base.priceLabel='최근 기록가';if(base.price!==base.registered||base.priceDay!==base.registeredDay)base.orig=null;
+    if(base.price!==base.registered)base.title=base.title.replace(/\s*\(\s*1[^()]+?약\s*[\d,]+원(?:, )?([^()]*)\)/g,(_,rest)=>rest?' ('+rest+')':'');}
+  return base;};
+const drop=d=>{if(d.ended||d.priceLabel!=='최근 기록가'||d.priceDay!==kday(Date.now())||d.h.length<2)return null;
+  const last=d.h[d.h.length-2][1];return d.price<last?{t:'▼ 참고 기록 '+won(last-d.price)+' 내림',n:last-d.price}:null;};
 const OVERSEAS=/알리|aliexpress|아마존|amazon|테무|temu|큐텐|qoo10|직구|iherb|아이허브/i;
 const soon=x=>{const n=dleft(x.until);return n!==null&&n>=0&&n<=3};
 const inCat=d=>cat==='실속'?CORE_CATS.includes(d.cat):cat==='전체'||(cat==='인기'?!d.ended:cat==='찜'?saved[d.id]:cat==='1만원'?Number(d.price)>0&&Number(d.price)<=10000&&!d.ended:cat==='토스'?/토스/.test(d.mall):cat==='직구'?OVERSEAS.test(d.mall+' '+d.title)||d.cat==='해외직구':cat==='마감'?soon(d):d.cat===cat);
@@ -232,7 +242,7 @@ function render(){
   if(cat==='이벤트')return renderCoupons(events,'이벤트·앱테크 소식을 모으는 중이에요. 곧 채워져요!');
   if(cat==='제휴몰')return renderMalls();
   const filters=q.split(/\s+/).filter(Boolean);
-  let L=deals.filter(d=>inCat(d)&&filters.every(word=>`${d.title} ${d.mall}`.toLowerCase().includes(word)));
+  let L=deals.map(dealView).filter(d=>inCat(d)&&filters.every(word=>`${d.title} ${d.mall}`.toLowerCase().includes(word)));
   L.forEach(d=>{if(d.until&&dleft(d.until)<0)d.ended=true});
   // 자동 종료된 딜이 많아도(7일 일괄 종료 등) 사용자가 원하면 종료된 딜까지 볼 수 있게 해요.
   if(!$('endedToo').checked)L=L.filter(d=>!d.ended);
@@ -251,16 +261,16 @@ function render(){
       <div class="meta"><span class="mall">${esc(d.mall)}</span><span>${esc(d.cat)}</span>${listedTag(d.created_at)}${d.ended?'':ddayTag(d.until)}</div>
       <div class="title">${esc(d.title)}</div>
       ${isCP(d.link)?'<div class="cpn">'+CPNOTE+'</div>':''}${isTS(d.link)?'<div class="cpn">'+TSNOTE+'</div>':''}
-      <div class="price">${hasPrice(d)?`<span class="price-label">등록가</span><strong>${won(d.price)}</strong>`:'<strong class="price-unknown">등록가 없음</strong>'}${p?`<s>${won(d.orig)}</s>`:''}${(()=>{const r=drop(d);return r?`<span class="drop" title="핫딜24가 기록한 이전 최저가 ${won(r.low)}">${r.t}</span>`:''})()}</div>
-      <div class="deal-terms">${hasPrice(d)?'배송비·쿠폰 적용가는 판매처에서 확인':'가격과 배송비는 판매처에서 확인'}</div>
+      <div class="price">${hasPrice(d)?`<span class="price-label">${esc(d.priceLabel)} · ${esc(d.priceDay||'날짜 미확인')}</span><strong>${won(d.price)}</strong>`:'<strong class="price-unknown">등록가 없음</strong>'}${p?`<s>${won(d.orig)}</s>`:''}${(()=>{const r=drop(d);return r?`<span class="drop" title="상품 참고 가격 기록 비교 · 옵션과 배송 조건은 달라질 수 있어요">${r.t}</span>`:''})()}</div>
+      <div class="deal-terms">${d.registered>0&&d.priceLabel==='최근 기록가'&&(d.priceDay!==d.registeredDay||d.price!==d.registered)?'등록가 '+won(d.registered)+' ('+esc(d.registeredDay)+') · ':''}${hasPrice(d)?'결제가·배송비·쿠폰은 판매처에서 확인':'가격과 배송비는 판매처에서 확인'}</div>
       <div class="acts">
         ${typeof d.id==='number'?`<button class="btn" data-up="${d.id}" aria-pressed="${!!voted[d.id]}" ${voted[d.id]||d.ended?'disabled':''}>👍 추천 ${Number(d.up)}</button>`:''}
-        ${(priceBy[linkKey(d.link)]?.h?.length||0)>=2?`<button class="btn" data-graph="${esc(linkKey(d.link))}" data-cur="${Number(d.price)||0}">📈 가격 그래프</button>`:''}
+        ${d.h.length>=2?`<button class="btn" data-graph="${esc(linkKey(d.link))}" data-cur="${Number(d.price)||0}">📈 가격 그래프</button>`:''}
         <button class="btn" data-save="${esc(String(d.id))}" aria-pressed="${!!saved[d.id]}">${saved[d.id]?'♥ 찜함':'♡ 찜'}</button>
         ${d.ended?'<span class="btn dim">종료된 딜</span>':`<a class="btn go" href="${esc(safe(d.link))}" target="_blank" rel="noopener sponsored"${isCP(d.link)?' referrerpolicy="unsafe-url"':''}>${hasPrice(d)?'판매처 보기':'판매처에서 가격 보기'}</a>`}
       </div>
     </div>
-  </article>`}).join(''):pricedOnly&&allCount?'<div class="empty">등록가가 있는 상품이 없어요. 필터를 끄면 모든 상품을 볼 수 있어요.</div>':sort==='drop'?'<div class="empty">이전 기록보다 가격이 내린 딜이 없어요.</div>':cat==='토스'?'<div class="empty">지금은 토스쇼핑 딜이 없어요.<br>곧 올라와요!</div>':cat==='직구'?'<div class="empty">해외직구 딜을 모으는 중이에요.<br>알리익스프레스 특가가 곧 올라와요!</div>':cat==='1만원'?'<div class="empty">지금은 1만원 이하 딜이 없어요.<br>잠시 후 다시 확인해보세요.</div>':cat==='찜'?'<div class="empty">아직 찜한 딜이 없어요.<br>마음에 드는 딜의 ♡ 찜 버튼을 눌러 저장해보세요.</div>':'<div class="empty">조건에 맞는 딜이 없어요.<br>다른 카테고리를 확인해보세요.</div>';
+  </article>`}).join(''):pricedOnly&&allCount?'<div class="empty">가격 기록이 있는 상품이 없어요. 필터를 끄면 모든 상품을 볼 수 있어요.</div>':sort==='drop'?'<div class="empty">이전 기록보다 가격이 내린 딜이 없어요.</div>':cat==='토스'?'<div class="empty">지금은 토스쇼핑 딜이 없어요.<br>곧 올라와요!</div>':cat==='직구'?'<div class="empty">해외직구 딜을 모으는 중이에요.<br>알리익스프레스 특가가 곧 올라와요!</div>':cat==='1만원'?'<div class="empty">지금은 1만원 이하 딜이 없어요.<br>잠시 후 다시 확인해보세요.</div>':cat==='찜'?'<div class="empty">아직 찜한 딜이 없어요.<br>마음에 드는 딜의 ♡ 찜 버튼을 눌러 저장해보세요.</div>':'<div class="empty">조건에 맞는 딜이 없어요.<br>다른 카테고리를 확인해보세요.</div>';
   if(cat==='토스'&&L.length)$('list').insertAdjacentHTML('afterbegin','<div class="mallnote">최저가 보상 적용 여부와 신청 조건은 토스 앱에서 확인하세요.</div>');
   if(cat==='마감'&&!pricedOnly){const ch=renderCoupons(coupons.concat(events).filter(soon),'',true);if(!L.length)$('list').innerHTML=ch||'<div class="empty">3일 안에 마감되는 딜이 없어요.</div>';else $('list').innerHTML+=ch;}
 }
@@ -287,20 +297,20 @@ $('endedToo').addEventListener('change',render);
 function renderHome(){
   const on=cat==='전체'&&!q&&sort==='new'&&!$('pricedOnly').checked&&!$('endedToo').checked;
   $('hero').hidden=$('shops').hidden=!on;
-  const label=cat==='실속'?'🏠 '+TAG:cat==='마감'?'⏰ 마감임박':sort==='drop'?'📉 진짜 내린 실속 최저가':on?'🏠 '+TAG:'';
+  const label=cat==='실속'?'🏠 '+TAG:cat==='마감'?'⏰ 마감임박':sort==='drop'?'📉 가격 기록 핫딜':on?'🏠 '+TAG:'';
   $('dealsHead').textContent=label;$('dealsHead').hidden=!label;if(!on)return;
-  const live=deals.filter(d=>!d.ended&&!(d.until&&dleft(d.until)<0));
+  const live=deals.map(dealView).filter(d=>!d.ended&&!(d.until&&dleft(d.until)<0));
   const pick=f=>live.filter(f).sort((a,b)=>new Date(b.created_at)-new Date(a.created_at));
   const fresh=pick(d=>Date.now()-new Date(d.created_at)<864e5),under=pick(d=>d.price>0&&d.price<=10000),glob=pick(d=>OVERSEAS.test(d.mall+' '+d.title)),end=pick(soon),core=pick(d=>CORE_CATS.includes(d.cat));
   const S=[
-    {c:'실속',k:'🏠',t:"살림·생활·육아·반려 실속 최저가",s:`진짜 내린 실속 딜 ${core.length}개 · 단가까지 따져 골랐어요`,L:core,bg:'linear-gradient(120deg,#134a30,#2e8b62)'},
-    {c:'전체',g:'drop',k:'📉',t:'진짜 내린 실속 최저가',s:`핫딜24 기록보다 싸진 딜 ${live.filter(drop).length}개`,L:live.filter(drop),bg:'linear-gradient(120deg,#0a5bd8,#3aa0ff)'},
+    {c:'실속',k:'🏠',t:"살림·생활·육아·반려 실속 핫딜",s:`실속 딜 ${core.length}개 · 단가까지 따져 골랐어요`,L:core,bg:'linear-gradient(120deg,#134a30,#2e8b62)'},
+    {c:'전체',g:'drop',k:'📉',t:'가격 기록 핫딜',s:`참고 기록가가 내린 딜 ${live.filter(drop).length}개`,L:live.filter(drop),bg:'linear-gradient(120deg,#0a5bd8,#3aa0ff)'},
     {c:'전체',g:'new',k:'NEW',t:'방금 올라온 실속 핫딜',s:(fresh.length?`오늘 ${fresh.length}개 새로 올라왔어요`:'매시간 새 딜이 올라와요'),L:fresh.length?fresh:pick(()=>1),bg:'linear-gradient(120deg,#e5251c,#ff7a45)'},
     {c:'1만원',k:'💸',t:'1만원 이하 실속템',s:`${under.length}개 · 부담 없이 담기 좋은 딜`,L:under,bg:'linear-gradient(120deg,#0f8a5f,#36c18a)'},
     {c:'직구',k:'🌏',t:'해외직구 특가',s:`알리익스프레스 등 ${glob.length}개 · 무료배송 많아요`,L:glob,bg:'linear-gradient(120deg,#5b2be0,#a05cff)'},
     {c:'마감',k:'⏰',t:'곧 끝나는 딜',s:`3일 안에 마감 ${end.length}개`,L:end,bg:'linear-gradient(120deg,#1d2230,#4a5068)'}
   ].filter(x=>x.L.length);
-  $('hero').innerHTML=`<div class="slides" id="slides">${S.map(x=>`<button class="slide" data-c="${x.c}"${x.g?` data-go="${x.g}"`:''} style="background:${x.bg}"><span class="st"><em>${x.k}</em><b>${esc(x.t)}</b><span>${esc(x.s)}</span><u>바로 보기 →</u></span><span class="sp">${x.L.filter(d=>IM(d.img)).slice(0,3).map(d=>`<span><img src="${esc(IM(d.img))}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="imgFb(this,1)"><i>${d.price>0?won(d.price):''}</i></span>`).join('')}</span></button>`).join('')}</div><div class="dots">${S.map((_,i)=>`<i data-i="${i}"${i?'':' class="on"'}></i>`).join('')}</div>`;
+  $('hero').innerHTML=`<div class="slides" id="slides">${S.map(x=>`<button class="slide" data-c="${x.c}"${x.g?` data-go="${x.g}"`:''} style="background:${x.bg}"><span class="st"><em>${x.k}</em><b>${esc(x.t)}</b><span>${esc(x.s)}</span><u>바로 보기 →</u></span><span class="sp">${x.L.filter(d=>IM(d.img)).slice(0,3).map(d=>`<span><img src="${esc(IM(d.img))}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="imgFb(this,1)"><i>${d.price>0?won(d.price)+' · '+esc(d.priceDay||'기록일 미확인'):''}</i></span>`).join('')}</span></button>`).join('')}</div><div class="dots">${S.map((_,i)=>`<i data-i="${i}"${i?'':' class="on"'}></i>`).join('')}</div>`;
   const M=malls.filter(m=>/^https:\/\//i.test(m.link||''));
   $('shops').innerHTML=M.length?`<div class="sh"><h2>🛍 인기 쇼핑몰</h2><button class="more" data-c="제휴몰">전체보기 →</button></div><div class="shopgrid">${M.map(m=>`<a class="shop" href="${esc(m.link)}" target="_blank" rel="noopener sponsored"${isCP(m.link)?' referrerpolicy="unsafe-url"':''}><span class="lg" style="background:${esc(m.bg||'#e5251c')}">${esc(String(m.name).slice(0,2))}${/^https:\/\//i.test(m.icon||'')?`<img src="${esc(m.icon)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:''}</span><b>${esc(m.name)}</b><small>${esc(String(m.desc||'').split('·')[0].trim())}</small></a>`).join('')}</div>${M.some(m=>isCP(m.link))?'<p class="cpn">'+CPNOTE+'</p>':''}`:'';
 }
@@ -401,7 +411,7 @@ if(!window.supabase||!C.SUPABASE_URL||C.SUPABASE_URL.includes('여기에')){
 }
 
 const pgDlg=document.createElement('dialog');pgDlg.id='pg';pgDlg.className='pg';document.body.appendChild(pgDlg);
-function priceGraph(key,cur){const e=priceBy[key];if(!e)return;const h=e.h.filter(r=>r[1]>0).sort((a,b)=>a[0]<b[0]?-1:1);if(h.length<2)return;
+function priceGraph(key,cur){const e=priceBy[key];if(!e)return;const raw=deals.find(d=>linkKey(d.link)===key);if(!raw)return;const h=historyFor(raw);if(h.length<2)return;
   const v=h.map(r=>r[1]),hi=Math.max(...v),lo=Math.min(...v),avg=Math.round(v.reduce((a,b)=>a+b,0)/v.length);
   const t=d=>new Date(d+'T00:00:00+09:00').getTime(),t0=t(h[0][0]),t1=t(h[h.length-1][0]),W=320,H=150,P=12;
   const X=d=>P+(t1>t0?(t(d)-t0)/(t1-t0):0)*(W-2*P),Y=p=>hi===lo?H/2:P+(hi-p)/(hi-lo)*(H-2*P);
@@ -409,14 +419,14 @@ function priceGraph(key,cur){const e=priceBy[key];if(!e)return;const h=e.h.filte
   const md=d=>d.slice(5).replace('-','/'),now=cur>0?cur:v[v.length-1],diff=now-avg;
   const line=(y,c)=>`<line x1="${P}" x2="${W-P}" y1="${y}" y2="${y}" stroke="${c}" stroke-dasharray="4 4" stroke-width="1"/>`;
   pgDlg.innerHTML=`<div class="pgh"><b>가격 그래프</b><button class="btn" data-pgclose aria-label="닫기">✕</button></div>
-  <div class="pgt">${esc(e.t||'')}</div><div class="pgm">${esc(e.m||'')} · 핫딜24가 직접 기록한 가격 ${h.length}회</div>
+  <div class="pgt">${esc(cleanTitle(e.t||''))}</div><div class="pgm">${esc(e.m||'')} · 상품 참고 가격 기록 ${h.length}회</div>
   <svg viewBox="0 0 ${W} ${H}" class="pgsvg" role="img" aria-label="가격 변화 그래프">${line(Y(hi),'var(--up)')}${line(Y(avg),'var(--mute)')}${line(Y(lo),'var(--red)')}
   <polyline points="${pts}" fill="none" stroke="var(--red)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
   ${h.map(r=>`<circle cx="${X(r[0]).toFixed(1)}" cy="${Y(r[1]).toFixed(1)}" r="3" fill="var(--red)"><title>${md(r[0])} ${won(r[1])}</title></circle>`).join('')}</svg>
   <div class="pgx"><span>${md(h[0][0])}</span><span>${md(h[h.length-1][0])}</span></div>
   <div class="pgs"><div><span class="pgup">▲ 최고가</span><b class="pgup">${won(hi)}</b></div><div><span>– 평균가</span><b>${won(avg)}</b></div><div><span class="pglo">▼ 최저가</span><b class="pglo">${won(lo)}</b></div></div>
   <div class="pgf"><div><small>평균가 대비</small><b class="${diff<0?'pglo':diff>0?'pgup':''}">${diff>0?'+':diff<0?'-':''}${won(Math.abs(diff))}</b></div>${e.l?`<a class="btn go" href="${esc(safe(e.l))}" target="_blank" rel="noopener sponsored"${isCP(e.l)?' referrerpolicy="unsafe-url"':''}>구매하러 가기</a>`:''}</div>
-  <p class="pgn">가격은 핫딜24가 확인한 시점 기준이에요. 실제 가격은 쇼핑몰에서 확인하세요.</p>`;
+  <p class="pgn">과거 기록의 옵션·판매자·배송비·쿠폰 조건이 다를 수 있어요. 결제가는 쇼핑몰에서 확인하세요.</p>`;
   pgDlg.showModal()}
 document.addEventListener('click',ev=>{const g=ev.target.closest('[data-graph]');if(g){priceGraph(g.dataset.graph,Number(g.dataset.cur));return}
   if(ev.target.closest('[data-pgclose]')||ev.target===pgDlg)pgDlg.close()});

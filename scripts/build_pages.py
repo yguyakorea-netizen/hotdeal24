@@ -17,6 +17,7 @@ deals.json·prices.json을 읽어 네이버·구글 검색에 잡히는 정적 �
 deals.json이 바뀔 때마다 깃허브 Actions(build-pages.yml)가 자동으로 실행해요.
 """
 import json, os, hashlib, html, datetime, zoneinfo, shutil, re, collections
+from urllib.parse import urlsplit, parse_qs
 
 SITE = 'https://hotdeal24.kr'
 KST = zoneinfo.ZoneInfo('Asia/Seoul')
@@ -99,6 +100,80 @@ def page(title, desc, path, body, og_img='', ld=None, robots='index,follow'):
 """
 
 
+def clean_title(value):
+    # Remove generated, mutable price claims, retaining actual product options.
+    def part(match):
+        pieces = [p.strip() for p in match.group(1).split(', ')]
+        pieces = [p for p in pieces if not re.search(r'핫딜24 기록 최저가|이전 최저\s*[\d,]+원', p)]
+        return ' (' + ', '.join(pieces) + ')' if pieces else ''
+    return re.sub(r'\s*\(([^()]*핫딜24 기록 최저가[^()]*)\)', part, str(value or '')).strip()
+
+
+def offer_id(link):
+    u = urlsplit(link or '')
+    q = parse_qs(u.query)
+    if u.hostname == 'link.coupang.com':
+        ids = tuple(q.get(k, [''])[0] for k in ('pageKey', 'itemId', 'vendorItemId'))
+        return ('coupang', *ids) if all(ids) else None
+    return ('url', norm(link)) if link else None
+
+
+def observations(d, by_link, today_date):
+    entry = by_link.get(norm(d.get('link')))
+    if not entry:
+        return []
+    link = d.get('link')
+    key = offer_id(link)
+    # The collector can keep l unchanged while changing the vendor in aff.
+    # Legacy daily samples are product-level reference observations, not verified checkout quotes.
+    if not key or (key[0] == 'coupang' and not entry.get('aff')) or (
+            entry.get('aff') and offer_id(entry['aff']) != key):
+        return []
+    rows = {}
+    for row in entry.get('h', []):
+        if not isinstance(row, list) or len(row) != 2:
+            continue
+        day, amount = row
+        try:
+            if datetime.date.fromisoformat(day) <= today_date and isinstance(amount, int) and not isinstance(amount, bool) and amount > 0:
+                rows[day] = amount
+        except (ValueError, TypeError):
+            continue
+    return sorted(rows.items())
+
+
+def display_deal(d, by_link, today_date):
+    d = dict(d)
+    d['title'] = clean_title(d.get('title'))
+    d['_registered'] = int(d.get('price') or 0)
+    value = str(d.get('created_at', ''))
+    try:
+        t = datetime.datetime.fromisoformat(value)
+        d['_registered_day'] = (t.astimezone(KST) if t.tzinfo else t).date().isoformat()
+    except ValueError:
+        d['_registered_day'] = value[:10]
+    d['_history'] = observations(d, by_link, today_date)
+    d['_price_day'] = d['_registered_day']
+    d['_price_label'] = '등록가'
+    h = d['_history']
+    # Prefer a newer reference observation for a matching link/offer, but never call it a current checkout price.
+    if h and h[-1][0] >= d['_registered_day'] and not d.get('ended'):
+        day, amount = h[-1]
+        d['price'] = amount
+        d['_price_day'] = day
+        d['_price_label'] = '최근 기록가'
+        # An old list price/coupon is not evidence for this observation.
+        if amount != d['_registered'] or day != d['_registered_day']:
+            d['orig'] = None
+        if amount != d['_registered']:
+            d['title'] = re.sub(r'\s*\(\s*1[^()]+?약\s*[\d,]+원(?:, )?([^()]*)\)', lambda m: ' (' + m.group(1) + ')' if m.group(1) else '', d['title'])
+    return d
+
+
+def price_caption(d):
+    return f'{d["_price_label"]} · {d["_price_day"] or "날짜 미확인"}' if d.get('price') else '가격 확인'
+
+
 def thumb(d, cls=''):
     img = https_img(d.get('img'))
     im = f'<img src="{esc(img)}" alt="{esc(d["title"])}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">' if img else ''
@@ -111,14 +186,13 @@ def cat_links(cur=None):
 
 
 def history(d, by_link):
-    e = by_link.get(norm(d.get('link')))
-    return e.get('h', []) if e else []
+    return d.get('_history', [])
 
 
 def item_link(k, d):
     return (f'<a class="item" href="/d/{k}.html">{thumb(d)}<span><b>{esc(d["title"])}</b>'
             f'<span class="p">{won(d["price"]) if d.get("price") else "가격 확인"}</span> '
-            f'<span class="meta">· {esc(d.get("mall", ""))} · {esc(str(d.get("created_at", ""))[:10])}</span></span></a>')
+            f'<span class="meta">· {esc(price_caption(d))} · {esc(d.get("mall", ""))}</span></span></a>')
 
 
 def indexable(d, today_date):
@@ -148,7 +222,7 @@ def update_index_static(items, today_date):
     cat_nav = ''.join(f'<a href="c/{s}.html">{esc(c)} 핫딜</a>' for c, s in CATS)
     deal_li = ''.join(
         f'<li><a href="d/{k}.html">{esc(d["title"])}</a> '
-        f'<span>{won(d["price"]) if d.get("price") else "가격 확인"} · {esc(d.get("mall", ""))} · '
+        f'<span>{won(d["price"]) + " (" + esc(price_caption(d)) + ")" if d.get("price") else "가격 확인"} · {esc(d.get("mall", ""))} · '
         f'{esc(d["cat"])} · {esc(str(d.get("created_at", ""))[:10])} 등록'
         f'{" · 종료된 딜" if d.get("ended") else ""}</span></li>'
         for k, d in recent)
@@ -187,7 +261,8 @@ def main():
         k = deal_id(d)
         if k not in uniq or str(d.get('created_at', '')) >= str(uniq[k].get('created_at', '')):
             uniq[k] = d
-    items = sorted(uniq.items(), key=lambda kv: str(kv[1].get('created_at', '')), reverse=True)
+    items = [(k, display_deal(d, by_link, today_date)) for k, d in
+             sorted(uniq.items(), key=lambda kv: str(kv[1].get('created_at', '')), reverse=True)]
 
     for folder in ('d', 'c'):
         shutil.rmtree(folder, ignore_errors=True)
@@ -198,32 +273,35 @@ def main():
     for k, d in items:
         price, orig = int(d.get('price') or 0), d.get('orig')
         h = history(d, by_link)
-        low = min((p for _, p in h), default=None)
         badges = []
         if price and orig and orig > price:
             badges.append(f'{round((1 - price / orig) * 100)}% 할인')
-        if len(h) >= 2 and low is not None and h[-1][1] == low and any(p > low for _, p in h[:-1]):
-            badges.append('📉 핫딜24 기록 최저가')
+        # Daily history has no per-sample seller/option/checkout evidence, so do not assert a record low.
         if 0 < price <= 10000:
             badges.append('💸 1만원 이하')
         ended = bool(d.get('ended'))
         cat, slug = d['cat'], SLUG[d['cat']]
-        title = f'{d["title"]} {won(price) if price else ""} 핫딜'.strip()
-        desc = f'{d.get("mall", "")} {won(price) if price else ""} · {cat} 핫딜.'
+        title = f'{d["title"]} 핫딜'.strip()
+        desc = f'{d.get("mall", "")} · {cat} 핫딜.'
+        if price:
+            desc += f' {price_caption(d)} {won(price)}.'
         if h:
-            desc += f' 핫딜24 가격 기록 {len(h)}회, 기록 최저 {won(low)}.'
+            desc += f' 참고 가격 기록 {len(h)}회.'
         desc += ' 가격 추이와 구매 링크를 확인하세요.'
         rows = ''.join(f'<tr><td>{esc(day)}</td><td>{won(p)}</td></tr>' for day, p in reversed(h[-30:]))
-        hist = (f'<h2>핫딜24 가격 기록</h2><div class="card"><table><tr><th>날짜</th><th>기록 가격</th></tr>{rows}</table></div>'
+        hist = (f'<h2>핫딜24 참고 가격 기록</h2><p class="meta">과거 기록은 옵션·판매자·배송비·쿠폰 조건이 다를 수 있어요. 결제가는 판매처에서 확인하세요.</p><div class="card"><table><tr><th>날짜</th><th>기록 가격</th></tr>{rows}</table></div>'
                 if rows else '')
         when = str(d.get('created_at', ''))[:10]
         # 데이터에 있는 필드만으로 2~3줄 설명을 만든다. 배송비·마감일·최저가 주장은 넣지 않는다.
-        desc_lines = [f'{esc(d["title"])} 상품을 {esc(d.get("mall", "판매처"))}에서 '
-                      f'{won(price) if price else "링크에서 확인하는 가격"}에 판매하는 {esc(cat)} 핫딜이에요.']
+        desc_lines = [f'{esc(d["title"])} 상품의 {esc(cat)} 핫딜 정보예요.']
+        if price:
+            desc_lines.append(f'{esc(price_caption(d))} {won(price)}으로 기록됐어요.')
+        if d['_registered'] and (price != d['_registered'] or d['_price_day'] != d['_registered_day']):
+            desc_lines.append(f'등록가 {won(d["_registered"])} ({esc(d["_registered_day"])}).')
         if price and orig and orig > price:
             desc_lines.append(f'등록 당시 정가 {won(orig)}에서 {round((1 - price / orig) * 100)}% 할인된 가격으로 기록됐어요.')
         if h:
-            desc_lines.append(f'핫딜24에 가격 기록이 {len(h)}회 있고, 기록 중 가장 낮았던 가격은 {won(low)}이에요.')
+            desc_lines.append(f'핫딜24에 상품 참고 가격 기록이 {len(h)}회 있어요.')
         desc_lines.append(f'{esc(when)}에 등록된 딜이며, 가격과 재고는 판매처 사정에 따라 바뀔 수 있으니 구매 전에 최종 가격을 확인하세요.'
                           if not ended else
                           f'{esc(when)}에 등록됐던 딜로 지금은 종료로 표시돼 있어요. 같은 상품이 다시 할인 중인지 판매처에서 확인하세요.')
@@ -235,7 +313,7 @@ def main():
 <article class="card{' end' if ended else ''}"><div class="deal">{thumb(d)}<div>
 <p class="meta">{esc(d.get('mall', ''))} · {esc(cat)} · {esc(when)} 등록{' · 종료된 딜' if ended else ''}</p>
 <h1>{esc(d['title'])}</h1>
-<p><span class="price">{won(price) if price else '가격은 링크에서 확인'}</span>{f'<span class="orig">{won(orig)}</span>' if orig and price and orig > price else ''}</p>
+<p><span class="meta">{esc(price_caption(d))}</span><br><span class="price">{won(price) if price else '가격은 링크에서 확인'}</span>{f'<span class="orig">{won(orig)}</span>' if orig and price and orig > price else ''}</p>
 <p>{''.join(f'<span class="badge">{esc(b)}</span>' for b in badges)}</p></div></div>
 <p class="desc">{' '.join(desc_lines)}</p>
 <a class="go" href="{esc(d['link'])}" target="_blank" rel="nofollow sponsored noopener">{'종료된 딜 · 판매처에서 확인' if ended else '판매처에서 보기'}</a></article>
@@ -244,10 +322,8 @@ def main():
 <p><a href="/c/{slug}.html">{esc(cat)} 핫딜 전체 보기 →</a> · <a href="/">핫딜다모아24 메인으로 →</a></p>
 <h2>다른 카테고리 핫딜</h2>{cat_links(cat)}"""
         ld = {'@context': 'https://schema.org', '@type': 'Product', 'name': d['title'],
-              **({'image': https_img(d.get('img'))} if https_img(d.get('img')) else {}),
-              **({'offers': {'@type': 'Offer', 'price': price, 'priceCurrency': 'KRW', 'url': d['link'],
-                             'availability': 'https://schema.org/' + ('Discontinued' if ended else 'InStock'),
-                             'seller': {'@type': 'Organization', 'name': d.get('mall', '')}}} if price else {})}
+              **({'image': https_img(d.get('img'))} if https_img(d.get('img')) else {})}
+        # This is an affiliate information page, not a verified live Offer.
         can_index = indexable(d, today_date)
         open(f'd/{k}.html', 'w', encoding='utf-8').write(
             page(f'{title} | 핫딜다모아24', desc, f'd/{k}.html', body, https_img(d.get('img')), ld,
@@ -264,7 +340,7 @@ def main():
         latest = max((str(d.get('created_at', ''))[:10] for _, d in live), default='')
         facts = f'지금 진행 중인 {esc(cat)} 딜은 {len(live)}개예요.'
         if prices_live:
-            facts += f' 등록 가격은 {won(min(prices_live))}부터 {won(max(prices_live))}까지예요.'
+            facts += f' 표시된 기록가는 {won(min(prices_live))}부터 {won(max(prices_live))}까지예요.'
         if malls:
             facts += f' 주로 {esc(", ".join(malls))} 등에서 올라온 딜이에요.'
         if latest:
@@ -276,25 +352,25 @@ def main():
                            f'<p class="intro">지금 진행 중인 딜이 적어 최근에 종료된 딜도 함께 보여드려요. 판매처에서 다시 할인 중인지 확인해 보세요.</p>'
                            f'<div class="list">{"".join(item_link(k, d) for k, d in ended_recent)}</div>')
         body = f"""<p class="crumb"><a href="/">핫딜다모아24 메인</a> › {esc(cat)} 핫딜</p>
-<h1>{esc(cat)} 핫딜 · 최저가 모음</h1>
+<h1>{esc(cat)} 핫딜 · 가격 기록 모음</h1>
 <p class="intro">{esc(CAT_INTRO[cat])}</p>
-<p class="intro">{facts} 각 딜을 누르면 등록 가격과 가격 기록, 판매처 링크를 확인할 수 있어요.</p>
+<p class="intro">{facts} 각 딜을 누르면 등록가·최근 기록가와 가격 기록, 판매처 링크를 확인할 수 있어요.</p>
 <div class="howto"><b>{esc(cat)} 핫딜 보는 법</b><ul>
-<li>등록일과 가격을 함께 보세요. 오래된 딜은 가격이 바뀌었을 수 있어요.</li>
+<li>기록 날짜와 가격을 함께 보세요. 오래된 딜은 가격이 바뀌었을 수 있어요.</li>
 <li>정가가 함께 표시된 딜은 할인율이 계산돼 있어요. 옵션에 따라 최종 가격이 달라질 수 있어요.</li>
 <li>구매 전 판매처에서 최종 가격과 배송 조건을 확인하세요.</li></ul></div>
 <h2>다른 카테고리 핫딜</h2>{cat_links(cat)}
 <h2>진행 중인 {esc(cat)} 핫딜</h2><div class="list">{li or '<p>지금 진행 중인 딜이 없어요.</p>'}</div>
 {ended_block}
 <p><a href="/">핫딜다모아24 메인에서 전체 핫딜 보기 →</a></p>"""
-        ld = {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': f'{cat} 핫딜 최저가 모음',
+        ld = {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': f'{cat} 핫딜 가격 기록 모음',
               'url': f'{SITE}/c/{slug}.html', 'description': CAT_INTRO[cat],
               'mainEntity': {'@type': 'ItemList', 'numberOfItems': len(live),
                              'itemListElement': [
                                  {'@type': 'ListItem', 'position': i + 1, 'name': d['title'],
                                   'url': f'{SITE}/d/{k}.html'} for i, (k, d) in enumerate(live[:20])]}}
         open(f'c/{slug}.html', 'w', encoding='utf-8').write(
-            page(f'{cat} 핫딜 최저가 모음 ({CAT_DESC[cat]}) | 핫딜다모아24',
+            page(f'{cat} 핫딜 가격 기록 모음 ({CAT_DESC[cat]}) | 핫딜다모아24',
                  f'{cat} 핫딜 {len(live)}개 모음. {CAT_INTRO[cat]}',
                  f'c/{slug}.html', body, '', ld))
         urls.insert(1, (f'{SITE}/c/{slug}.html', today, '0.9'))
