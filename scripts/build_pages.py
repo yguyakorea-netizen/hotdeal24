@@ -321,9 +321,11 @@ def main():
 {rel}
 <p><a href="/c/{slug}.html">{esc(cat)} 핫딜 전체 보기 →</a> · <a href="/">핫딜다모아24 메인으로 →</a></p>
 <h2>다른 카테고리 핫딜</h2>{cat_links(cat)}"""
-        ld = {'@context': 'https://schema.org', '@type': 'Product', 'name': d['title'],
+        # 제휴 정보 페이지라 판매자용 Product 구조화 데이터를 쓰지 않는다.
+        # offers·배송·반품 정보가 없어 Search Console 상품 정보 오류가 발생했다.
+        ld = {'@context': 'https://schema.org', '@type': 'WebPage', 'name': title,
+              'url': f'{SITE}/d/{k}.html', 'description': desc,
               **({'image': https_img(d.get('img'))} if https_img(d.get('img')) else {})}
-        # This is an affiliate information page, not a verified live Offer.
         can_index = indexable(d, today_date)
         open(f'd/{k}.html', 'w', encoding='utf-8').write(
             page(f'{title} | 핫딜다모아24', desc, f'd/{k}.html', body, https_img(d.get('img')), ld,
