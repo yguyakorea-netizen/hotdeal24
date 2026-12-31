@@ -125,13 +125,15 @@ button{cursor:pointer}
 .qk span{font-size:12px}
 .tossb{background:#e8f1ff;color:#0064ff;font-weight:800;border-radius:6px;padding:0 6px}
 
-/* 🎄 크리스마스 시즌 헤더 (12월). 시즌 끝나면 이 블록만 지우면 원래 빨간 헤더로 돌아감 */
-.top{background:radial-gradient(circle at 20% -40%,#1e6b45,#134a30 70%);position:sticky}
-.top::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.55;background-image:radial-gradient(#fff 1.2px,transparent 1.6px),radial-gradient(#fff 1px,transparent 1.4px);background-size:46px 46px,29px 29px;background-position:7px 9px,19px 23px}
+/* 🎉 새해 시즌 헤더 (2027 New Year). 시즌 끝나면 이 블록만 지우면 원래 빨간 헤더로 돌아감 */
+.top{background:radial-gradient(circle at 20% -40%,#274b9f,#0b1e4b 70%);position:sticky}
+.top::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.6;background-image:radial-gradient(#ffd76a 1.4px,transparent 1.8px),radial-gradient(#fff 1px,transparent 1.4px);background-size:52px 52px,31px 31px;background-position:9px 11px,21px 25px}
 .top .wrap{position:relative;z-index:1}
-.logo span{background:#e5251c;color:#fff}
-.pill{color:#134a30}
-.logo::before{content:"🎄";margin-right:6px;font-size:.85em}
+.logo span{background:#f5b301;color:#1a1a1a}
+.pill{color:#0b1e4b}
+.logo::before{content:"🎉";margin-right:6px;font-size:.85em}
+.logo::after{content:"Happy New Year 2027";margin-left:10px;font-size:12px;font-weight:800;letter-spacing:.4px;color:#ffd76a;vertical-align:3px}
+@media(max-width:480px){.logo::after{content:"2027 🎆";margin-left:8px}}
 .cpn{font-size:11.5px;color:var(--mute);line-height:1.4;margin:0 0 4px}
 
 /* ── PC 버전 (넓은 화면): 넓은 화면 + 카드형 격자 목록 ── */

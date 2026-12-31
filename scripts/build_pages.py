@@ -91,7 +91,7 @@ def page(title, desc, path, body, og_img='', ld=None, robots='index,follow'):
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{canon}">
 <meta name="robots" content="{robots}"><meta property="og:type" content="website"><meta property="og:site_name" content="핫딜다모아24">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{canon}">
-<meta property="og:image" content="{esc(og_img or SITE + '/icons/og-xmas.png')}"><link rel="icon" type="image/png" href="/icons/favicon-32.png">
+<meta property="og:image" content="{esc(og_img or SITE + '/icons/icon-512.png')}"><link rel="icon" type="image/png" href="/icons/favicon-32.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css"><style>{CSS}</style>{lds}</head>
 <body><header class="top"><div class="wrap"><a href="/">핫딜다모아<span>24</span></a></div></header>
 <main class="wrap">{body}

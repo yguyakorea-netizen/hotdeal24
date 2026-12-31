@@ -14,7 +14,7 @@
 <meta name="robots" content="index,follow">
 <meta name="keywords" content="핫딜, 핫딜다모아24, 핫딜24, 실속 핫딜, 살림 핫딜, 생활용품 할인, 육아 핫딜, 반려동물 할인, 최저가, 할인쿠폰, 쿠팡 핫딜, 해외직구, 무료 이벤트">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"핫딜다모아24","alternateName":"핫딜24","url":"https://hotdeal24.kr/"}</script>
-<meta name="theme-color" content="#134a30">
+<meta name="theme-color" content="#0b1e4b">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -25,12 +25,12 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://hotdeal24.kr/">
 <meta property="og:site_name" content="핫딜다모아24">
-<meta property="og:image" content="https://hotdeal24.kr/icons/og-xmas.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:image" content="https://hotdeal24.kr/icons/icon-512.png">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
-<link rel="stylesheet" href="style.css?v=20261224a">
+<link rel="stylesheet" href="style.css?v=20261231ny">
 <style>
 /* Home controls stay in view at the top of the page without covering results. */
 .home-controls{padding-top:12px;padding-bottom:8px}
@@ -303,6 +303,7 @@ function renderHome(){
   const pick=f=>live.filter(f).sort((a,b)=>new Date(b.created_at)-new Date(a.created_at));
   const fresh=pick(d=>Date.now()-new Date(d.created_at)<864e5),under=pick(d=>d.price>0&&d.price<=10000),glob=pick(d=>OVERSEAS.test(d.mall+' '+d.title)),end=pick(soon),core=pick(d=>CORE_CATS.includes(d.cat));
   const S=[
+    {c:'전체',g:'new',k:'🎉 Happy New Year 2027',t:'새해 복 많이 받으세요!',s:'2027 새해 첫 핫딜 · 오늘도 매시간 새 딜이 올라와요',L:fresh.length?fresh:pick(()=>1),bg:'linear-gradient(120deg,#0b1e4b,#274b9f 55%,#b8860b)'},
     {c:'실속',k:'🏠',t:"살림·생활·육아·반려 실속 핫딜",s:`실속 딜 ${core.length}개 · 단가까지 따져 골랐어요`,L:core,bg:'linear-gradient(120deg,#134a30,#2e8b62)'},
     {c:'전체',g:'drop',k:'📉',t:'가격 기록 핫딜',s:`참고 기록가가 내린 딜 ${live.filter(drop).length}개`,L:live.filter(drop),bg:'linear-gradient(120deg,#0a5bd8,#3aa0ff)'},
     {c:'전체',g:'new',k:'NEW',t:'방금 올라온 실속 핫딜',s:(fresh.length?`오늘 ${fresh.length}개 새로 올라왔어요`:'매시간 새 딜이 올라와요'),L:fresh.length?fresh:pick(()=>1),bg:'linear-gradient(120deg,#e5251c,#ff7a45)'},
