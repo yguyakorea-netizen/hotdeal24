@@ -1185,7 +1185,7 @@
   "link": "https://saleinfo.co.kr/FGbAGS",
   "created_at": "2026-12-18T17:38:00+09:00",
   "ended": false,
-  "img": "https://cdn2.boribori.co.kr/rimg/350x350/cdn/product/A9722/P348639159/2_P348639159_basic_1798443769840.jpg?format=webp"
+  "img": "https://cdn2.boribori.co.kr/rimg/350x350/cdn/product/A9722/P348639159/2_P348639159_basic_1798011290527.jpg?format=webp"
  },
  {
   "title": "이너비 콜렉티브 콜라겐 84정 x 2개 + PDRN 젤리 사은품",
@@ -17004,5 +17004,60 @@
   "created_at": "2027-01-02T15:34:18+09:00",
   "ended": false,
   "img": "https://shop-phinf.pstatic.net/20260610_172/1781068289163N3ABW_JPEG/60462236249811576_1219429899.jpg?type=o1000"
+ },
+ {
+  "title": "닌자 프로페셔널 초퍼 핸드블렌더, NJ1001KR",
+  "mall": "쿠팡",
+  "cat": "살림",
+  "price": 52170,
+  "orig": null,
+  "link": "https://link.coupang.com/a/jXVbsxHMZM",
+  "created_at": "2027-01-02T16:34:18+09:00",
+  "ended": false,
+  "img": "https://thumbnail14.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/0fe9/43a78d28d01977c1c740cd27436edc21e17efe141add062b43410d531411.jpg"
+ },
+ {
+  "title": "상덕 반려동물 높이조절 2구 식기 스테인리스 강아지 고양이 밥그릇 물그릇 애견식탁, 1개, 흑백색",
+  "mall": "쿠팡",
+  "cat": "반려",
+  "price": 9830,
+  "orig": null,
+  "link": "https://link.coupang.com/a/jXVuvZnabA",
+  "created_at": "2027-01-02T16:34:18+09:00",
+  "ended": false,
+  "img": "https://thumbnail8.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/93a9/5c20d6ab2a29b1cd4a5a1c2d63db3d9866209b4759d1967d16e15956ee70.png"
+ },
+ {
+  "title": "헤트라스 프리미엄 대용량 디퓨저 500mlx2개 선물세트 실내방향제 인테리어",
+  "mall": "헤트라스",
+  "cat": "생활",
+  "price": 18800,
+  "orig": 43800,
+  "link": "https://naver.me/xy7EcYI8",
+  "created_at": "2027-01-02T16:34:18+09:00",
+  "ended": false,
+  "img": "https://shop-phinf.pstatic.net/20260108_142/1767849543396zSb03_JPEG/81338801770110221_516238256.jpg?type=o1000"
+ },
+ {
+  "title": "[1+1] 아누아 어성초 77 히알루론산 수분 진정 토너 250ml, 2개",
+  "mall": "아누아",
+  "cat": "뷰티",
+  "price": 35000,
+  "orig": 50000,
+  "link": "https://naver.me/GDQototO",
+  "created_at": "2027-01-02T16:34:18+09:00",
+  "ended": false,
+  "img": "https://shop-phinf.pstatic.net/20260731_23/17854643901572J1Nt_PNG/139163620947865660_876295116.png?type=o1000"
+ },
+ {
+  "title": "크록스 클래식 퍼 뽀글이 클로그 브라운",
+  "mall": "커밍프롬",
+  "cat": "패션",
+  "price": 57000,
+  "orig": 77000,
+  "link": "https://naver.me/50BSTizH",
+  "created_at": "2027-01-02T16:34:18+09:00",
+  "ended": false,
+  "img": "https://shop-phinf.pstatic.net/20241205_102/1733376385039JtLKn_JPEG/67509220914363281_568631204.jpg?type=o1000"
  }
 ]
